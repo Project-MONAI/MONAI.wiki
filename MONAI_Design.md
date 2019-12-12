@@ -114,3 +114,42 @@ The following aspects are all considered configurable:
 ```diff
 - *1 TODO: potentially controversial; discuss
 ```
+
+# Components
+```diff
+TODO: populate and discuss design considerations
+```
+Pre-processing steps
+* Pre-preprocessing and one time caching
+* Patch vs image wide preprocessing
+* 'Data echoing' https://arxiv.org/abs/1907.05550
+* Batch level augmentation https://arxiv.org/abs/1901.09335
+
+Losses
+Selection from across Clara Train / Niftynet custom losses
+
+Networks
+* Neural architecture search
+* Ensembling - see engines / engine helpers also
+Engines
+* Q learning
+* PixelRNN / PixelCNN
+* Features
+  * Mini batching - along with pre-processing
+    * Mini-batch persistency https://arxiv.org/abs/1806.07353
+Engine Helpers
+* Ensembling
+* Network meta training
+* Hyper parameter search - generator based
+* Federated learning
+* Learning without forgetting
+
+Adaptive losses
+* For Asynchronicity - MR vs CT different preprocessing pipelines - Need for modularity
+* Conditional training
+* Data sink solutions (csv, images, tables
+* Allow for different processing (folder wise, individual subject)
+
+Optimisers
+* Medical imaging specific optimisers
+* Hybrid optimisers
