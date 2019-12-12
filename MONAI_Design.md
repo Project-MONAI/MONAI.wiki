@@ -75,6 +75,9 @@ Mainstream features such as adaptive learning rates are also candidate pieces of
 
 ***
 # MONAI design
+```diff
+- TODO: code examples and more detail for all of the following subsections
+```
 In order to meet the design goals set down by the user pathways, the MONAI codebase should be demonstrative of what we think are best practices uses of the API. One of it's strengths should be the rich set of applications that are developed through the components that we build, as they represent exemplars for others to follow.
 There are a number of aspects to be considered here:
 1. Consistent validation of parameters
