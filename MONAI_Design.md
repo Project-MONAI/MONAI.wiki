@@ -64,6 +64,6 @@ One of ignite's key value propositions is that it provides engines; these are tr
 One of the design goals for MONAI is that, as we add to the set of engines that are available for training and evaluation, we continuously refactor towards a useful set of composable components by which new engine training and evaluation loops are built.
 
 ### Engine helpers
-<span style="color: red"><TODO> whole paragraph is vague, refine</span>
+<span style="color:red">TODO: whole paragraph is vague, refine</span>
 There are several techniques in deep learning that can be considered as higher-order deep learning techniques. Ensambling and hyperparameter searches, for example, can be implemented either as preprocessing style functionality or as engine helpers that iteratively run engines themselves.
 
