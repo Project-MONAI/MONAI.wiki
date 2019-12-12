@@ -10,6 +10,7 @@ This document is separated into a number of sections:
   * Network design conventions
 * Design discussions - highlighting design decisions for optional extensions to the standard MONAI componentry
 
+***
 # Design Philosophy
 
 Our design philosophy is to build a framework that is, above all other things, unopinionated. This is a central tenet to the philosophy of MONAI, and gives easy access to MONAI for new users coming to the framework from various different directions.
@@ -26,6 +27,7 @@ Everything that we add in terms of layers, networks, applications and so forth s
 
 Specialised functionality is provided to make a user's life easier by providing useful types, abstractions and capabilities that go above and beyond pytorch / ignite philosophy. All such functionality should be opt-in and, in general, wrap the vanilla functionality to maximise code-reuse. One such example is the creation of preprocessing wrappers that are specialised to given types.
 
+***
 # Routes to using MONAI
 
 We expect users to arrive at Monai through one of three main routes. Our goal is to make it easy for them to use MONAI whichever way they choose to access it, and for them to be able to gradually adopt use of MONAI without ever facing a sudden, steep learning curve.
@@ -65,7 +67,14 @@ One of the design goals for MONAI is that, as we add to the set of engines that 
 
 ### Engine helpers
 ```diff
-- TODO: whole paragraph is vague, refine</span>
+- TODO: whole paragraph is vague, refine and add content
 ```
-There are several techniques in deep learning that can be considered as higher-order deep learning techniques. Ensambling and hyperparameter searches, for example, can be implemented either as preprocessing style functionality or as engine helpers that iteratively run engines themselves.
+There are several techniques in deep learning that can be considered as higher-order deep learning techniques. Ensembling and hyperparameter searches, for example, can be implemented either as pre-processing style functionality or as engine helpers that iteratively run engines themselves.
+
+Mainstream features such as adaptive learning rates are also candidate pieces of composable engine functionality.
+
+***
+# MONAI design
+
+
 
