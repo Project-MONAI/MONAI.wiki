@@ -52,6 +52,7 @@ The user wants to write a network from scratch and wishes to use MONAI to do so:
 1. The user looks at existing applications and adapts one to their liking, or
 2. The user looks at existing applications and writes a new application from the ground up
 
+***
 # How MONAI adds value
 Monai adds value by making simple things easy and hard things possible. It does so in a way that is entirely compatible and in keeping with the design of pytorch itself, the ignite framework that sits on top of pytorch, and other extensions to pytorch such as torchvision. While Monai should always represent a relatively thin, unopinionated wrapper around pytorch / ignite, there are particular areas where Monai can easily add value.
 
