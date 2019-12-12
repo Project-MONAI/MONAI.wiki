@@ -17,11 +17,35 @@ Our design philosophy is to build a framework that is, above all other things, u
 ## What does 'unopinionated' mean in this context?
 We want a design for Monai that closely follows the philosophy of pytorch and ignite, the two deep learning (DL) packages on which Monai is being built. When we use the term 'unopinionated', we mean the following:
 1. The design should not apply radically different design decisions to those made by pytorch and ignite, except where there is a very strong reason to do so
-2. The dseign should provide useful extensions to pytorch and ignite such that they should appear to be the natural ways that pytorch / ignite would provide such functionality
+2. The design should provide useful extensions to pytorch and ignite such that they should appear to be the natural ways that pytorch / ignite would provide such functionality
 3. The fundamental nature of pytorch / ignite should not be hidden from the MONAI user
-4. an existing code-base should be extensible using MONAI without requiring a rewrite to conform to the 'MONAI way'
+4. An existing code-base should be extensible using MONAI without requiring a rewrite to conform to the 'MONAI way'
 
-## Vanilla and additive
+## Vanilla and specialised
 Everything that we add in terms of layers, networks, applications and so forth should be as if they were written for those frameworks by those teams. This is the vanilla version of all functionality, and all functionality that we add should be present in vanilla form. This way, there is no impedance mismatch to be overcome by someone who wants to dip their toe into MONAI on a project.
 
+Specialised functionality is provided to make a user's life easier by providing useful types, abstractions and capabilities that go above and beyond pytorch / ignite philosophy. All such functionality should be opt-in and, in general, wrap the vanilla functionality to maximise code-reuse. One such example is the creation of preprocessing wrappers that are specialised to given types.
+
+# Routes to using MONAI
+
+We expect users to arrive at Monai through one of three main routes. Our goal is to make it easy for them to use MONAI whichever way they choose to access it, and for them to be able to gradually adopt use of MONAI without ever facing a sudden, steep learning curve.
+
+## Configuration route
+The user is initially using networks through configuration files and not interacting with the python API. Everything is done through modification of modular, intuitive configuration options:
+1. The user adopts a 'MONAIRun' configured network as the starting point and makes changes to the configuration file to use with their particular dataset, potentially with a set of pre-trained weights
+2. The user eventually wants to tweak the existing application and make new changes that are not reflected in the config file
+
+## Existing network route
+The user has written networks in pytorch and wants to make use of MONAI functionality so that they don't have to write that code themselves. They want to use MONAI because it doesn't force them to rewrite their code-base:
+1. The user adds some piece of missing functionality. Likely candidates are:
+  1. Pre-processing functionality, including use of asynchronous IO
+  2. Adaptive learning rate functionality
+  3. Network telemetry to their output of choice
+  4. Encapsulated trainers / evaluators
+2. The user gradually adopts more and more elements of MONAI as they evolve their network sophistication, looking through the set of MONAI applications and reducing their line count as they adopt functionality
+
+## New network from scratch
+The user wants to write a network from scratch and wishes to use MONAI to do so:
+1. The user looks at existing applications and adapts one to their liking, or
+2. The user looks at existing applications and writes a new application from the ground up
 
