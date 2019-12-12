@@ -38,7 +38,6 @@ The user is initially using networks through configuration files and not interac
 ## Existing network route
 The user has written networks in pytorch and wants to make use of MONAI functionality so that they don't have to write that code themselves. They want to use MONAI because it doesn't force them to rewrite their code-base:
 1. The user adds some piece of missing functionality. Likely candidates are:
-
   1. Pre-processing functionality, including use of asynchronous IO
   2. Adaptive learning rate functionality
   3. Network telemetry to their output of choice
