@@ -115,6 +115,7 @@ The following aspects are all considered configurable:
 - *1 TODO: potentially controversial; discuss
 ```
 
+***
 # Components
 ```diff
 TODO: populate and discuss design considerations
