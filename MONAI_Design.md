@@ -75,6 +75,39 @@ Mainstream features such as adaptive learning rates are also candidate pieces of
 
 ***
 # MONAI design
+In order to meet the design goals set down by the user pathways, the MONAI codebase should be demonstrative of what we think are best practices uses of the API. One of it's strengths should be the rich set of applications that are developed through the components that we build, as they represent exemplars for others to follow.
+There are a number of aspects to be considered here:
+1. Consistent validation of parameters
+2. Clear and consistent reporting of validation failures
+3. Consistent network configuration capabilities and conventions for doing so
+4. Consistent network customisation capabilities and conventions for doing so
 
+## Consistent validation of parameters
+Consistent validation of parameters is very important in python modules; duck typing means that errors are often found far from the API call site at which they might first have been validated, which leads to obscure exceptions and unnecessary time spent debugging. Writing validation code for every function is onerous, but validation helper functions for all of the common parameter types are a simple solution. These are function calls that perform sensible check for parameters based both on their types and the concepts that they represent. For example, a float parameter must be a floating point value of some description but a learning rate is a float that must also be positive (under normal circumstances).
+```diff
+- TODO: more examples
+```
 
+## Validation failure reporting
+Another benefit to the provision of parameter validation methods is that they can also ensure consistency and clarity in the reporting of API contract violations.
+```diff
+- TODO: more detail required
+```
 
+## Network configuration & customisation convention / consistency
+
+Network configuration & customisation convention / consistency
+Networks that become part of Monai should be built to what we consider to be current best practices with respect to configurability. This configurability should be presented and used in consistent ways across networks, where applicable.
+The following aspects are all considered configurable:
+* Channel counts
+* 2D / 3D versions of networks *1
+* Weight initialisation
+* Normalisation layer
+* Dropout
+* Activation
+* Number of layers in layered networks
+  * Block repeat counts
+* Convolutional block definition / override
+```diff
+- *1 TODO: potentially controversial; discuss
+```
