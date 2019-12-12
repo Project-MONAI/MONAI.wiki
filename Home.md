@@ -11,4 +11,4 @@ Users:
 
 Collaborators:
 * <TODO> How to I collaborate on MONAI?
-* [MONAIDesign](The MONAI design page)
+* [The MONAI design page](MONAIDesign)
