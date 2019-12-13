@@ -1,3 +1,12 @@
+#Table of Contents
+ * [Introduction](#Introduction)
+ * [Design philosophy](#Designphilosophy)
+ * [Vanilla and specialised](#Vanillaandspecialised)
+ * [Routes to using MONAI](#RoutestousingMONAI)
+ * [How MONAI adds value](#HowMONAIaddsvalue)
+ * [MONAI design](#MONAIdesign)
+ * [Components](#Components)
+
 # Introduction
 
 This page is the base page of the MONAI design document. If you are intending to contribute to the MONAI code base, it is important that you get an understanding of the design and design philosophy of MONAI so that we can ensure that MONAI is a success into the future.
@@ -11,7 +20,7 @@ This document is separated into a number of sections:
 * Design discussions - highlighting design decisions for optional extensions to the standard MONAI componentry
 
 ***
-# Design Philosophy
+# Design philosophy
 
 Our design philosophy is to build a framework that is, above all other things, unopinionated. This is a central tenet to the philosophy of MONAI, and gives easy access to MONAI for new users coming to the framework from various different directions.
 
