@@ -1,10 +1,10 @@
 #Table of Contents
  * [Introduction](#Introduction)
- * [Design philosophy](#Designphilosophy)
- * [Vanilla and specialised](#Vanillaandspecialised)
- * [Routes to using MONAI](#RoutestousingMONAI)
- * [How MONAI adds value](#HowMONAIaddsvalue)
- * [MONAI design](#MONAIdesign)
+ * [Design philosophy](#Design-philosophy)
+ * [Vanilla and specialised](#Vanilla-and-specialised)
+ * [Routes to using MONAI](#Routes-to-using-MONAI)
+ * [How MONAI adds value](#How-MONAI-adds-value)
+ * [MONAI design](#MONAI-design)
  * [Components](#Components)
 
 # Introduction
