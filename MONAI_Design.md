@@ -126,9 +126,25 @@ The following aspects are all considered configurable:
 
 ***
 # Components
+
+## Networks
+Pytorch is very much unopinionated in how networks are defined. It provides ```nn.Module``` as a base class from which to create a network, and a few methods that must be implemented, but there is no prescribed pattern for initialising networks. As such, network design is something that we should agree on for MONAI based on what we view as best practice, and which doesn't break the MONAI design philosophy without good reason.
 ```diff
-TODO: populate and discuss design considerations
+- TODO: enumerate list of subsections
 ```
+
+### Layer configurability
+```diff
+- TODO: fill this section out, including examples
+```
+Vanilla pytorch networks are often defined to work with a specific image format. When a network is required to function with a number of different image formats, there is no pytorch mechanism for doing so.
+
+Typically, such configuration should happen at model instantiation time rather than model execution time.
+
+We can use factories / factory methods to do this effectively, and default to 4D BFHW if not specified.
+
+
+## TODO: populate following sections
 Pre-processing steps
 * Pre-preprocessing and one time caching
 * Patch vs image wide preprocessing
