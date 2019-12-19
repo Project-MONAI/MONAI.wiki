@@ -129,6 +129,7 @@ The following aspects are all considered configurable:
 
 Each concrete design aspect is covered in its own sub-page, linked below:
  * [Layer design](MONAI_Layer_Design)
+ * [Layer factory design](MONAI_Layer_Factory_Design)
 
 ## Networks
 Pytorch is very much unopinionated in how networks are defined. It provides ```nn.Module``` as a base class from which to create a network, and a few methods that must be implemented, but there is no prescribed pattern for initialising networks. As such, network design is something that we should agree on for MONAI based on what we view as best practice, and which doesn't break the MONAI design philosophy without good reason.
