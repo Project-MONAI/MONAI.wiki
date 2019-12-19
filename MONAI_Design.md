@@ -128,6 +128,7 @@ The following aspects are all considered configurable:
 # Components
 
 Each concrete design aspect is covered in its own sub-page, linked below:
+ * [Preprocessor design](MONAI_Preprocessor_Design)
  * [Layer design](MONAI_Layer_Design)
  * [Layer factory design](MONAI_Layer_Factory_Design)
  * [Network design](Monai_Network_Design)
