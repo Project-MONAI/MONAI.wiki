@@ -15,9 +15,10 @@ All codebase changes to the master branch must be done via pull requests.
 (Currently, coding-style is checked by [these flake8 commands](https://github.com/Project-MONAI/MONAI/blob/master/.github/workflows/pythonapp.yml#L22-L27), using [a flake8 configuration](https://github.com/Project-MONAI/MONAI/blob/master/.flake8) similar to the pytorch project's.)
 
 ### reviewing pull requests
+All review comments should be specific, constructive, "actionable".
 1. Check [the CI/CD status of the pull request](https://github.com/Project-MONAI/MONAI/actions), make sure all CI/CD tests passed before reviewing (contact the branch owner if needed).
 1. Read carefully the descriptions of the pull request and the files changed.
-1. Write comments if needed. Make sure the comments are constructive and specific.
+1. Write comments if needed.
 1. Make in-line comments to specific code segments, [request for changes](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-request-reviews) if needed.
 1. Review any further code changes until all comments addressed by the contributors.
 1. Merge the pull request to the master branch (ideally within 48 hours since the opening of the pull request).
