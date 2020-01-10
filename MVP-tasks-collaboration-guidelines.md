@@ -1,5 +1,5 @@
 ### submitting pull requests
-All codebase changes to the master branch must be done via pull requests.
+All code changes to the master branch must be done via pull requests.
 
 1. Create a new ticket or take a known ticket from [the issue list](https://github.com/Project-MONAI/MONAI/issues).
 1. Check if there's already a branch dedicated to the task. 
