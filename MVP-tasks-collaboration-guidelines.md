@@ -7,10 +7,10 @@ All codebase changes to the master branch must be done via pull requests.
 1. Make changes to the branch ([please use detailed commit messages if possible](https://chris.beams.io/posts/git-commit/)).
 1. [Create a new pull request](https://help.github.com/en/desktop/contributing-to-projects/creating-a-pull-request) from the task branch to the master branch, with detailed descriptions of the purpose of this pull request.
 1. Check [the CI/CD status of the pull request](https://github.com/Project-MONAI/MONAI/actions), make sure all CI/CD tests passed.
-1. Waiting for reviews.
+1. Wait for reviews.
 1. If there are reviews, (within 24 hours) make point-to-point responses, make further code changes if needed.
 1. Reviewer and contributor may have discussions back and forth until all comments addressed.
-1. Waiting for the pull request to be merged.
+1. Wait for the pull request to be merged.
 
 (Currently, coding-style is checked by [these flake8 commands](https://github.com/Project-MONAI/MONAI/blob/master/.github/workflows/pythonapp.yml#L22-L27), using [a flake8 configuration](https://github.com/Project-MONAI/MONAI/blob/master/.flake8) similar to the pytorch project's.)
 
