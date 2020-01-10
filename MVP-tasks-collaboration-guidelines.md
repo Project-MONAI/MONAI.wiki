@@ -12,6 +12,7 @@ All codebase changes to the master branch must be done via pull requests.
 1. Reviewer and contributor may have discussions back and forth until all comments addressed.
 1. Waiting for the pull request to be merged.
 
+(Currently, coding-style is checked by [these flake8 commands](https://github.com/Project-MONAI/MONAI/blob/master/.github/workflows/pythonapp.yml#L22-L27).)
 
 ### reviewing pull requests
 1. Check [the CI/CD status of the pull request](https://github.com/Project-MONAI/MONAI/actions), make sure all CI/CD tests passed before reviewing (contact the branch owner if needed).
