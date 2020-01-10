@@ -5,9 +5,19 @@ All codebase changes to the master branch must be done via pull requests.
 1. Check if there's already a branch dedicated to the task. 
 1. If the task has not been taken, [create a new branch](https://help.github.com/en/desktop/contributing-to-projects/creating-a-branch-for-your-work) named `[ticket_id]-[task-name]`. For example, `19-ci-pipeline-setup` corresponding to [issue #19](https://github.com/Project-MONAI/MONAI/issues/19).
 1. Make changes to the branch.
-1. [Create a new pull request](https://help.github.com/en/desktop/contributing-to-projects/creating-a-pull-request) from the task branch to the master branch.
-1. Check [the CI/CD status of the pull request](https://github.com/Project-MONAI/MONAI/actions), make sure all the tests passed.
+1. [Create a new pull request](https://help.github.com/en/desktop/contributing-to-projects/creating-a-pull-request) from the task branch to the master branch. With detailed descriptions of the purpose of this pull request.
+1. Check [the CI/CD status of the pull request](https://github.com/Project-MONAI/MONAI/actions), make sure all CI/CD tests passed.
 1. Waiting for reviews.
-1. If there are reviews, (within 24 hours) make point-to-point responses, make further changes if needed.
-1. Check [the CI/CD status of the pull request](https://github.com/Project-MONAI/MONAI/actions), make sure all the tests passed.
-1. Waiting for the PR to be merged.
+1. If there are reviews, (within 24 hours) make point-to-point responses, make further code changes if needed.
+1. Reviewer and contributor may have discussions back and forth until all comments addressed.
+1. Waiting for the pull request to be merged.
+
+
+### reviewing pull requests
+1. Check [the CI/CD status of the pull request](https://github.com/Project-MONAI/MONAI/actions), make sure all CI/CD tests passed before reviewing (contact the branch owner if needed).
+1. Read carefully the descriptions of the pull request and the files changed.
+1. Write comments if needed. Make sure the comments are constructive and specific.
+1. Make in-line comments to specific code segments, [request for changes](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-request-reviews) if needed.
+1. Review any further code changes until all comments addressed by the contributors.
+1. Merge the pull request to the master branch.
+1. Close the corresponding task ticket on [the issue list](https://github.com/Project-MONAI/MONAI/issues).
