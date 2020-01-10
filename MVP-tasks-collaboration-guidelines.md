@@ -20,5 +20,5 @@ All codebase changes to the master branch must be done via pull requests.
 1. Write comments if needed. Make sure the comments are constructive and specific.
 1. Make in-line comments to specific code segments, [request for changes](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-request-reviews) if needed.
 1. Review any further code changes until all comments addressed by the contributors.
-1. Merge the pull request to the master branch.
+1. Merge the pull request to the master branch (ideally within 48 hours since the opening of the pull request).
 1. Close the corresponding task ticket on [the issue list](https://github.com/Project-MONAI/MONAI/issues).
