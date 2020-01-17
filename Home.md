@@ -1,5 +1,4 @@
-Welcome to the MONAI wiki!
-(**M**edical **O**pen **N**etwork for **AI**)
+Welcome to the MONAI (**M**edical **O**pen **N**etwork for **AI**) wiki!
 
 This wiki is intended to fulfil a number of purposes for both users of and collaborators on the MONAI codebase.
 
