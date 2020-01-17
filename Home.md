@@ -10,5 +10,5 @@ Users:
   * <TODO> The code route
 
 Collaborators:
-* [How Do I Collaborate on MONAI](MONAI_Contribution_Guidelines)
-* [The MONAI design page](MONAI_Design)
+* [How Do I Collaborate on MONAI](MONAI_Contribution_Guidelines) (WIP)
+* [The MONAI design page](MONAI_Design) (WIP)
