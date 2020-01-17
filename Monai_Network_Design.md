@@ -1,4 +1,13 @@
 Pytorch is very much unopinionated in how networks are defined. It provides ```nn.Module``` as a base class from which to create a network, and a few methods that must be implemented, but there is no prescribed pattern for initialising networks. As such, network design is something that we should agree on for MONAI based on what we view as best practice, and which doesn't break the MONAI design philosophy without good reason.
+
+It is also an excellent opportunity to provide a set of conventions and helper technologies that work around the difficulties of defining flexible and powerful network implementations. Although trivial, inflexible network implementations are easy enough, we can give users a toolset that makes it much easier to build well-engineered, flexible networks.
+
+### Sub-topics
+
+ * Defining layered networks
+ * Iterative to recursive layer mappers
+ * Layer factories
+
 ## Networks
 
 ### Overview
