@@ -127,13 +127,19 @@ The following aspects are all considered configurable:
 ***
 # Design pages
 
-This section documents the concrete designs / design proposals for different aspects of Monai. 
+This section documents the concrete designs / design proposals for different topics of Monai design. Design is actively ongoing for many topics, so you can find a summary of all design topics here and their current status, as well as links to the specific pages.
 
-Each concrete design aspect is covered in its own sub-page, linked below:
- * [Preprocessor design](MONAI_Preprocessor_Design)
- * [Layer design](MONAI_Layer_Design)
- * [Layer factory design](MONAI_Layer_Factory_Design)
- * [Network design](Monai_Network_Design)
+### Stages
+ * **Proposal**: Proposals have been made for this design topic, but not actively discussed
+ * **Active**: Design discussions are actively being scheduled and resolved
+ * **Agreed**: Design for this area is effectively agreed (but still open to change if necessary)
+
+Each concrete design topic is covered in its own sub-page, linked below:
+ * By functionality
+   * [Preprocessor design](MONAI_Preprocessor_Design) - **Active**
+   * [Layer design](MONAI_Layer_Design) - **Active**
+   * [Layer factory design](MONAI_Layer_Factory_Design) - **Proposal**
+   * [Network design](Monai_Network_Design) - **Proposal**
 
 ### Layer configurability
 ```diff
