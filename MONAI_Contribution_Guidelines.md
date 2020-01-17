@@ -10,6 +10,10 @@ This documentation is intended for individuals and institutions interested in co
 
 We are happy to talk with you about your needs for MONAI and your ideas for contributing to the project. One way to do this is to create an issue discussing your thoughts. It might be that a very similar feature is under development or already exists, so an issue is a great starting point.
 
+### Does it belong in ignite / pytorch instead of MONAI?
+
+MONAI is based on the ignite and pytorch frameworks. These frameworks implement what we consider to be best practice for general deep learning functionality. MONAI builds on these frameworks with a strong focus on medical applications. As such, it is a good idea to consider whether your functionality is medical-application specific or not. General deep learning functionality may be better off in pytorch; you can find their contribution guidelines (here)[https://pytorch.org/docs/stable/community/contribution_guide.html]
+
 ### Pull request early
 
 We encourage you to create pull requests early. It helps us track the contributions under development, whether they are ready to be merged or not. Tag your pull request as `[WIP]` until it is ready for formal review.
