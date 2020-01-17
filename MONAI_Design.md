@@ -140,7 +140,7 @@ Each concrete design topic is covered in its own sub-page, linked below:
    * [Layers](MONAI_Layer_Design) - **Active**
    * [Layer factory design](MONAI_Layer_Factory_Design) - **Proposal**
    * [Networks](Monai_Network_Design) - **Proposal**
-   * [Telemetry](MONAI_Telemetry_Design) - **Proposal**
+   * [Metrics](MONAI_Metric_Design) - **Proposal**
 
 ### Layer configurability
 ```diff
