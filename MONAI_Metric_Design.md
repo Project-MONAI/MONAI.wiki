@@ -21,7 +21,7 @@ There are a lot of useful examples in Eric's ptproto code that show how a rich s
 * Creating SummaryWriter like wrappers for outputting to jupyter
 * Providing interactive visualisation capabilities (often a pain point for people unfamiliar with jupyter)
 
-# Metrics
+## Metrics
 
 Ignite comes with a metric mechanism that we should consider as a baseline to extend from, if extension is required. The core of this is the [Metric](https://github.com/pytorch/ignite/blob/master/ignite/metrics/metric.py) class. The key activity we need to go through is identifying use-cases that it doesn't readily fit, so that we can determine whether an extension is required.
 
