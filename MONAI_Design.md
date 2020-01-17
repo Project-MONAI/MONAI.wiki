@@ -87,7 +87,7 @@ Mainstream features such as adaptive learning rates are also candidate pieces of
 ```diff
 - TODO: code examples and more detail for all of the following subsections
 ```
-In order to meet the design goals set down by the user pathways, the MONAI codebase should be demonstrative of what we think are best practices uses of the API. One of it's strengths should be the rich set of applications that are developed through the components that we build, as they represent exemplars for others to follow.
+In order to meet the design goals set down by the user pathways, the MONAI codebase should be demonstrative of what we think are best practices uses of the API. One of its strengths should be the rich set of applications that are developed through the components that we build, as they represent exemplars for others to follow.
 There are a number of aspects to be considered here:
 1. Consistent validation of parameters
 2. Clear and consistent reporting of validation failures
@@ -126,6 +126,8 @@ The following aspects are all considered configurable:
 
 ***
 # Components
+
+This section documents the concrete designs / design proposals for different aspects of Monai. 
 
 Each concrete design aspect is covered in its own sub-page, linked below:
  * [Preprocessor design](MONAI_Preprocessor_Design)
