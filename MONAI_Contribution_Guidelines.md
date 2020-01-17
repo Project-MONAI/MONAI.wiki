@@ -19,3 +19,8 @@ We encourage you to create pull requests early. It helps us track the contributi
 All new functionality should be accompanied by an appropriate set of tests. MONAI functionality has plenty of unit tests from which you can draw inspiration, and you can reach out to us if you are unsure of how to proceed with testing.
 
 
+## The contribution process
+
+Your contribution procedure can be found (here)[MVP_Contibution_Guidelines]
+
+
