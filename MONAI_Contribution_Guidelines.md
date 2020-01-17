@@ -8,7 +8,7 @@ This documentation is intended for individuals and institutions interested in co
 
 ### Communicate with us
 
-We are happy to talk with you about your needs for MONAI and your ideas for contributing to the project. One way to do this is to create an issue discussing your thoughts. It might be that y
+We are happy to talk with you about your needs for MONAI and your ideas for contributing to the project. One way to do this is to create an issue discussing your thoughts. It might be that a very similar feature is under development or already exists, so an issue is a great starting point.
 
 ### Pull request early
 
