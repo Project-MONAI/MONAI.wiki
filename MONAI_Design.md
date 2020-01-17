@@ -4,7 +4,7 @@
  * [Routes to using MONAI](#Routes-to-using-MONAI)
  * [How MONAI adds value](#How-MONAI-adds-value)
  * [High level MONAI design](#MONAI-design)
- * [Design pages](#Design-pages)
+ * [Concrete design by topic](#Concrete-design-by-topic)
 
 # Introduction
 
@@ -125,7 +125,7 @@ The following aspects are all considered configurable:
 ```
 
 ***
-# Design pages
+# Concrete design by topic
 
 This section documents the concrete designs / design proposals for different topics of Monai design. Design is actively ongoing for many topics, so you can find a summary of all design topics here and their current status, as well as links to the specific pages.
 
@@ -136,10 +136,11 @@ This section documents the concrete designs / design proposals for different top
 
 Each concrete design topic is covered in its own sub-page, linked below:
  * By functionality
-   * [Preprocessor design](MONAI_Preprocessor_Design) - **Active**
-   * [Layer design](MONAI_Layer_Design) - **Active**
+   * [Preprocessors](MONAI_Preprocessor_Design) - **Active**
+   * [Layers](MONAI_Layer_Design) - **Active**
    * [Layer factory design](MONAI_Layer_Factory_Design) - **Proposal**
-   * [Network design](Monai_Network_Design) - **Proposal**
+   * [Networks](Monai_Network_Design) - **Proposal**
+   * [Telemetry](MONAI_Telemetry_Design) - **Proposal**
 
 ### Layer configurability
 ```diff
