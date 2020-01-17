@@ -1,26 +1,26 @@
-Pytorch is very much unopinionated in how networks are defined. It provides ```nn.Module``` as a base class from which to create a network, and a few methods that must be implemented, but there is no prescribed pattern for initialising networks. As such, network design is something that we should agree on for MONAI based on what we view as best practice, and which doesn't break the MONAI design philosophy without good reason.
+# Networks
 
-It is also an excellent opportunity to provide a set of conventions and helper technologies that work around the difficulties of defining flexible and powerful network implementations. Although trivial, inflexible network implementations are easy enough, we can give users a toolset that makes it much easier to build well-engineered, flexible networks.
+## Overview
+
+Networks are a place in the design where a number of design decisions converge. They represent a choke point in the design where any issues around the design of layers and layer factories will manifest in issues when trying to find reusable elements to networks.
+
+Network functionality represents a major design opportunity for MONAI. Pytorch is very much unopinionated in how networks are defined. It provides `Module` as a base class from which to create a network, and a few methods that must be implemented, but there is no prescribed pattern nor much helper functionality for initialising networks. This leaves a lot of room for defining some useful 'best practice' patterns for constructing new networks in MONAI. Although trivial, inflexible network implementations are easy enough, we can give users a toolset that makes it much easier to build well-engineered, flexible networks, and demonstrate their value by committing to use them in the networks that we build
 
 ### Sub-topics
 
- * Defining layered networks
- * Iterative to recursive layer mappers
- * Layer factories
-
-## Networks
-
-### Overview
-
-Networks are a place in the design where a number of design decisions converge. They represent a choke point in the design where any issues around the design of layers and layer factories will manifest in issues when trying to find reusable elements to networks. There are a number of design areas to consider
-Networks represent a major design opportunity; pytorch just provides Module, which must be overridden and its undemanding API implemented. This leaves a lot of room for defining some useful 'best practice' patterns for constructing new networks in MONAI:
 * Network API conventions & configurability
-* Network structural abstractions
-  * Sequential
-  * Nested
-  * Customisation points
+  * Defining 'dimension-agnostic' networks
+* Network architecture
+ * Handling pytorch complexities
+   * Use of `Sequential`
+   * Use of `__setattr__`
+ * Structural composition
+   * Conventions for defining layered networks
+   * Iterative definition fed to recursive layer definition
+   * Use of factories to specify interchangable components
+ * Shape helpers
   
-### Discussion
+## Discussion
  * Structural abstractions
    * **BenM**:
      * One area that we might consider is whether there are useful abstractions that can make it easier for implementors to create nested networks
