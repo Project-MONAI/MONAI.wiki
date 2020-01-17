@@ -3,8 +3,8 @@
  * [Design philosophy](#Design-philosophy)
  * [Routes to using MONAI](#Routes-to-using-MONAI)
  * [How MONAI adds value](#How-MONAI-adds-value)
- * [MONAI design](#MONAI-design)
- * [Components](#Components)
+ * [High level MONAI design](#MONAI-design)
+ * [Design pages](#Design-pages)
 
 # Introduction
 
@@ -125,7 +125,7 @@ The following aspects are all considered configurable:
 ```
 
 ***
-# Components
+# Design pages
 
 This section documents the concrete designs / design proposals for different aspects of Monai. 
 
