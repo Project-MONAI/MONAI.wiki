@@ -21,6 +21,6 @@ All new functionality should be accompanied by an appropriate set of tests. MONA
 
 ## The contribution process
 
-Your contribution procedure can be found [here](MVP-tasks-collaboration-guidelines)
+The contribution procedure can be found [here](MVP-tasks-collaboration-guidelines).
 
 
