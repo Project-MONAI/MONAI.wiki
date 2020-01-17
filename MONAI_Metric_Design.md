@@ -21,6 +21,7 @@ There are a lot of useful examples in Eric's ptproto code that show how a rich s
 * Creating SummaryWriter like wrappers for outputting to jupyter
 * Providing interactive visualisation capabilities (often a pain point for people unfamiliar with jupyter)
 
-# Interacting with layers
+# Metrics
 
-Ignite provides the `Metric` class as the base for metric calculation. Unless there are critical limitations to this functionality, Metric is the starting point for proposed telemetry functionality.
+Ignite comes with a metric mechanism that we should consider as a baseline to extend from, if extension is required. The core of this is the [Metric](https://github.com/pytorch/ignite/blob/master/ignite/metrics/metric.py) class. The key activity we need to go through is identifying use-cases that it doesn't readily fit, so that we can determine whether an extension is required.
+
