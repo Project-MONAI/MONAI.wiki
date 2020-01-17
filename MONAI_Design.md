@@ -1,4 +1,4 @@
-#Table of Contents
+# Table of Contents
  * [Introduction](#Introduction)
  * [Design philosophy](#Design-philosophy)
  * [Routes to using MONAI](#Routes-to-using-MONAI)
