@@ -13,7 +13,7 @@ Ideally, the new branch should be based on the latest `master` branch.
 1. Reviewer and contributor may have discussions back and forth until all comments addressed.
 1. Wait for the pull request to be merged.
 
-- _Coding-style_: is checked by [these flake8 commands](https://github.com/Project-MONAI/MONAI/blob/master/.github/workflows/pythonapp.yml#L22-L27), using [a flake8 configuration](https://github.com/Project-MONAI/MONAI/blob/master/.flake8) similar to the pytorch project's.
+- _Coding-style_ is checked by [these flake8 commands](https://github.com/Project-MONAI/MONAI/blob/master/.github/workflows/pythonapp.yml#L22-L27), using [a flake8 configuration](https://github.com/Project-MONAI/MONAI/blob/master/.flake8) similar to those of pytorch project.
 - _License information_: all source files should start with this paragraph:
 ```
 # Copyright 2020 MONAI Consortium
