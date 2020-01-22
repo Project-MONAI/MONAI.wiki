@@ -28,4 +28,17 @@ i = normalise(i)
 i, m = deform(i, m)
 ```
 
+### Return dicts
+
+```
+# load returns dict, normalise takes single arg; deform takes image and matrix and returns dict
+d = load(f)
+d['image'] = normalise(d['image'])
+d = deform(d)
+
+# load returns dict, normalise takes **kwargs, deform takes **kwargs and returns dict#
+d = load(f)
+d = normalise(d)
+d = deform(d)
+```
 
