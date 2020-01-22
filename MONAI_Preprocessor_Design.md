@@ -44,7 +44,18 @@ d = deform(d)
 
 If preprocessor transforms are called as vanilla function calls, the most natural syntax is achieved when we use vanilla python style functions and return multiple values a tuples. The reason that we don't necessarily wish to do this is that a number of frameworks, such as torchvision, tend to provide compositional functionality whereby a list of transforms is put together and passed to a transform compositor, as follows:
 ```
-tx = transforms.Compose([load, normalise, deform])
+tx = transforms.Compose([Load(), Normalise(), Deform()])
 ```
-In torchvision this works because all transforms take a single argument at call time (the tensor) and return a single argument after being called. If this cannot be relied upon, then, we need to make clever use of tuples or dictionaries 
+In torchvision this works because all transforms take a single argument at call time (the tensor) and return a single argument after being called. If this cannot be relied upon, then, we need to make clever use of tuples or dictionaries.
+
+```
+def normalize(img, **kunused):
+
+  # do work on 'img'
+
+  kunused['img'] = img
+  return kunused
+```
+
+
 
