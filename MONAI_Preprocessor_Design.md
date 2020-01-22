@@ -5,3 +5,27 @@ The functionality for preprocessors / transforms is spread across multiple parts
  * ```Sampler```, the base class for all of the torch.utils.data sampler layers similarly descends directly from object and simply requires that ```__iter__``` and ```__len__``` are implemented.
 
 This unsophisticated approach allows us to potentially build some very useful functionality on top of the vanilla torch/torchvision functionality.
+
+## Design questions
+
+### What is 'vanilla' in terms of preprocessors?
+
+### Returning tuples
+```
+# load returns tuple; normalise takes single arg; deform takes image and matrix
+t = load(f)
+i = normalise(t[0])
+t = deform(i, t[1])
+
+# load returns tuple; normalise takes *args, deform takes *args
+t = load(f)
+t = normalise(*t)
+t = deform(t)
+
+# load returns tuple; normalise takes single arg; deform takes image and matrix
+i, m = load(f)
+i = normalise(i)
+i, m = deform(i, m)
+```
+
+
