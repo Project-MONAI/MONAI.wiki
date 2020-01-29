@@ -15,14 +15,14 @@ Our design choices are therefore as follows:
 ## Key functionality
 
 1. Pre-processing / augmentation
-  a. Normalisation techniques
-  b. Spatial augmentation
-    i. Affine deformations
-    ii. Non-affine deformations
-  c. Intensity augmentation
+    a. Normalisation techniques
+    b. Spatial augmentation
+        i. Affine deformations
+        ii. Non-affine deformations
+    c. Intensity augmentation
 2. Patches
-  a. Patch sampling
-  b. Grid sampling
+    a. Patch sampling
+    b. Grid sampling
 3. Multiple workers
 
 
