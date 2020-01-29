@@ -1,12 +1,30 @@
 ## Preprocessor Design
 
-The functionality for preprocessors / transforms is spread across multiple parts of ```pytorch``` and related libraries. ```torchvision``` does a lot of the heavy lifting for data augmentation and ```torch.utils.data``` handles sampling approaches:
+The functionality for preprocessors / transforms is spread across multiple parts of ```pytorch``` and related libraries. ```torchvision``` does a lot of the heavy lifting for data augmentation in the non-medical imaging world, and ```torch.utils.data``` handles sampling approaches:
  * Torchvision doesn't have a fancy underlying base class for image manipulation and only requires that ```__call__``` is implemented
+ * Torchvision's preprocessing layers are designed primarily around non-medical computer vision applications
  * ```Sampler```, the base class for all of the torch.utils.data sampler layers similarly descends directly from object and simply requires that ```__iter__``` and ```__len__``` are implemented.
 
-This unsophisticated approach allows us to potentially build some very useful functionality on top of the vanilla torch/torchvision functionality.
+Our design choices are therefore as follows:
+ 1. Implement preprocessing layers on the core of torchvision
+ 2. Implement torchvision like functionality
+ 3. Determine that there is a better way to handle preprocessing that is better suited to medical data
 
 ## Design questions
+
+## Key functionality
+
+1. Pre-processing / augmentation
+  a. Normalisation techniques
+  b. Spatial augmentation
+    i. Affine deformations
+    ii. Non-affine deformations
+  c. Intensity augmentation
+2. Patches
+  a. Patch sampling
+  b. Grid sampling
+3. Multiple workers
+
 
 ### What is 'vanilla' in terms of preprocessors?
 
