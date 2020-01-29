@@ -1,6 +1,6 @@
 ## Preprocessor Design
 
-**Note: the authors of this page understand that 'preprocessor' is a term that some people consider relates primarily to offline preparation of data. This page uses the term preprocessor as a general term for a step of activity that is being carried out on data, either offline or during the execution of a model in any capacity.**
+*Note: the authors of this page understand that 'preprocessor' is a term that some people consider relates primarily to offline preparation of data. This page uses the term preprocessor as a general term for a step of activity that is being carried out on data, either offline or during the execution of a model in any capacity.*
 
 The functionality for preprocessors / transforms is spread across multiple parts of ```pytorch``` and related libraries. ```torchvision``` does a lot of the heavy lifting for data augmentation in the non-medical imaging world, and ```torch.utils.data``` handles sampling approaches:
  * Torchvision doesn't have a fancy underlying base class for image manipulation and only requires that ```__call__``` is implemented
