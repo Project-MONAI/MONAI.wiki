@@ -1,6 +1,26 @@
-## Preprocessor Design
+# Introduction
 
-*Note: the authors of this page understand that 'preprocessor' is a term that some people consider relates primarily to offline preparation of data. This page uses the term preprocessor as a general term for a step of activity that is being carried out on data, either offline or during the execution of a model in any capacity.*
+This page discusses the design of the preprocessing capabilities of MONAI. As of this revision of the page, this is entirely under discussion at this point in time and people are encouraged to contribute to / debate the current design thinking.
+
+--
+# Key functionality
+
+1. Preprocessing / augmentation
+    1. Normalisation techniques
+    1. Spatial augmentation
+        1. Affine deformations
+        1. Non-affine deformations
+    1. Intensity augmentation
+1. Patches
+    1. Patch sampling
+    1. Grid sampling
+1. Data formats
+    1. First-class nifti support
+    1. First-class npz support
+1. Multiple workers
+
+--
+# Preprocessor Design Background
 
 The functionality for preprocessors / transforms is spread across multiple parts of ```pytorch``` and related libraries. ```torchvision``` does a lot of the heavy lifting for data augmentation in the non-medical imaging world, and ```torch.utils.data``` handles sampling approaches:
  * Torchvision doesn't have a fancy underlying base class for image manipulation and only requires that ```__call__``` is implemented
@@ -14,21 +34,6 @@ Our design choices are therefore as follows:
 
 ## Design questions
 
-## Key functionality
-
-1. Pre-processing / augmentation
-    1. Normalisation techniques
-    1. Spatial augmentation
-        1. Affine deformations
-        1. Non-affine deformations
-    1. Intensity augmentation
-1. Patches
-    1. Patch sampling
-    1. Grid sampling
-1. Data formats
-    1. First-class nifti support
-    1. First-class npz support
-1. Multiple workers
 
 
 ### What is 'vanilla' in terms of preprocessors?
