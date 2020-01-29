@@ -15,15 +15,15 @@ Our design choices are therefore as follows:
 ## Key functionality
 
 1. Pre-processing / augmentation
-    a. Normalisation techniques
-    b. Spatial augmentation
-        i. Affine deformations
-        ii. Non-affine deformations
-    c. Intensity augmentation
-2. Patches
-    a. Patch sampling
-    b. Grid sampling
-3. Multiple workers
+    1. Normalisation techniques
+    1. Spatial augmentation
+        1. Affine deformations
+        1. Non-affine deformations
+    1. Intensity augmentation
+1. Patches
+    1. Patch sampling
+    1. Grid sampling
+1. Multiple workers
 
 
 ### What is 'vanilla' in terms of preprocessors?
