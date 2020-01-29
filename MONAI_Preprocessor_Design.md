@@ -20,10 +20,19 @@ This page discusses the design of the preprocessing capabilities of MONAI. As of
 
 # Preprocessor Design Background
 
-The functionality for preprocessors / transforms is spread across multiple parts of ```pytorch``` and related libraries. ```torchvision``` does a lot of the heavy lifting for data augmentation in the non-medical imaging world, and ```torch.utils.data``` handles sampling approaches:
+The functionality for preprocessors / transforms is spread across multiple parts of ```pytorch``` and related libraries.
+
+### Pytorch
+
+```DataLoader``` is the pytorch-provided class that combines dataset and sampler functionality, and which provides iteration over the dataset. MONAI functionality should be compatible with DataLoader, although we are potentially free to subclass from it if there is additional functionality that we consider key which cannot be realised with the standard ```DataLoader``` class.
+
+```DataSet`` and its subclasses ```IterableDataset``` and ```MapDataSet``` are similarly core pytorch functionality that all preprocessors should be compatible with. It is quite normal to further subclass these classes for specific applications.
+
+### Torchvision
+```torchvision``` does a lot of the heavy lifting for data augmentation *in the non-medical imaging world*, and ```torch.utils.data``` handles sampling approaches:
  * Torchvision doesn't have a fancy underlying base class for image manipulation and only requires that ```__call__``` is implemented
- * Torchvision's preprocessing layers are designed primarily around non-medical computer vision applications
  * ```Sampler```, the base class for all of the torch.utils.data sampler layers similarly descends directly from object and simply requires that ```__iter__``` and ```__len__``` are implemented.
+Torchvision preprocessors are designed for use for generic images rather than medical data, and so we don't propose that the library should be part of the prerequisites for MONAI, but our layers should be compatible unless there is a show-stopping reason uncovered in the design process as to why they shouldn't be. It is likely that people with existing codebases who want to adopt MONAI will be doing so for medical-data-specific preprocessors. Making our preprocessors compatible with torchvision helpers such as ```Compose``` is therefore desirable.
 
 Our design choices are therefore as follows:
  1. Implement preprocessing layers on the core of torchvision
