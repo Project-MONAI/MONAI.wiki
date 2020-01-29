@@ -23,6 +23,9 @@ Our design choices are therefore as follows:
 1. Patches
     1. Patch sampling
     1. Grid sampling
+1. Data formats
+    1. First-class nifti support
+    1. First-class npz support
 1. Multiple workers
 
 
