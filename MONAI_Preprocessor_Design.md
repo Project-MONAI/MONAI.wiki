@@ -58,6 +58,7 @@ def __call__(self, img):
         img = t(img)
     return img
 ```
+Other libraries do not restrict themselves to this convention, and indeed, it isn't necessarily desirable to do so.
 
 Within the medical deep learning space [MIC-DKFZ/batchgenerators](https://github.com/MIC-DKFZ/batchgenerators) takes an approach where each transform takes a dictionary and returns a dictionary. It therefore has to provide its own `Compose` function, that passes `**kwargs` to the `__call__` methods of the transforms being composed.
 
@@ -67,9 +68,6 @@ def __call__(self, **data_dict):
         data_dict = t(**data_dict)
     return data_dict
 ```
-
-Other libraries do not restrict themselves to this convention, and indeed, it isn't necessarily desirable to do so.
-
 
 ### Returning tuples
 ```
