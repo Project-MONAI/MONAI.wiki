@@ -50,26 +50,8 @@ A vanilla pytorch preprocessor pipeline looks like the following:
  * `torchvision.Compose` is typically used to create a pipeline of preprocessor stages; this is typically what is passed to the `transform` argument of the `Dataset` derived subclass
    * For more complex pipelines, `torchvision.transforms.functional` can be used (TODO: example here)
 
-`torchvision` transforms are all implemented so that `__call__` takes a single argument and returns a single argument. `Compose` is implemented with this assumption in mind.
-
-```
-def __call__(self, img):
-    for t in self.transforms:
-        img = t(img)
-    return img
-```
-Other libraries do not restrict themselves to this convention, and indeed, it isn't necessarily desirable to do so.
-
-Within the medical deep learning space [MIC-DKFZ/batchgenerators](https://github.com/MIC-DKFZ/batchgenerators) takes an approach where each transform takes a dictionary and returns a dictionary. It therefore has to provide its own `Compose` function, that passes `**kwargs` to the `__call__` methods of the transforms being composed.
-
-```
-def __call__(self, **data_dict):
-    for t in self.transforms:
-        data_dict = t(**data_dict)
-    return data_dict
-```
-
-### Returning tuples
+### Without Compose
+#### Returning tuples
 ```
 # 1. load returns tuple; normalise takes single arg; deform takes image and matrix
 t = load(f)
@@ -87,7 +69,7 @@ i = normalise(i)
 i, m = deform(i, m)
 ```
 
-### Return dicts
+#### Return dicts
 
 ```
 # 4. load returns dict, normalise takes single arg; deform takes image and matrix and returns dict
@@ -101,19 +83,30 @@ d = normalise(d)
 d = deform(d)
 ```
 
-If preprocessor transforms are called as vanilla function calls, the most natural syntax is achieved when we use vanilla python style functions and return multiple values as tuples. The reason that we don't necessarily wish to do this is that a number of frameworks, such as torchvision, tend to provide compositional functionality whereby a list of transforms is put together and passed to a transform compositor, as follows:
-```
-tx = transforms.Compose([Load(), Normalise(), Deform()])
-```
-In torchvision this works because all transforms take a single argument at call time (the tensor) and return a single argument after being called. If this cannot be relied upon, then, we need to make clever use of tuples or dictionaries.
+Without 'Compose', the cleanest syntax is achieved through implementing all transforms as vanilla function calls, but this is not typical.
+
+### Use of Compose
+
+As mentioned, transform libraries tend to have `Compose` functionality that places strong design constraints on the transforms that those libraries have. The different approaches taken mean that it is hard to take a single approach that also somehow avoids any cognitive burden on the transform writer
+
+`torchvision` transforms are all implemented so that `__call__` takes a single argument and returns a single argument. `torchvision.transforms.Compose` is implemented with this assumption in mind.
 
 ```
-def normalize(img, **kunused):
+def __call__(self, img):
+    for t in self.transforms:
+        img = t(img)
+    return img
+```
 
-  # do work on 'img'
+Other libraries do not restrict themselves to this convention, and indeed, it isn't necessarily desirable to do so.
 
-  kunused['img'] = img
-  return kunused
+Within the medical deep learning space [MIC-DKFZ/batchgenerators](https://github.com/MIC-DKFZ/batchgenerators) takes an approach where each transform takes a dictionary and returns a dictionary. It therefore has to provide its own `Compose` function, that passes `**kwargs` to the `__call__` methods of the transforms being composed.
+
+```
+def __call__(self, **data_dict):
+    for t in self.transforms:
+        data_dict = t(**data_dict)
+    return data_dict
 ```
 
 ### Canonical preprocessor formats
@@ -128,5 +121,3 @@ def pre(image, tx, *oargs, **okwargs):
 
     return {**{'image': a, 'tx': b}, **okwargs}
 ```
-
-
