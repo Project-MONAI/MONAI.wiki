@@ -69,6 +69,19 @@ def __call__(self, **data_dict):
     return data_dict
 ```
 
+### Canonical preprocessor formats
+
+Given a dictionary approach, a canonical form for preprocessor functions that pass
+through other arguments unaltered will look something like the following:
+
+```
+def pre(image, tx, *oargs, **okwargs):
+    image = #work on image
+    tx = #work on tx
+
+    return {**{'image': a, 'tx': b}, **okwargs}
+```
+
 ### Returning tuples
 ```
 # 1. load returns tuple; normalise takes single arg; deform takes image and matrix
