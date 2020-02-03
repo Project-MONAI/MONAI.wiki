@@ -69,19 +69,6 @@ def __call__(self, **data_dict):
     return data_dict
 ```
 
-### Canonical preprocessor formats
-
-Given a dictionary approach, a canonical form for preprocessor functions that pass
-through other arguments unaltered will look something like the following:
-
-```
-def pre(image, tx, *oargs, **okwargs):
-    image = #work on image
-    tx = #work on tx
-
-    return {**{'image': a, 'tx': b}, **okwargs}
-```
-
 ### Returning tuples
 ```
 # 1. load returns tuple; normalise takes single arg; deform takes image and matrix
@@ -114,7 +101,7 @@ d = normalise(d)
 d = deform(d)
 ```
 
-If preprocessor transforms are called as vanilla function calls, the most natural syntax is achieved when we use vanilla python style functions and return multiple values a tuples. The reason that we don't necessarily wish to do this is that a number of frameworks, such as torchvision, tend to provide compositional functionality whereby a list of transforms is put together and passed to a transform compositor, as follows:
+If preprocessor transforms are called as vanilla function calls, the most natural syntax is achieved when we use vanilla python style functions and return multiple values as tuples. The reason that we don't necessarily wish to do this is that a number of frameworks, such as torchvision, tend to provide compositional functionality whereby a list of transforms is put together and passed to a transform compositor, as follows:
 ```
 tx = transforms.Compose([Load(), Normalise(), Deform()])
 ```
@@ -128,3 +115,18 @@ def normalize(img, **kunused):
   kunused['img'] = img
   return kunused
 ```
+
+### Canonical preprocessor formats
+
+Given a dictionary approach, a canonical form for preprocessor functions that pass
+through other arguments unaltered will look something like the following:
+
+```
+def pre(image, tx, *oargs, **okwargs):
+    image = #work on image
+    tx = #work on tx
+
+    return {**{'image': a, 'tx': b}, **okwargs}
+```
+
+
