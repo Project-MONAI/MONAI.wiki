@@ -5,7 +5,7 @@ This page discusses the design of the preprocessing capabilities of MONAI. As of
 ## Table of Contents
 
 * [Key functionality](#Key-functionality)
-* [Preprocessor design](#Preprocessor-design)
+* [Preprocessor design challenges](#Preprocessor-design-challenges)
 * [Composable affine transforms and deformations](#Composable-affine-transforms-and-deformations)
 
 # Key functionality
@@ -24,7 +24,7 @@ This page discusses the design of the preprocessing capabilities of MONAI. As of
     1. First-class npz support
 1. Multiple workers
 
-# Preprocessor Design Background
+# Preprocessor Design Challenges
 
 The functionality for preprocessing is spread across multiple parts of `pytorch` and related libraries.
 
