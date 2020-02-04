@@ -115,9 +115,18 @@ Given a dictionary approach, a canonical form for preprocessor functions that pa
 through other arguments unaltered will look something like the following:
 
 ```
-def pre(image, tx, *oargs, **okwargs):
+def deform(image, tx, *oargs, **okwargs):
     image = #work on image
     tx = #work on tx
 
     return {**{'image': a, 'tx': b}, **okwargs}
+```
+
+The dictionary approach also makes it harder to work with non-dictionary based transforms that don't pass unused arguments through. For these, an adaptor of some kind might be required:
+
+```
+def adaptor(fn, in_names, out_names):
+  to = {}
+  for n in in_names:
+    
 ```
