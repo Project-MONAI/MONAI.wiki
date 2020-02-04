@@ -2,6 +2,12 @@
 
 This page discusses the design of the preprocessing capabilities of MONAI. As of this revision of the page, this is entirely under discussion at this point in time and people are encouraged to contribute to / debate the current design thinking.
 
+## Table of Contents
+
+[Key functionality](#Key-functionality)
+[Preprocessor design](#Preprocessor-design)
+[Composable affine transforms and deformations](#Composable-affine-transforms-and-deformations)
+
 # Key functionality
 
 1. Preprocessing / augmentation
@@ -172,21 +178,29 @@ Instead of using Compose, we could create a class that performs the same functio
 ```
 def Preprocessor:
   def __init__(self):
-    self.msd = MRISegDataset(...)
     self.norm = Normalise(...)
     self.rotn = Rotate(...)
     self.flip = Flip(...)
 
   def __call__(self, input):
-    image, seg = self.msd(input)
     image = self.norm(image)
     inputs = np.stack(image, seg)
     inputs = self.rotn(inputs)
     inputs = self.flip(inputs)
+
+d = Dataset(..., transform=Preprocessor())
 ```
 
+Consider this a sketch at the moment; there is a lot of momentum in the community for use of some form of Compose method or other, but it should be considered an anti-pattern, for the following reasons:
+1. Most transform pipelines for supervised applications contain layers that don't act on all 'channels'
+2. Compose doesn't make this distinction and forces a linear call chain on the pipeline
+3. The transform functionality must then be polluted with knowledge of how they are being called, which shouldn't be necessary
 
-### Composable affine transforms and deformations
+#### Augmenting Compose as another approaches
+
+It may be possible to resolve this problem by adding a small, additional amount of functionality to Compose. <TODO> compose non-linear pipeline out of linear Compose-able elements.
+
+# Composable affine transforms and deformations
 
 Graphics engines generally work on the idea that a series of affine transforms can be represented as a homogeneous matrix representing the accumulation of operations applied in a specific order. This is typically known as a transform stack. Operations can be pushed to and popped off the stack, resulting in the compound matrix.
 
