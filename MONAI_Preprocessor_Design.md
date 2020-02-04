@@ -189,15 +189,15 @@ The complexity here arises because we force a linear dataflow onto a non-linear 
 Instead of using Compose, we could create a class that performs the same functionality and is invoked as a function call at data loading time.
 
 ```
-def Preprocessor:
+class Preprocessor:
   def __init__(self):
     self.norm = Normalise(...)
     self.rotn = Rotate(...)
     self.flip = Flip(...)
 
-  def __call__(self, input):
-    image = self.norm(image)
-    inputs = np.stack(image, seg)
+  def __call__(self, inputs):
+    image = self.norm(inputs['image'])
+    inputs = np.stack(image, inputs['seg'])
     inputs = self.rotn(inputs)
     inputs = self.flip(inputs)
 
