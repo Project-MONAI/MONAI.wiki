@@ -77,7 +77,6 @@ i, m = deform(i, m)
 ```
 
 #### Return dicts
-
 ```
 # 4. load returns dict, normalise takes single arg; deform takes image and matrix and returns dict
 d = load(f)
@@ -88,6 +87,15 @@ d = deform(d)
 d = load(f)
 d = normalise(d)
 d = deform(d)
+```
+
+#### Take dict as parameter and return dict
+```
+# 6. load returns dict, all methods take and return dicts
+d = load(f)
+d = normalise(d)
+d = image(d)
+d = matrix(d)
 ```
 
 Without 'Compose', the cleanest syntax is achieved through implementing all transforms as vanilla function calls, but this is not typical.
@@ -115,6 +123,10 @@ def __call__(self, **data_dict):
         data_dict = t(**data_dict)
     return data_dict
 ```
+
+When layers are written to take dictionaries explicitly, we are back to being able to use torchvision's `Compose` functionality again *provided that all transforms take and receive dictionaries*.
+
+In fact, without adaptor layers, there isn't a way to universally mix and patch transforms with different call philosophies.
 
 ### Canonical preprocessor formats
 
