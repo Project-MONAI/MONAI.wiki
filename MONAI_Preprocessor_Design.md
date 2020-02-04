@@ -115,11 +115,13 @@ Given a dictionary approach, a canonical form for preprocessor functions that pa
 through other arguments unaltered will look something like the following:
 
 ```
-def deform(image, tx, *oargs, **okwargs):
+def deform(image, tx, **okwargs):
     image = #work on image
     tx = #work on tx
 
-    return {**{'image': a, 'tx': b}, **okwargs}
+    args = dict(okwargs)
+    args.update({'image': a, 'tx': b})
+    return args
 ```
 
 The dictionary approach also makes it harder to work with non-dictionary based transforms that don't pass unused arguments through. For these, an adaptor of some kind might be required:
@@ -150,5 +152,45 @@ def adaptor(fn, in_names, out_names):
   return args
 ```
 
-###Transforms
-<TODO>Graphics pipeline style composible transforms
+### A more radical alternative to Compose
+
+Looking at the different design trade-offs when writing transforms, one thing that becomes apparent is that Compose forces most of the complexities onto transforms. Consider a situation where some transforms are applied to image data only and some are applied to both image data and segmentation:
+
+```
+  Compose([
+    MRISegDataset(...), # t is a dictionary that contains 'image' and 'seg' keywords
+    Normalise(...), # applied to image only
+    Rotate(...), # applied to image and seg
+    Flip(...) # applied to image and seg
+  ])
+```
+  
+The complexity here arises because we force a linear dataflow onto a non-linear set of function calls. We do this because we want those calls to be invoked by the DataLoader, potentially on multiple threads and in a way that takes advantage of IO completion.
+
+Instead of using Compose, we could create a class that performs the same functionality and is invoked as a function call at data loading time.
+
+```
+def Preprocessor:
+  def __init__(self):
+    self.msd = MRISegDataset(...)
+    self.norm = Normalise(...)
+    self.rotn = Rotate(...)
+    self.flip = Flip(...)
+
+  def __call__(self, input):
+    image, seg = self.msd(input)
+    image = self.norm(image)
+    inputs = np.stack(image, seg)
+    inputs = self.rotn(inputs)
+    inputs = self.flip(inputs)
+```
+
+
+### Composable affine transforms and deformations
+
+Graphics engines generally work on the idea that a series of affine transforms can be represented as a homogeneous matrix representing the accumulation of operations applied in a specific order. This is typically known as a transform stack. Operations can be pushed to and popped off the stack, resulting in the compound matrix.
+
+The cost of applying individual transforms (flips, rotations, etc.) as discrete operations results in unnecessary computation; the transform could be built instead and applied in its final form to the un-affine-transformed image.
+
+Deformations are different; they cannot be applied via a single matrix. Would such a design extend to deformations?
+
