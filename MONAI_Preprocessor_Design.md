@@ -149,3 +149,6 @@ def adaptor(fn, in_names, out_names):
 
   return args
 ```
+
+###Transforms
+<TODO>Graphics pipeline style composible transforms
