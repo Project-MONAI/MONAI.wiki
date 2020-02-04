@@ -126,7 +126,7 @@ def __call__(self, **data_dict):
 
 When layers are written to take dictionaries explicitly, we are back to being able to use torchvision's `Compose` functionality again *provided that all transforms take and receive dictionaries*.
 
-In fact, without adaptor layers, there isn't a way to universally mix and patch transforms with different call philosophies.
+In fact, without adaptor wrappers for transforms, there isn't a way to universally mix and patch transforms with different call philosophies.
 
 ### Canonical preprocessor formats
 
@@ -173,7 +173,7 @@ def adaptor(fn, in_names, out_names):
 
 ### A more radical alternative to Compose
 
-Looking at the different design trade-offs when writing transforms, one thing that becomes apparent is that Compose forces most of the complexities onto transforms. Consider a situation where some transforms are applied to image data only and some are applied to both image data and segmentation:
+Looking at the different design trade-offs when writing transforms, it becomes apparent is that Compose forces most of the complexities onto transforms. Consider a situation where some transforms are applied to image data only and some are applied to both image data and segmentation:
 
 ```
   Compose([
