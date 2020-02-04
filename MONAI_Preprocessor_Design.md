@@ -196,7 +196,7 @@ Consider this a sketch at the moment; there is a lot of momentum in the communit
 2. Compose doesn't make this distinction and forces a linear call chain on the pipeline
 3. The transform functionality must then be polluted with knowledge of how they are being called, which shouldn't be necessary
 
-#### Augmenting Compose as another approaches
+#### Augmenting Compose functionality as another approach
 
 It may be possible to resolve this problem by adding a small, additional amount of functionality to Compose. <TODO> compose non-linear pipeline out of linear Compose-able elements.
 
