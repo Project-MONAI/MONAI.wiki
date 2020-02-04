@@ -4,9 +4,9 @@ This page discusses the design of the preprocessing capabilities of MONAI. As of
 
 ## Table of Contents
 
-[Key functionality](#Key-functionality)
-[Preprocessor design](#Preprocessor-design)
-[Composable affine transforms and deformations](#Composable-affine-transforms-and-deformations)
+* [Key functionality](#Key-functionality)
+* [Preprocessor design](#Preprocessor-design)
+* [Composable affine transforms and deformations](#Composable-affine-transforms-and-deformations)
 
 # Key functionality
 
