@@ -7,6 +7,7 @@ This page discusses the design of the preprocessing capabilities of MONAI. As of
 * [Key functionality](#Key-functionality)
 * [Preprocessor design challenges](#Preprocessor-design-challenges)
 * [Composable affine transforms and deformations](#Composable-affine-transforms-and-deformations)
+* [Data sources](#Data-sources)
 
 # Key functionality
 
@@ -208,3 +209,7 @@ The cost of applying individual transforms (flips, rotations, etc.) as discrete 
 
 Deformations are different; they cannot be applied via a single matrix. Would such a design extend to deformations?
 
+# Data sources
+
+The main data format used in medical imaging is NIFTI. Key support should be provided for nifti file format loading and, in particluar, all of the complications that arise around q-form and s-form fields, and nifti's output through VTK.
+NiftyNet's reader handles some of these issues, but as far as the author of this page is aware, no reader exists that handles all of these perfectly. 
