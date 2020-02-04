@@ -128,5 +128,24 @@ The dictionary approach also makes it harder to work with non-dictionary based t
 def adaptor(fn, in_names, out_names):
   to = {}
   for n in in_names:
-    
+    to[n[1]] = args[n[0]]
+
+  # call a function that is not setup to handle *args/**kwargs
+  res = fn(**to)
+
+  # copy the args so we aren't destructively changing collections
+  args = dict(args)
+
+  # handle the different return types - this might need more workers
+  if isinstance(res, (list, tuple)):
+    for k,v in zip(rtn_names, res):
+      args[k] = v
+  elif isinstance(res, dict):
+    modres = {rtn_names[k] if k in rtn_names else k:v for k,v in res.items()}
+    args = args.copy()
+    args.update(mod_res)
+  else:
+    args[rtn_names] = res
+
+  return args
 ```
