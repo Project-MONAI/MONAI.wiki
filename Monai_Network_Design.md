@@ -25,7 +25,7 @@ Network functionality represents a major design opportunity for MONAI. Pytorch i
    * **BenM**:
      * One area that we might consider is whether there are useful abstractions that can make it easier for implementors to create nested networks
        * Ptproto has a very elegant way of creating unets, for example
-         * We might be able to factor out the structural essence of the the nested unet design so that it is just a matter of parameterising it with blocks for diffent functions:
+         * We might be able to factor out the structural essence of the the nested unet design so that it is just a matter of parameterising it with blocks for different functions:
            * Convolutional blocks
            * Downsampling & Upsampling blocks
            * Skip connections
