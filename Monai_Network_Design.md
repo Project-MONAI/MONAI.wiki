@@ -69,6 +69,8 @@ Every network type that comes from a paper should have a plain, 'unconfigurable'
 
 Outside of reference networks, which are implemented in a way that serves their particular purpose, our network implementations should have strong configurability as a primary goal. We should set standards of configurability that all such network implementation should meet, each of which is covered in a subsection.
 
+#### Restrictions of pytorch
+
 Layers need to be attributes of a module for pytorch to be able to recognise them. This affects all aspects of configurability, as number of layers and number of downsamples / upsamples both require extra hoops to be jumped through beyond merely adding layers to a list. Pytorch provides (at least) the following mechanisms:
  * `Module.__setattr__`
  * `Module.add_module`
@@ -92,20 +94,27 @@ class RecursiveModule(nn.Module):
 
 #### Modules
 
-Many networks have a natural modularity to them in terms of what is considered a 'unit' of computation. The variants of [ResNet block](https://towardsdatascience.com/residual-blocks-building-blocks-of-resnet-fd90ca15d6ec) are a good example of this. Such blocks should be replaceable modular elements in an overall network structure, as it is often the case that innovations on a base network architecture tend to vary in the nature of the blocks. Allowing modules to be a configurable element of a network design gives developers the means to experiment readily with innovations on existing Networks
+Many networks have a natural modularity to them in terms of what is considered a 'unit' of computation. The variants of [ResNet block](https://towardsdatascience.com/residual-blocks-building-blocks-of-resnet-fd90ca15d6ec) are a good example of this. Such blocks should be replaceable modular elements in an overall network structure, as it is often the case that innovations on a base network architecture tend to vary in the nature of the blocks. Allowing modules to be a configurable element of a network design gives developers the means to experiment readily with innovations on existing Networks.
 
-### Structure
+#### Structure
 
 Structural configurability can be separated into two subtypes:
  * Configuration of layer counts
- * Architectural Configuration
+ * Recursive network architectures
+
+Structural configurability is the area most impacted by pytorch's need to have layers be attributes of `nn.Module` instances. Layer counts are affected by this and any of the solutions mentioned above are potential candidates to solve this problem.
+
+Recursive network architectures are slightly more complex. Where layer counts represent a 'horizontal' configurability (aka network depth), down sample counts represent an example of 'vertical' configurability.
+
+##### Example: unet
+
+A Unet can be thought of as a recursive structure where each level of recursion is a given resolution.
 
 
 
 
 
 
-# OLD
 ### Sub-topics
 
 * Network API conventions & configurability
