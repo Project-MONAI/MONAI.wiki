@@ -112,6 +112,77 @@ A Unet can be thought of as a recursive structure where each level of recursion 
 
 [[images/unet_layers.svg]]
 
+Each resolution (achieved by downsampling) is a series of three concentric layers:
+ * A convolutional block (CB) that contains the convolutional Modules
+ * A convolutional layer (CL) that wraps the convolutional block with downsampling and upsampling modules
+ * A skipped layer (SL) that has two paths, one that goes through a skip module (nn.Identity or some other module that does work on the skip connection) and the convolutional layer that does the work, along with a concatenation
+
+ Eric's [UNet implementation](https://github.com/Project-MONAI/MONAI/blob/master/monai/networks/nets/unet.py) that we have used for a baseline configurable UNet does layering along these lines, through the calling of recursive functions.
+
+ Ben has been experimenting with ways of achieving a similar design but through an iterative approach. This is not part of any PR at this point, but looks like this:
+
+ ```
+ class SkippedLayer(nn.Module):
+
+    def __init__(self, inner):
+        super(SkippedLayer, self).__init__()
+        self.skip = nn.Identity()
+        self.inner = inner
+
+    def forward(self, t_input):
+        return self.skip(t_input) + self.inner(t_input)
+
+
+class ConvolutionalLayer(nn.Module):
+
+    def __init__(self, inner):
+        super(ConvolutionalLayer, self).__init__()
+        self.model([DownSample, inner, UpSample])
+
+    def forward(self, t_input):
+        return self.model(t_input)
+
+
+class ConvolutionalBlock(nn.Module):
+
+    def __init__(self, block_fn, enc_count, inner, dec_count):
+        super(ConvolutionalBlock, self).__init__()
+
+        if inner is not None:
+            self.model = nn.Sequential([block_fn() * enc_count] + [inner] + [block_fn() * dec_count])
+        else:
+            self.model = nn.Sequential([block_fn() * enc_count] + [block_fn() * dec_count])
+
+    def forward(self, t_input):
+        return self.model(t_input)
+
+    @staticmethod
+    def factory(*args, **kwargs):
+        return ConvolutionalBlock(*args, **kwargs)
+
+
+class UnetFramework(nn.Module):
+
+    def __init__(self, initial_fn, final_fn):
+        super(UnetFramework, self).__init__()
+
+        encoder_counts = [1, 2, 2, 4]
+        decoder_counts = [1, 1, 1, 2]
+        layers = []
+        for i in len(encoder_counts):
+            layers.append(SkippedLayer)
+            layers.append(ConvolutionalLayer)
+            layers.append(partial(ConvolutionalBlock.factory, ResNetBlock(), enc_count=encoder_counts[i], dec_count=decoder_counts[i]))
+
+        # TODO: refactor out into a function that wires up the blocks recursively from the specified array
+        inner = None
+        for layer in reversed(layers):
+            inner = layer(inner)
+        self.model = inner
+
+    def forward(self, t_input):
+        self.model(t_input)
+```
 
 
 
