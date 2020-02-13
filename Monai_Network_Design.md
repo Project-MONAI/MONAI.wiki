@@ -1,11 +1,111 @@
-# Networks
-
-## Overview
+# Introduction
 
 Networks are a place in the design where a number of design decisions converge. They represent a choke point in the design where any issues around the design of layers and layer factories will manifest in issues when trying to find reusable elements to networks.
 
 Network functionality represents a major design opportunity for MONAI. Pytorch is very much unopinionated in how networks are defined. It provides `Module` as a base class from which to create a network, and a few methods that must be implemented, but there is no prescribed pattern nor much helper functionality for initialising networks. This leaves a lot of room for defining some useful 'best practice' patterns for constructing new networks in MONAI. Although trivial, inflexible network implementations are easy enough, we can give users a toolset that makes it much easier to build well-engineered, flexible networks, and demonstrate their value by committing to use them in the networks that we build
 
+## Areas of functionality
+ * layers (covered [here](MONAI_Layer_Design))
+   * layer factories (covered [here](MONAI_Layer_Factory_Design))
+ * network definition
+   * compatibility with torchscript
+   * reference and configurable versions
+   * configurability
+     * modules
+       * blocks
+       * structure
+     * width
+     * depth
+     * rules-based configuration
+   * network structure
+     * dimension-agnosticism
+     * recursion vs iteration
+   * initialisation / model restore
+ * network support
+   * hyper-parameter search techniques
+   * higher-order training techniques
+     * adaptive loss schemes
+     * dynamic curriculum learning techniques
+
+## Roadmap
+
+ * MVP
+   * provision of layers
+   * provision of layer factories (if agreed upon)
+   * provision of reference network implementations
+   * provision of configurable network implementations sufficient for MVP
+     * configuration of modular blocks
+     * configuration of structure (layer counts etc.)
+   * provision of network utilities
+ * post-MVP
+   * higher-order training techniques
+   * refinement of configurable network implementations
+   * model size calculation
+ * longer term
+   * higher-order training techniques
+   * hyper-parameter search techniques
+
+
+# Topics
+
+## Layers and layer factories
+This topic is covered in detail [here](MONAI_Layer_Design) and [here](MONAI_Layer_Factory_Design).
+
+## Network definition
+
+### Compatibility with torchscript
+
+Compatibility with torchscript is a key capabilities. All mechanisms that we crease for constructing networks must be torchscript compatible, and this imposes restrictions on how such mechanisms are implemented. This can impact models using features such as:
+ * [tied weights](https://huggingface.co/transformers/torchscript.html)
+ * densely-connected network blocks (Eric please elaborate)
+
+We should do a full survey of torchscript-related issues that must be avoided in our network functionality
+
+### Reference Networks
+
+Every network type that comes from a paper should have a plain, 'unconfigurable' implementation the purpose of which is to allow people to replicate results, and be clear from an understanding standpoint. Such networks can also be used as regression test sources for more configurable network implementations.
+
+### Configurability
+
+Outside of reference networks, which are implemented in a way that serves their particular purpose, our network implementations should have strong configurability as a primary goal. We should set standards of configurability that all such network implementation should meet, each of which is covered in a subsection.
+
+Layers need to be attributes of a module for pytorch to be able to recognise them. This affects all aspects of configurability, as number of layers and number of downsamples / upsamples both require extra hoops to be jumped through beyond merely adding layers to a list. Pytorch provides (at least) the following mechanisms:
+ * `Module.__setattr__`
+ * `Module.add_module`
+ * `self.layers = nn.ModuleList()`
+ * `nn.Sequential`
+
+Other patterns also exist, such as modular recursion (TODO: Eric already has example like this in the codebase; reference them here).
+
+```
+class RecursiveModule(nn.Module):
+
+  def __init__(self, entries):
+    self.cur = entries[0]
+    self.next = RecursiveModule(entries[1:]) if len(entries) > 1 else None
+
+  def forward(self, t_input):
+    if self.next:
+      return self.next(self.cur(t_input))
+    return self.cur(t_input)
+```
+
+#### Modules
+
+Many networks have a natural modularity to them in terms of what is considered a 'unit' of computation. The variants of [ResNet block](https://towardsdatascience.com/residual-blocks-building-blocks-of-resnet-fd90ca15d6ec) are a good example of this. Such blocks should be replaceable modular elements in an overall network structure, as it is often the case that innovations on a base network architecture tend to vary in the nature of the blocks. Allowing modules to be a configurable element of a network design gives developers the means to experiment readily with innovations on existing Networks
+
+### Structure
+
+Structural configurability can be separated into two subtypes:
+ * Configuration of layer counts
+ * Architectural Configuration
+
+
+
+
+
+
+# OLD
 ### Sub-topics
 
 * Network API conventions & configurability
@@ -19,7 +119,7 @@ Network functionality represents a major design opportunity for MONAI. Pytorch i
    * Iterative definition fed to recursive layer definition
    * Use of factories to specify interchangable components
  * Shape helpers
-  
+
 ## Discussion
  * Structural abstractions
    * **BenM**:
@@ -33,3 +133,11 @@ Network functionality represents a major design opportunity for MONAI. Pytorch i
          * For structural patterns to be useful, we would need to have all of the necessary customisation points available
            * Specification of particular blocks is one thing, but there are other dimensions to this, such as adaptivity on a per-step / per-epoch basis
            * A proper list needs to be enumerated
+
+Considerations:
+* layer considerations
+  * factories
+* enhanced configurability
+* best practices / utilities for layering
+* getting around the issue that layers must be members of a module
+  * inheriting from nn.Sequential
