@@ -183,3 +183,20 @@ class UnetFramework(nn.Module):
     def forward(self, t_input):
         self.model(t_input)
 ```
+
+
+### Model Initialisation
+
+TODO
+
+
+### Model restore
+
+TODO
+
+## Network support
+
+Network support refers to everything around network design that supports sophisticalted use of networks. This includes:
+ * hyperparameter exploration
+ * adaptive loss techniques, especially those involving network outputs
+ * adaptive sample selection techniques such as curriculum learning, especially those involving network outputs
