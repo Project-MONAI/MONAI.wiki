@@ -110,6 +110,7 @@ Recursive network architectures are slightly more complex. Where layer counts re
 
 A Unet can be thought of as a recursive structure where each level of recursion is a given resolution.
 
+[[images/unet_layers.svg]]
 
 
 
