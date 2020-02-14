@@ -42,9 +42,10 @@ Specialised functionality is provided to make a user's life easier by providing 
 We expect users to arrive at Monai through one of three main routes. Our goal is to make it easy for them to use MONAI whichever way they choose to access it, and for them to be able to gradually adopt use of MONAI without ever facing a sudden, steep learning curve.
 
 ## Configuration route
-The user is initially using networks through configuration files and not interacting with the python API. Everything is done through modification of modular, intuitive configuration options:
+**Note: at this point in time, the initial release of MONAI will not have a configuration-based route to usage. This decision may change according to feedback**
+*The user is initially using networks through configuration files and not interacting with the python API. Everything is done through modification of modular, intuitive configuration options:
 1. The user adopts a 'MONAIRun' configured network as the starting point and makes changes to the configuration file to use with their particular dataset, potentially with a set of pre-trained weights
-2. The user eventually wants to tweak the existing application and make new changes that are not reflected in the config file
+2. The user eventually wants to tweak the existing application and make new changes that are not reflected in the config file*
 
 ## Existing network route
 The user has written networks in pytorch and wants to make use of MONAI functionality so that they don't have to write that code themselves. They want to use MONAI because it doesn't force them to rewrite their code-base:
