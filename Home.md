@@ -6,7 +6,7 @@ Users:
 * <TODO> What is MONAI?
 * <TODO> Why should I use MONAI?
 * <TODO> How do I use MONAI?
-  * <TODO> The configuration file route (to follow)
+  * ~~<TODO> The configuration file route (to follow)~~
   * <TODO> The code route
 
 Collaborators:
