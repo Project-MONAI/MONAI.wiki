@@ -134,7 +134,6 @@ This section documents the design of different components of MONAI. If you are i
 Each design topic is covered in its own sub-page, linked below:
 * [Preprocessors](MONAI_Preprocessor_Design)
 * [Layers](MONAI_Layer_Design)
-* [Layer factory design](MONAI_Layer_Factory_Design)
 * [Networks](Monai_Network_Design)
 * [Metrics](MONAI_Metric_Design)
 
