@@ -4,7 +4,7 @@
  * [Routes to using MONAI](#Routes-to-using-MONAI)
  * [How MONAI adds value](#How-MONAI-adds-value)
  * [High level MONAI design](#MONAI-design)
- * [Concrete design by topic](#Concrete-design-by-topic)
+ * [Concrete design discussions by topic](#Concrete-design-discussions-by-topic)
 
 # Introduction
 
@@ -125,22 +125,24 @@ The following aspects are all considered configurable:
 ```
 
 ***
-# Concrete design by topic
+# Concrete design discussions by topic
 
 This section documents the concrete designs / design proposals for different topics of Monai design. Design is actively ongoing for many topics, so you can find a summary of all design topics here and their current status, as well as links to the specific pages.
+
 
 ### Stages
  * **Proposal**: Proposals have been made for this design topic, but not actively discussed
  * **Active**: Design discussions are actively being scheduled and resolved
- * **Agreed**: Design for this area is effectively agreed (but still open to change if necessary)
+ * **Agreed**: Design for this area is effectively agreed (but still open to change if necessary) and subject to occasional review to ensure that the design continues to meet the needs of the software
 
 Each concrete design topic is covered in its own sub-page, linked below:
  * By functionality
-   * [Preprocessors](MONAI_Preprocessor_Design) - **Active**
-   * [Layers](MONAI_Layer_Design) - **Active**
-   * [Layer factory design](MONAI_Layer_Factory_Design) - **Proposal**
-   * [Networks](Monai_Network_Design) - **Proposal**
-   * [Metrics](MONAI_Metric_Design) - **Proposal**
+   * [Preprocessors](MONAI_Preprocessor_Design_Discussion) - **Active**
+   * [Layers](MONAI_Layer_Design_Discussion) - **Active**
+   * [Layer factory design](MONAI_Layer_Factory_Design_Discussion) - **Active**
+   * [Networks](Monai_Network_Design_Discussion) - **Active**
+   * [Metrics](MONAI_Metric_Design_Discussion) - **Active**
+
 
 ### Layer configurability
 ```diff
