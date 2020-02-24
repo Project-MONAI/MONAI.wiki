@@ -1,3 +1,7 @@
+we agree on some assumptions on the form of input data to the components,
+so that we save the efforts on user input validation, and make it easier to ensure the overall software quality.
+
+These apply to loss, metrics, transform (preprocessors), network modules:
 - all non-transform components assume input data shape [batch x channel x spatial_dims] 
 - transforms (except loader) assume input data shape [channel x spatial_dims] 
 - spatial_dims could be 0D 1D 2D 3D - 0D for [batch x channel] for classification labels 
