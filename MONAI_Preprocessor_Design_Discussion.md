@@ -279,6 +279,25 @@ segtrans=transforms.Compose([
 Monai transforms can be written to accept multiple inputs and have the same random values apply to all of them. This approach can be made to work with vanilla `Compose` through the `adaptor` function.
 
 
+```
+class ATransform:
+  def __init__(self, ...):
+    # initialise things
+
+  def __call__(self, *data):
+    r = self.rng.nextInt()
+    result = []
+    for d in data:
+      result.append(apply_r_to_d(r, d))
+    return result
+```
+
+
+### Share random sources between Transforms
+
+This approach requires a more sophisticated random source, wrapping an underlying random source and being updated explicitly as part of a transform step.
+
+
 
 # Composable affine transforms and deformations
 
