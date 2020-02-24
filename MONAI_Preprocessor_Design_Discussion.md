@@ -6,6 +6,7 @@ This page discusses the design of the preprocessing capabilities of MONAI. As of
 
 * [Key functionality](#Key-functionality)
 * [Preprocessor design challenges](#Preprocessor-design-challenges)
+* [Randomized transforms](#Randomized-transforms)
 * [Composable affine transforms and deformations](#Composable-affine-transforms-and-deformations)
 * [Data sources](#Data-sources)
 
@@ -183,7 +184,7 @@ Looking at the different design trade-offs when writing transforms, it becomes a
     Flip(...) # applied to image and seg
   ])
 ```
-  
+
 The complexity here arises because we force a linear dataflow onto a non-linear set of function calls. We do this because we want those calls to be invoked by the DataLoader, potentially on multiple threads and in a way that takes advantage of IO completion.
 
 Instead of using Compose, we could create a class that performs the same functionality and is invoked as a function call at data loading time.
@@ -213,6 +214,72 @@ Consider this a sketch at the moment; there is a lot of momentum in the communit
 
 It may be possible to resolve this problem by adding a small, additional amount of functionality to Compose. <TODO> compose non-linear pipeline out of linear Compose-able elements.
 
+# Randomized Transforms
+
+Randomized transforms are transforms whose behaviour is driven by a random number generator. Such transforms present a design challenge because, when having multiple inputs that live in the same spatial frame of reference, the same randomness must be applied to multiple inputs. Any rotation, flips, scaling, deformations, etc. must be applied across all related inputs.
+
+## Transforms using the implicit np.random instance
+
+Many randomized transforms use `np.random`'s internal random generator instance. This instance is therefore shared across multiple transforms, and creates many issues that are not easily resolved, especially in a threaded scenario.
+
+The following solution is recommended by torchvision [(here)](https://github.com/pytorch/vision/issues/9#issuecomment-304224800) and currently in MONAI as of [this commit](https://github.com/Project-MONAI/MONAI/commit/77688643c306796af8d178e2397a1aa434ac335f).
+
+```
+seed = np.random.randint(2147483647)
+
+if self.transform is not None:
+    np.random.seed(seed)
+    img = self.transform(img)
+    random_sync_test = np.random.randint(2147483647)
+
+if self.seg_transform is not None:
+    np.random.seed(seed)  # ensure randomized transforms roll the same values for segmentations as images
+    seg = self.seg_transform(seg)
+    seg_seed = np.random.randint(2147483647)
+    assert(random_sync_test == seg_seed)
+```
+
+In a single threaded scenario, this can can be used to ensure that the same values are used for both image and seg transform paths, but only if the following conditions hold:
+1. The transform pipelines are identical
+1. The data loader is run in a single threaded mode
+
+These are restrictive scenarios that mean we cannot consider this approach to be a suitable solution.
+
+## Solution components
+
+Our potential solutions rely on a number of elements that can be brought together in different ways
+
+### Make all native MONAI transforms use RandomState instances
+
+'RandomState' instances can be created and used instead of relying on the implicit random instance. We can construct transforms with either a random seed or with a RandomState instance:
+ * If constructed with a seed, a RandomState instances is created local to that transform with that seg_seed
+ * If constructed with a RandomState instance, that instance is used by the transform.
+
+Doing so allows us to have pipelines containing different preprocessing stages for images and segmentations, provided that the corresponding transform instances are initialised with the same seed.
+
+```
+imtrans=transforms.Compose([
+    Rescale(),
+    AddChannel(),
+    AddGaussianNoise(sigma=.5, seed=1234),
+    UniformRandomPatch((64, 64, 64), seed=5678),
+    ToTensor()
+ ])    
+
+segtrans=transforms.Compose([
+    AddChannel(),
+    UniformRandomPatch((64, 64, 64), seed=5678),
+    ToTensor()
+])
+```
+
+
+### Make MONAI transforms accept multiple inputs
+
+Monai transforms can be written to accept multiple inputs and have the same random values apply to all of them. This approach can be made to work with vanilla `Compose` through the `adaptor` function.
+
+
+
 # Composable affine transforms and deformations
 
 Graphics engines generally work on the idea that a series of affine transforms can be represented as a homogeneous matrix representing the accumulation of operations applied in a specific order. This is typically known as a transform stack. Operations can be pushed to and popped off the stack, resulting in the compound matrix.
@@ -224,4 +291,4 @@ Deformations are different; they cannot be applied via a single matrix. Would su
 # Data sources
 
 The main data format used in medical imaging is NIFTI. Key support should be provided for nifti file format loading and, in particluar, all of the complications that arise around q-form and s-form fields, and nifti's output through VTK.
-NiftyNet's reader handles some of these issues, but as far as the author of this page is aware, no reader exists that handles all of these perfectly. 
+NiftyNet's reader handles some of these issues, but as far as the author of this page is aware, no reader exists that handles all of these perfectly.
