@@ -1,0 +1,101 @@
+# Transforms (developer guide)
+
+## scope
+Transforms (or preprocessors) are callables that convert input data into a form that is ready to be processed by deep learning models. In general, a transform can also have internal states, so that calling it with different data will give consistently processed outputs.
+
+In MONAI, the transform takes the following pattern:
+```python
+class Transform:
+
+  def __init__(self, system_params):
+    # set states using system parameters
+    self.some_states = ...  # from system_params
+  
+  def __call__(self, input_data, data_params):
+    # using self.some_states and data_params
+    #   process data and return output_data
+```
+A typical usage of `Transform` is:
+```python
+transform = Transform(system_params)  # construct a transform instance
+output_data = transform(input_data, data_params)  # apply the transform
+```
+The uses and developers will directly interact with these interfaces.
+
+With the goal of readability and flexibility, the following sections discuss assumptions and designs of the interfaces.
+
+- [transform's system parameters](#system_params)
+- [transform's input data and additional data parameters](#input_data-data_params)
+- [transform's shape convention](#shape-convention)
+- [randomizable transforms](#randomized-transforms)
+- [universal adaptors](#universal-adaptors)
+
+
+## system_params
+System parameters are "static" information that is not data-dependent. They are known and fixed parameters before we have access to `input_data`.
+
+The parameters are stored as instance variables (`self.some_states`) in each transform instance.
+
+*In a multi-processing context, the transform's instance variables are not shared among different workers.*
+Once constructed, each worker process will operate on it's own states.
+
+## input_data, data_params
+MONAI provides both 
+- [vanilla transforms](https://github.com/Project-MONAI/MONAI/wiki/MONAI_Preprocessor_Design_Discussion#what-is-vanilla-in-terms-of-preprocessors), and
+- dictionary-based counterparts.
+
+The rationale is [described here](https://github.com/Project-MONAI/MONAI/wiki/MONAI_Preprocessor_Design_Discussion#preprocessor-design-challenges).
+The main differences are in the assumptions on `input_data`:
+
+### vanilla transform
+should work seamlessly with numpy ndarrays.
+```python
+ def __call__(self, input_data, data_params):
+   # process input_data
+```
+- `input_data`: a multi-dimensional array
+- `data_params`: as additional information from data, to be used when processing the `input_data`
+
+The vanilla transforms are located in `monai/transforms/transforms.py` in the codebase.
+
+### dictionary-based transform
+assumes `input_data` is a dictionary with ndarray, and `data_params` is also a part of the dictionary. The transform's call method has the form:
+```python
+def __call__(self, input_data):
+  # process dict(input_data)
+```
+
+These transforms are adaptors on top of the vanilla transforms, to facilitate the compositions of multiple transforms:
+```python
+composed = monai.transforms.Compose([Transform_1(system_params), 
+                                     Trasnform_2(system_params),
+                                     ...])
+output_data = composed(input_data)  # input_data is a dictionary
+```
+
+The dictionary-based transforms are located in `monai/transforms/composables.py` in the codebase.
+
+These transform's take ``[TransformClassName]d`` as the class name, indicating it's a dictionary-based adaptor for the vanilla transform ``monai.transforms.transforms.TransformClassName``
+
+## Shape convention
+All transforms assume ndarrays with shape: `num_channels, [spatial_dims]`, where 
+- `spatial_dims` can have 0 element (e.g. classification labels), 1 element (spatially 1D), 2D (spatially 2D).
+- `num_channels` should be greater or equal than `1`.
+- the returned ndarrays should take the same shape convention.
+
+
+## Randomized transforms
+MONAI provides a randomizable interface so that each transform can generate processed data subject to some random factors (often used in training data augmentation).
+
+The interface has:
+- an `R` variable to store the random number generator container `np.random.RandomState`. All derived classes should use `self.R` instead of `np.random` to generate random factors, E.g., `np.random.rand()` should be replaced by `self.R.rand()`.
+- a `randomize()` method, where all `self.R` related random factors are generated.
+- a `set_random_state` method, to set the random number generator container's state.
+
+The interface is located at `/monai/transforms/compose.py`.
+
+## universal adaptors
+(WIP) generic adaptors that harmonize various interfaces across:
+- vanilla transform
+- dictionary-based transform
+- data transform in other packages (such as torchvision)
