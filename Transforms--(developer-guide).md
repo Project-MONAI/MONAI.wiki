@@ -79,7 +79,7 @@ These transforms take ``[TransformClassName]d`` as the class name, indicating th
 
 ## shape convention
 All transforms assume input ndarrays has the shape: `[num_channels, spatial_dims]`, where 
-- `spatial_dims` can have 0 element (`[num_channels]`, e.g. classification labels), 1 element (`[num_channels, w]`, spatially 1D), 2D (`[num_channels, h, w]`, spatially 2D)... up to ND.
+- `spatial_dims` can have 0 element (`[num_channels]`, e.g. classification labels), 1 element (`[num_channels, w]`, spatially 1D), 2 elements (`[num_channels, h, w]`, spatially 2D) ... up to ND.
 - `num_channels` should be greater or equal than `1`.
 - the returned ndarrays should take the same shape convention.
 
