@@ -34,7 +34,7 @@ With the goal of readability and flexibility, the following sections discuss ass
 ## system_params
 System parameters are "static" information that is not data-dependent. They are known and fixed parameters before we have access to `input_data`.
 
-The parameters are stored as instance variables (`self.some_states`) in each transform instance.
+The parameters are stored as instance variables (`self.some_states`) in each transform.
 
 *In a multi-processing context, the transform's instance variables are not shared among different workers.*
 Once constructed, each worker process will operate on it's own states.
@@ -56,6 +56,21 @@ should work seamlessly with numpy ndarrays.
 - `input_data`: a multi-dimensional array
 - `data_params`: as additional information from data, to be used when processing the `input_data`
 
+For example, a vanilla `RandRotate90` transform works as the following:
+```python
+img = np.array((1, 2, 3, 4)).reshape((1, 2, 2))
+rotator = RandRotate90(prob=0.0, max_k=3, axes=(1, 2))
+img_result = rotator(img)
+print(type(img_result))
+print(img_result)
+
+# output:
+>>> 
+<class 'numpy.ndarray'>
+[[[1 2]
+  [3 4]]]
+```
+
 The vanilla transforms are located in `monai/transforms/transforms.py` in the codebase.
 
 ### dictionary-based transform
@@ -63,6 +78,24 @@ assumes `input_data` is a dictionary with ndarray, and `data_params` is also a p
 ```python
 def __call__(self, input_data):
   # process dict(input_data)
+```
+
+For example, a dictionary-based `RandRotate90` transform works as the following:
+```python
+data = {
+    'img': np.array((1, 2, 3, 4)).reshape((1, 2, 2)),
+    'seg': np.array((1, 2, 3, 4)).reshape((1, 2, 2)),
+    'unused': 5,
+}
+rotator = RandRotate90d(keys=['img', 'seg'], prob=0.8)
+data_result = rotator(data)
+print(data_result)
+
+# output:
+>>>
+{'unused': 5, 'img': array([[[4, 3],
+        [2, 1]]]), 'seg': array([[[4, 3],
+        [2, 1]]])}
 ```
 
 These transforms are adaptors on top of the vanilla transforms, to facilitate the compositions of multiple transforms:
@@ -93,6 +126,8 @@ The interface has:
 - a `set_random_state` method, to set the random number generator container's state.
 
 The interface is located at `monai/transforms/compose.py` in the codebase.
+
+These transforms take `Rand[TransformClassName][d]` as the class name, indicating that it is a randomized transform for monai.transforms.transforms.TransformClassName[d].
 
 ## universal adaptors
 (WIP) generic adaptors that harmonize various interfaces across:
