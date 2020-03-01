@@ -77,14 +77,14 @@ The dictionary-based transforms are located in `monai/transforms/composables.py`
 
 These transform's take ``[TransformClassName]d`` as the class name, indicating it's a dictionary-based adaptor for the vanilla transform ``monai.transforms.transforms.TransformClassName``
 
-## Shape convention
+## shape convention
 All transforms assume ndarrays with shape: `num_channels, [spatial_dims]`, where 
 - `spatial_dims` can have 0 element (e.g. classification labels), 1 element (spatially 1D), 2D (spatially 2D).
 - `num_channels` should be greater or equal than `1`.
 - the returned ndarrays should take the same shape convention.
 
 
-## Randomized transforms
+## randomized transforms
 MONAI provides a randomizable interface so that each transform can generate processed data subject to some random factors (often used in training data augmentation).
 
 The interface has:
