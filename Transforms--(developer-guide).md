@@ -75,7 +75,7 @@ output_data = composed(input_data)  # input_data is a dictionary
 
 The dictionary-based transforms are located in `monai/transforms/composables.py` in the codebase.
 
-These transform's take ``[TransformClassName]d`` as the class name, indicating it's a dictionary-based adaptor for the vanilla transform ``monai.transforms.transforms.TransformClassName``
+These transforms take ``[TransformClassName]d`` as the class name, indicating that it is a dictionary-based adaptor for the vanilla transform ``monai.transforms.transforms.TransformClassName``.
 
 ## shape convention
 All transforms assume input ndarrays has the shape: `[num_channels, spatial_dims]`, where 
