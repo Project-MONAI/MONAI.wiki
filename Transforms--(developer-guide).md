@@ -59,7 +59,7 @@ should work seamlessly with numpy ndarrays.
 The vanilla transforms are located in `monai/transforms/transforms.py` in the codebase.
 
 ### dictionary-based transform
-assumes `input_data` is a dictionary with ndarray, and `data_params` is also a part of the dictionary. The transform's call method has the form:
+assumes `input_data` is a dictionary with ndarray, and `data_params` is also a part of the dictionary. The transform's call method therefore has the form:
 ```python
 def __call__(self, input_data):
   # process dict(input_data)
