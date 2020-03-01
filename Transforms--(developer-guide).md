@@ -80,7 +80,7 @@ def __call__(self, input_data):
   # process dict(input_data)
 ```
 
-For example, a dictionary-based `RandRotate90` transform works as the following:
+For example, a dictionary-based `RandRotate90d` transform works as the following:
 ```python
 data = {
     'img': np.array((1, 2, 3, 4)).reshape((1, 2, 2)),
