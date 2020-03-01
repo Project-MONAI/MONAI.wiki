@@ -118,7 +118,7 @@ All transforms assume the input ndarrays has the shape: `[num_channels, spatial_
     - 2 elements (`[num_channels, h, w]`, spatially 2D) 
     - ... 
     - N elements (`[num_channels, d, h, w, ...]`, spatially ND).
-- `num_channels` must be greater or equal than `1` (but not ommitting the dimension).
+- `num_channels` must be greater or equal than `1` (input data with shape `[spatial_dims]` has to be reshaped into `[1, spatial_dims]` beforehand).
 - each transform may or may not support all spatially ND inputs.
 - the returned ndarrays from a transform should take the same shape convention.
 
