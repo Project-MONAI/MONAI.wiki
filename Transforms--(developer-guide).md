@@ -45,7 +45,7 @@ MONAI provides both
 - dictionary-based counterparts.
 
 The rationale is [described here](https://github.com/Project-MONAI/MONAI/wiki/MONAI_Preprocessor_Design_Discussion#preprocessor-design-challenges).
-The main differences are in the assumptions on `input_data`:
+The main differences are in the assumptions on `input_data` and `data_params`:
 
 ### vanilla transform
 should work seamlessly with numpy ndarrays.
