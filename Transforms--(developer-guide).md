@@ -67,8 +67,8 @@ def __call__(self, input_data):
 
 These transforms are adaptors on top of the vanilla transforms, to facilitate the compositions of multiple transforms:
 ```python
-composed = monai.transforms.Compose([Transform_1(system_params), 
-                                     Trasnform_2(system_params),
+composed = monai.transforms.Compose([Transform1d(system_params), 
+                                     Transform2d(system_params),
                                      ...])
 output_data = composed(input_data)  # input_data is a dictionary
 ```
