@@ -87,7 +87,7 @@ data = {
     'seg': np.array((1, 2, 3, 4)).reshape((1, 2, 2)),
     'unused': 5,
 }
-rotator = RandRotate90d(keys=['img', 'seg'], prob=0.8)
+rotator = RandRotate90d(keys=('img', 'seg'), prob=0.8)
 data_result = rotator(data)
 print(data_result)
 
