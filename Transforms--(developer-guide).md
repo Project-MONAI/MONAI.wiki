@@ -92,7 +92,7 @@ The interface has:
 - a `randomize()` method, where all `self.R` related random factors are generated.
 - a `set_random_state` method, to set the random number generator container's state.
 
-The interface is located at `/monai/transforms/compose.py`.
+The interface is located at `monai/transforms/compose.py` in the codebase.
 
 ## universal adaptors
 (WIP) generic adaptors that harmonize various interfaces across:
