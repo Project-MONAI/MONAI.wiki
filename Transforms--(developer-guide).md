@@ -78,8 +78,8 @@ The dictionary-based transforms are located in `monai/transforms/composables.py`
 These transform's take ``[TransformClassName]d`` as the class name, indicating it's a dictionary-based adaptor for the vanilla transform ``monai.transforms.transforms.TransformClassName``
 
 ## shape convention
-All transforms assume ndarrays with shape: `num_channels, [spatial_dims]`, where 
-- `spatial_dims` can have 0 element (e.g. classification labels), 1 element (spatially 1D), 2D (spatially 2D).
+All transforms assume input ndarrays has the shape: `[num_channels, spatial_dims]`, where 
+- `spatial_dims` can have 0 element (`[num_channels]`, e.g. classification labels), 1 element (`[num_channels, w]`, spatially 1D), 2D (`[num_channels, h, w]`, spatially 2D)... up to ND.
 - `num_channels` should be greater or equal than `1`.
 - the returned ndarrays should take the same shape convention.
 
