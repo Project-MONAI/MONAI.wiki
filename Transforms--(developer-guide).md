@@ -53,8 +53,8 @@ should work seamlessly with numpy ndarrays.
  def __call__(self, input_data, data_params):
    # process input_data
 ```
-- `input_data`: a multi-dimensional array
-- `data_params`: as additional information from data, to be used when processing the `input_data`
+- `input_data`: a multi-dimensional array,
+- `data_params`: as additional information from data, to be used when processing the `input_data`.
 The `data_params` are runtime parameters, any static parameters should go into `system_params` in the transform's constructor.
 
 For example, a vanilla `RandRotate90` transform works as the following:
