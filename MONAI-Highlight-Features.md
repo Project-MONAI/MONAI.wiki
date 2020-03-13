@@ -35,8 +35,8 @@ affine = Affine(
 new_img = affine(image, spatial_size=(300, 400), mode='bilinear')
 ```
 ### 4. Randomly crop out batch images based on positive/negative ratio
-Many medical images are very large and the dataset doesn't contain many labelled samples for training. A useful method is to crop out a batch of smaller samples from a big image. And the optimized method is to crop based on positive/negative labels ratio which can provide more stable and balanced dataset for training.  
-MONAI provides a transform "RandCropByPosNegLabelDict" for this feature, and all the following transforms in the chain can seamlessly operation on every item in the cropped batch.  
+Many medical images are very large and the dataset doesn't contain many labelled samples for training. A useful method is to crop out a batch of smaller samples from a big image. And the optimized method is to crop based on positive/negative labels ratio which can provide more stable and balanced dataset for the training process.  
+MONAI provides a transform "RandCropByPosNegLabelDict" for this feature, and all the following transforms in the chain can seamlessly operate on every item in the cropped batch.  
 ## 2. Losses
 There are many specific and useful loss functions in the medical DL research area which are different from common PyTorch loss functions. That's an important module of MONAI, and already implemented Dice related loss functions,  will integrate more loss functions soon.  
 ## 3. Models
