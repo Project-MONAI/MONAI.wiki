@@ -53,7 +53,7 @@ When executing inference on very big medical images, the sliding window is a ver
 ### 2. Metrics for medical tasks
 There are many useful metrics to measure medical specific tasks, MONAI already implemented Mean Dice and AUC, will integrate more soon.  
 ## 5. Visualization
-Besides common curves of statistics on TensorBoard, in order to provide straight-forward checking of 3D image and the corresponding label & segmentation output, MONAI can draw a 3D image as GIF image on TensorBoard which can help users check model output very quickly.
+Besides common curves of statistics on TensorBoard, in order to provide straight-forward checking of 3D image and the corresponding label & segmentation output, MONAI can draw a 3D data as GIF image on TensorBoard which can help users check model output very quickly.
 ## 6. Savers
 For the segmentation task, MONAI can support to save model output as NIFTI format image and add affine information from corresponding input image.  
 For the classification task, MONAI can support to save classification result as a CSV sheet.
