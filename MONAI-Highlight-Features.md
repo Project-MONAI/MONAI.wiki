@@ -1,1 +1,1 @@
-As a medical area-specific Deep Learning package, MONAI provides rich support on end-to-end research work, for example: 2D/3D medical image processing, model training & evaluation(like: segmentation, classification tasks), statistics & 2D/3D image visualization, etc.
+As a medical area-specific Deep Learning package, MONAI provides rich support on end-to-end medical DL research work, for example: 2D/3D medical image processing, model training & evaluation(like: segmentation, classification tasks), statistics & 2D/3D image visualization, etc.
