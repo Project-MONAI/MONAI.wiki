@@ -8,5 +8,3 @@ These apply to loss, metrics, transform (preprocessors), network modules:
 - for 4D to ND cases, new axes are appended after the spatial_dims, each component can choose to support them or not. 
 - [batch x spatial_dims] is not allowed, and should be explicitly converted into [Batch x 1 x spatial_dims] when loading 
 - [spatial_dims] is not allowed in transform, should be converted into [1 x spatial_dims] when loading
-
-This is a WIP
