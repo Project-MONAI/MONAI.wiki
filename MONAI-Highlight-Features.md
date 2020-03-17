@@ -1,23 +1,22 @@
 MONAI aims at supporting deep learning in medical image analysis at multiple granuality. This figure shows modules currently available in the codebase.
 !['end_to_end_process'](https://github.com/Project-MONAI/MONAI/blob/master/docs/images/end_to_end_process.png)
-Here are the highlight features:
-## 1. Transforms
-Data pre-processing is an important and challenging task in medical DL research work because the images are in the medical specific format with rich metadata information. And usually, the images are very large and in 3D shape which is much different from other common computer vision areas. So MONAI provides powerful and flexible transforms to enable these features:
+The rest of this page provides more details for each module.
+## 1. Image transformations
+Medical image data pre-processing is challenging. Data are often in specialized formats with rich meta information; and the data volumes are often high-dimensional and requiring carefully designed manipulation procedures. As an important part of MONAI, powerful and flexible image transformations are provided to enable user-friednly, reproducible, optimized medical data pre-processing piepline.
 ### 1. Transforms support both Dictionary and Array format data
-(1) The traditional transforms(like Torchvision) execute operations on array data directly(rotate image, etc.), MONAI provides more transforms for both 2D and 3D data and can be composed with Torchvision transforms together.  
-(2) Additionally, as medical images contain much more information than common images and many DL tasks need to transform several data together(randomly crop image and label together in segmentation, etc.), MONAI also provides transforms for dictionary format 2D/3D data. Users just need to specify the keys corresponding to the expected data fields to operate transforms.  
+(1) The widely used computer vision packages (such as `torchvision`) focus on spatially 2D array image processing. MONAI provides more domain specific transformations for both sptially 2D and 3D, and retains the flexible transformation “compose” feature.  
+(2) As medical image preprocessing often requires additional fine-grained system parameters, MONAI provides transforms for input data encapsulated in a python dictionary. Users are able to specify the keys corresponding to the expected data fields and system parameters to compose complex transformations.
 ### 2. Medical specific transforms
-MONAI provides many transforms that are popular in the medical DL area but not supported in common PyTorch libraries.  
-For example(check the webpage for all the transforms):  
+MONAI aims at providing a rich set of popular medical image specific transformamtions. These currently include, for example:  
 | Name | Description |
 | ------ | ------ |
 | LoadNifti | Load Nifti format file from provided path |
 | Spacing | Resample input image into the specified `pixdim` |
 | Orientation | Change image's orientation into the specified `axcodes` |
 | IntensityNormalizer | Normalize image based on mean and std |
-| AffineGrid | Affine transforms on the coordinates |
-| RandDeformGrid | Generate random deformation grid |
+| GaussianNoise | Pertubate image intensities by adding statistical noises |
 | Affine | Transform image based on the affine parameters |
+| Rand2DElastic | Random elastic deformation and affine in 2D |
 | Rand3DElastic | Random elastic deformation and affine in 3D |
 ### 3. Fused spatial transforms and GPU acceleration
 As medical images are usually larger(especially 3D), pre-processing performance obviously affects the DL research work. So MONAI provides several affine transforms to execute fused spatial operations. And even support GPU acceleration to achieve much faster performance.  
