@@ -43,9 +43,9 @@ Some deep neural network architectures have shown to be particularly effective f
 To run model inferences and evaluate the model quality, MONAI provides reference implementation for the relevant widely-used approaches. Currently several popular evaluation metrics and inference patterns are included:
 ### 1. Sliding window inference
 When executing inference on large medical images, the sliding window is a popular method to achieve high performance with flexible memory requirements.   
-(1) Select continuous windows on the original image.
-(2) Execute a batch of windows on the model per time, and complete all windows.
-(3) Connect all the model outputs to construct one segmentation corresponding to the original image.
+(1) Select continuous windows on the original image.  
+(2) Execute a batch of windows on the model per time, and complete all windows.  
+(3) Connect all the model outputs to construct one segmentation corresponding to the original image.  
 (4) Save segmentation result to file or compute metrics.
 !['sliding_window'](https://github.com/Project-MONAI/MONAI/blob/master/docs/images/sliding_window.png)
 ### 2. Metrics for medical tasks
