@@ -1,7 +1,7 @@
 MONAI aims at supporting deep learning in medical image analysis at multiple granuality. This figure shows modules currently available in the codebase.
 !['end_to_end_process'](https://github.com/Project-MONAI/MONAI/blob/master/docs/images/end_to_end_process.png)
 The rest of this page provides more details for each module.
-## 1. Image transformations
+## Image transformations
 Medical image data pre-processing is challenging. Data are often in specialized formats with rich meta information; and the data volumes are often high-dimensional and requiring carefully designed manipulation procedures. As an important part of MONAI, powerful and flexible image transformations are provided to enable user-friednly, reproducible, optimized medical data pre-processing piepline.
 ### 1. Transforms support both Dictionary and Array format data
 (1) The widely used computer vision packages (such as `torchvision`) focus on spatially 2D array image processing. MONAI provides more domain specific transformations for both sptially 2D and 3D, and retains the flexible transformation “compose” feature.  
@@ -19,7 +19,7 @@ MONAI aims at providing a rich set of popular medical image specific transformam
 | Rand2DElastic | Random elastic deformation and affine in 2D |
 | Rand3DElastic | Random elastic deformation and affine in 3D |
 ### 3. Fused spatial transforms and GPU acceleration
-As medical images are usually larger(especially 3D), pre-processing performance obviously affects the DL research work. So MONAI provides several affine transforms to execute fused spatial operations. And even support GPU acceleration to achieve much faster performance.  
+As medical image volumes are usually large (in multi-dimensional arrays), pre-processing performance obviously affects the overall pipeline speed. MONAI provides affine transforms to execute fused spatial operations, supports GPU acceleration via native PyTorch to achieve high performance.  
 Example code:
 ```py
 # create an Affine transform
@@ -34,25 +34,24 @@ affine = Affine(
 new_img = affine(image, spatial_size=(300, 400), mode='bilinear')
 ```
 ### 4. Randomly crop out batch images based on positive/negative ratio
-Many medical images are very large and the dataset doesn't contain many labelled samples for training. A useful method is to crop out a batch of smaller samples from a big image. And the optimized method is to crop based on positive/negative labels ratio which can provide more stable and balanced dataset for the training process.  
-MONAI provides a transform "RandCropByPosNegLabelDict" for this feature, and all the following transforms in the chain can seamlessly operate on every item in the cropped batch.  
-## 2. Losses
-There are many specific and useful loss functions in the medical DL research area which are different from common PyTorch loss functions. That's an important module of MONAI, and already implemented Dice related loss functions,  will integrate more loss functions soon.  
-## 3. Models
-DL method in medical research work is becoming more and more popular in recent years and many networks come up to show great improvement in tasks like classification and segmentation, etc. MONAI already implemented UNet and DenseNet to support both 2D/3D segmentation and classification tasks, will integrate more networks soon.  
-## 4. Evaluation
-In order to accurately evaluate the model and execute inference, there are many optimized methods and metrics, MONAI already implemented several popular ones of them:
+Medical image data volume may be too large to fit into GPU memory. A widely-used approach is to randomly draw small size data samples during training. MONAI currently provides uniform random sampling strategy as well as class-balanced fixed ratio sampling which may help stabilize the patch-based training process.  
+## Losses
+There are domain-specific loss functions in the medical research area which are different from the generic computer vision ones. As an important module of MONAI, these loss functions are implemented in PyTorch, such as Dice loss and generalized Dice loss. 
+## Network architectures
+Some deep neural network architectures have shown to be particularly effective for medical imaging analysis tasks. MONAI implements reference networks with the aims of both flexibility and code readability. 
+## Evaluation
+To run model inferences and evaluate the model quality, MONAI provides reference implementation for the relevant widely-used approaches. Currently several popular evaluation metrics and inference patterns are included:
 ### 1. Sliding window inference
-When executing inference on very big medical images, the sliding window is a very popular method to achieve high accuracy without much memory.  
-(1) Select continuous windows on the original image.  
-(2) Execute a batch of windows on the model per time, and complete all windows.  
-(3) Connect all the model outputs to construct 1 segmentation corresponding to the original image.  
-(4) Save segmentation result to file or compute metrics.  
+When executing inference on large medical images, the sliding window is a popular method to achieve high performance with flexible memory requirements.   
+(1) Select continuous windows on the original image.
+(2) Execute a batch of windows on the model per time, and complete all windows.
+(3) Connect all the model outputs to construct one segmentation corresponding to the original image.
+(4) Save segmentation result to file or compute metrics.
 !['sliding_window'](https://github.com/Project-MONAI/MONAI/blob/master/docs/images/sliding_window.png)
 ### 2. Metrics for medical tasks
-There are many useful metrics to measure medical specific tasks, MONAI already implemented Mean Dice and AUC, will integrate more soon.  
-## 5. Visualization
-Besides common curves of statistics on TensorBoard, in order to provide straight-forward checking of 3D image and the corresponding label & segmentation output, MONAI can draw a 3D data as GIF image on TensorBoard which can help users check model output very quickly.
-## 6. Savers
-For the segmentation task, MONAI can support to save model output as NIFTI format image and add affine information from corresponding input image.  
-For the classification task, MONAI can support to save classification result as a CSV sheet.
+There are many useful metrics to measure medical specific tasks, MONAI already implemented Mean Dice and AUC, will integrate more soon.
+## Visualization
+Besides common curves of statistics on TensorBoard, in order to provide straight-forward checking of 3D image and the corresponding label and segmentation output, MONAI can visualize 3D data as GIF animation on TensorBoard which can help users quickly check model output.
+## Result writing
+(1) For the segmentation task, MONAI supports to save model output as NIFTI format image and add affine information from the corresponding input image.
+(2) For the classification task, MONAI supports to save classification result as a CSV file.
