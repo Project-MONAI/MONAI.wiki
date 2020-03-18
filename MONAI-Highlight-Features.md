@@ -53,5 +53,5 @@ There are many useful metrics to measure medical specific tasks, MONAI already i
 ## Visualization
 Besides common curves of statistics on TensorBoard, in order to provide straight-forward checking of 3D image and the corresponding label and segmentation output, MONAI can visualize 3D data as GIF animation on TensorBoard which can help users quickly check model output.
 ## Result writing
-(1) For the segmentation task, MONAI supports to save model output as NIFTI format image and add affine information from the corresponding input image.
+(1) For the segmentation task, MONAI supports to save model output as NIFTI format image and add affine information from the corresponding input image.  
 (2) For the classification task, MONAI supports to save classification result as a CSV file.
