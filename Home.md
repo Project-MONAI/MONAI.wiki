@@ -1,6 +1,6 @@
 Welcome to the MONAI (**M**edical **O**pen **N**etwork for **AI**) wiki!
 
-This wiki is intended to fulfill a number of purposes for both users and collaborators on the MONAI codebase.  
+This wiki is intended to fulfill a number of purposes for both users and collaborators on the MONAI codebase.
 [README](https://github.com/Project-MONAI/MONAI/blob/master/README.md) is a start point for users to check MONAI project, and wiki pages are more technical details or discussions.  
 ## These pages are available now:
 * [Highlight Features](https://github.com/Project-MONAI/MONAI/wiki/MONAI-Highlight-Features)  
