@@ -1,16 +1,18 @@
 Welcome to the MONAI (**M**edical **O**pen **N**etwork for **AI**) wiki!
 
-This wiki is intended to fulfil a number of purposes for both users of and collaborators on the MONAI codebase.
+This wiki is intended to fulfill a number of purposes for both users and collaborators on the MONAI codebase.  
+[README](https://github.com/Project-MONAI/MONAI/blob/master/README.md) is a start point for users to check MONAI project, and wiki pages are more technical details or discussions.  
+## These pages are available now:
+* [Highlight Features](https://github.com/Project-MONAI/MONAI/wiki/MONAI-Highlight-Features)  
+* [Collaboration Procedures](https://github.com/Project-MONAI/MONAI/wiki/Collaboration-Procedures)  
+* [Data Shape Assumption](https://github.com/Project-MONAI/MONAI/wiki/MONAI-Data-Shape-Assumption)  
+* [Developer Guide - Transforms](https://github.com/Project-MONAI/MONAI/wiki/Developer-Guide-Transforms)  
 
-Users:
-* What is MONAI?
-    * [Technical overview](https://github.com/Project-MONAI/MONAI/wiki/Overview)
-* <TODO> Why should I use MONAI?
-* <TODO> How do I use MONAI?
-  * ~~<TODO> The configuration file route (to follow)~~
-  * <TODO> The code route
-
-Collaborators:
-* [How Do I Collaborate on MONAI](MONAI_Contribution_Guidelines) (WIP)
-* [The MONAI design page](MONAI_Design) (WIP)
-* [MONAI API Reference](https://monai.readthedocs.io/en/latest/) (WIP)
+## Related links
+* Website _(coming soon)_
+* [API documentation](https://monai.readthedocs.io/en/latest/)
+* [Source code](https://github.com/Project-MONAI/MONAI)
+* [Project tracker](https://github.com/Project-MONAI/MONAI/projects)
+* [Issue tracker](https://github.com/Project-MONAI/MONAI/issues)
+* [Wiki](https://github.com/Project-MONAI/MONAI/wiki)
+* [Test status](https://gitlab.com/project-monai/MONAI/pipelines)
