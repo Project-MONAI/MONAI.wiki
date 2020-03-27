@@ -86,6 +86,7 @@ This page is a discussion of the concrete design decisions that have gone into M
   * Loss functions
   * Metrics
   * Engines and Loops - Link to MONAI_Metric_Design.md
+  * Persistence and restoration
 * Links to live design discussion specialisation Pages
   * Preprocessors and transforms - Link to MONAI_Preprocessor_Design_Discussion.md
   * Datasets and DataLoaders
@@ -94,6 +95,7 @@ This page is a discussion of the concrete design decisions that have gone into M
   * Loss functions
   * Metrics
   * Engines and Loops - Link to MONAI_Metric_Design_Discussion.md
+  * Persistence and restoration
 
 
 # Developer Guides (MONAI_Developer_Guides.md)
@@ -117,4 +119,5 @@ Extending Monai
   * Loss functions
   * Metrics
   * Engines and Loops
+  * Persisting and restoring models
 * Links to notebooks with end-to-end examples
