@@ -1,8 +1,8 @@
 # TODO
 
-## Proposed structure
+Proposed structure for wiki follows:
 
-### README.md
+# README.md
 
 Format similar to that of pytorch:
 * Project overview
@@ -34,7 +34,7 @@ Format similar to that of pytorch:
 <Wiki Pages>
 
 
-### Wiki Home
+# Wiki Home
 
 * Link to MONAI_Wiki_Contribution_Guide.md
 * Link to MONAI_Developer_Guides.md
@@ -43,16 +43,18 @@ Format similar to that of pytorch:
 * Link to MONAI_Design_Discussions.md
   * (Also linked from within the individual design pages)
 * Other useful top level Links
+  * MONAI_Contribution_Guidelines
+  * MONAI_Continuous_Integration_And_Delivery_Pipeline.md
 
 
-### Wiki contribution guide (MONAI_Wiki_Contribution_Guide.md)
+# Wiki contribution guide (MONAI_Wiki_Contribution_Guide.md)
 Structure
 Page naming
 Page formats
  * TODO: think about headers / footers and useful navigational content that is included in every page
 
 
-### Design philosophy (MONAI_Design_Philosophy.md)
+# Design philosophy (MONAI_Design_Philosophy.md)
 
 * Take design philosophy section out of design page but link to it
 * Link to MONAI_Design.md
@@ -71,18 +73,30 @@ Page formats
   * Engines and engine helpers
 
 
-### Design (MONAI_Design.md)
+# Design (MONAI_Design.md)
 
 This page is a discussion of the concrete design decisions that have gone into MONAI, rather than a manual for using it.
+* Design philosophy comes out of here and into its own page
 * Link to MONAI_Tutorials.md
 * Links to various design specialisation pages
-  * Preprocessors and transforms
-  * Network layers
-  * Networks
-  * Link to MONAI_Metric_Design.md
+  * Preprocessors and transforms - Link to MONAI_Preprocessor_Design.md
+  * Datasets and DataLoaders
+  * Network layers - Link to MONAI_Layer_Design.md
+  * Networks - Link to MONAI_Network_Design.md
+  * Loss functions
+  * Metrics
+  * Engines and Loops - Link to MONAI_Metric_Design.md
+* Links to live design discussion specialisation Pages
+  * Preprocessors and transforms - Link to MONAI_Preprocessor_Design_Discussion.md
+  * Datasets and DataLoaders
+  * Network layers - Link to MONAI_Layer_Design_Discussion.md (bring in layer factory also)
+  * Networks - Link to MONAI_Network_Design_Discussion.md
+  * Loss functions
+  * Metrics
+  * Engines and Loops - Link to MONAI_Metric_Design_Discussion.md
 
 
-### Developer Guides (MONAI_Developer_Guides.md)
+# Developer Guides (MONAI_Developer_Guides.md)
 
 These pages give developers constructive, canonical examples to work off, that highlight the design & philosophy of MONAI. They are not proscriptive, MONAI is not a proscriptive framework, but instead represent canonical examples of ways in which MONAI can be effectively used. Feel free to find alternative ways of using MONAI if that is your preference.
 
@@ -95,3 +109,12 @@ Extending Monai
 * Transforms - Link to renamed Developer-Guide-Transforms.md
   * Using transforms from multiple libraries
   * Writing your own Transforms
+    * rename and extent Developer-Guide-Transforms.md
+* Links to specialised developer guide pages
+  * Datasets and DataLoaders
+  * Network layers
+  * Networks
+  * Loss functions
+  * Metrics
+  * Engines and Loops
+* Links to notebooks with end-to-end examples
