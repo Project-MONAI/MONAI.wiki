@@ -45,13 +45,13 @@ MONAI is designed around the principle that the framework should be unopinionate
 
 The following topics are (or will be) deep dives into the key design decisions for various aspects of MONAI:
 * [Preprocessors and transforms](MONAI_Preprocessors_and_Transforms_Design)
-* (Coming Soon)[Datasets and DataLoaders](MONAI_Datasets_and_DataLoaders_Design)
+* [Datasets and DataLoaders](MONAI_Datasets_and_DataLoaders_Design) (Coming Soon)
 * [Networks](MONAI_Network_Design)
 * [Network layers](MONAI_Layer_Design)
-* (Coming Soon)[Loss functions](MONAI_Loss_Functions_Design)
-* (Coming Soon)[Metrics](MONAI_Metrics_Design)
-* (Coming Soon)[Engines and Loops](MONAI_Metrics_and_Loops_Design)
-* (Coming Soon)[Persisting and Restoring](MONAI_Persisting_and_Restoring_Design)
+* [Loss functions](MONAI_Loss_Functions_Design) (Coming Soon)
+* [Metrics](MONAI_Metrics_Design) (Coming Soon)
+* [Engines and Loops](MONAI_Metrics_and_Loops_Design) (Coming Soon)
+* [Persisting and Restoring](MONAI_Persisting_and_Restoring_Design) (Coming Soon)
 
 
 # Design discussions
@@ -62,10 +62,10 @@ MONAI is still under active development, and design decisions are still being ac
 
 The following design discussion topic have their own pages:
 * [Preprocessors and transforms](MONAI_Preprocessors_and_Transforms_Design_Discussion)
-* (Coming Soon)[Datasets and DataLoaders](MONAI_Datasets_and_DataLoaders_Design_Discussion)
+* [Datasets and DataLoaders](MONAI_Datasets_and_DataLoaders_Design_Discussion) (Coming Soon)
 * [Networks](MONAI_Network_Design_Discussion)
 * [Network layers](MONAI_Layer_Design_Discussion)
-* (Coming Soon)[Loss functions](MONAI_Loss_Functions_Design_Discussion)
-* (Coming Soon)[Metrics](MONAI_Metrics_Design_Discussion)
-* (Coming Soon)[Engines and Loops](MONAI_Metrics_and_Loops_Design_Discussion)
-* (Coming Soon)[Persisting and Restoring](MONAI_Persisting_and_Restoring_Design_Discussion)
+* [Loss functions](MONAI_Loss_Functions_Design_Discussion) (Coming Soon)
+* [Metrics](MONAI_Metric_Design_Discussion)
+* [Engines and Loops](MONAI_Metrics_and_Loops_Design_Discussion) (Coming Soon)
+* [Persisting and Restoring](MONAI_Persisting_and_Restoring_Design_Discussion) (Coming Soon)
