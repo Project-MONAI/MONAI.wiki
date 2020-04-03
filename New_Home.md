@@ -28,13 +28,13 @@ These are mainly provided in the form of example notebooks, that show MONAI usag
 
 The following topics are (or will be) deep dives into how to use various aspects of the MONAI feature set
 * [Preprocessors and transforms](MONAI_Developer_Guide_Preprocessors_and_Transforms)
-* (Coming Soon)[Datasets and DataLoaders](MONAI_Developer_Guide_Datasets_and_DataLoaders)
-* (Coming Soon)[Networks](MONAI_Developer_Guides_Networks)
-* (Coming Soon)[Network layers](MONAI_Developer_Guide_Network_Layers)
-* (Coming Soon)[Loss functions](MONAI_Developer_Guides_Loss_Functions)
-* (Coming Soon)[Metrics](MONAI_Developer_Guides_Metrics)
-* (Coming Soon)[Engines and Loops](MONAI_Developer_Guides_Metrics_and_Loops)
-* (Coming Soon)[Persisting and Restoring](MONAI_Developer_Guides_Persisting_and_Restoring)
+* [Datasets and DataLoaders](MONAI_Developer_Guide_Datasets_and_DataLoaders) (Coming Soon)
+* [Networks](MONAI_Developer_Guides_Networks) (Coming Soon)
+* [Network layers](MONAI_Developer_Guide_Network_Layers) (Coming Soon)
+* [Loss functions](MONAI_Developer_Guides_Loss_Functions) (Coming Soon)
+* [Metrics](MONAI_Developer_Guides_Metrics) (Coming Soon)
+* [Engines and Loops](MONAI_Developer_Guides_Metrics_and_Loops) (Coming Soon)
+* [Persisting and Restoring](MONAI_Developer_Guides_Persisting_and_Restoring) (Coming Soon)
 
 
 # Design
