@@ -132,9 +132,9 @@ The following aspects are all considered configurable:
 This section documents the design of different components of MONAI. If you are intending to contribute to the code base, we recommend that you become familiar with the design decisions across the software as a whole, but particularly in the area where you intend to make a contribution. Detailed contribution guidelines can be found [here](MONAI_Contribution_Guidelines).
 
 Each design topic is covered in its own sub-page, linked below:
-* [Preprocessors](MONAI_Preprocessor_Design)
+* [Preprocessors](MONAI_Preprocessors_and_Transforms_Design)
 * [Layers](MONAI_Layer_Design)
-* [Networks](Monai_Network_Design)
+* [Networks](MONAI_Network_Design)
 * [Metrics](MONAI_Metric_Design)
 
 
@@ -149,10 +149,10 @@ This section documents the concrete designs / design proposals for different top
  * **Agreed**: Design for this area is effectively agreed (but still open to change if necessary) and subject to occasional review to ensure that the design continues to meet the needs of the software
 
 Each concrete design discussion topic is covered in its own sub-page, linked below:
- * [Preprocessors](MONAI_Preprocessor_Design_Discussion) - **Active**
+ * [Preprocessors](MONAI_Preprocessors_and_Transforms_Design_Discussion) - **Active**
  * [Layers](MONAI_Layer_Design_Discussion) - **Active**
  * [Layer factory design](MONAI_Layer_Factory_Design_Discussion) - **Active**
- * [Networks](Monai_Network_Design_Discussion) - **Active**
+ * [Networks](MONAI_Network_Design_Discussion) - **Active**
  * [Metrics](MONAI_Metric_Design_Discussion) - **Active**
 
 

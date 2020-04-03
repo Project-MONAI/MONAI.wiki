@@ -1,6 +1,6 @@
 # Pre-processor design
 
-*This page is a work in progress. For now, please look at the [design discussion page](MONAI_Preprocessor_Design_Discussion) for this topic.*
+*This page is a work in progress. For now, please look at the [design discussion page](MONAI_Preprocessors_and_Transforms_Design_Discussion) for this topic.*
 
 # Introduction
 MONAI's preprocessor design is centered around a few key principles:

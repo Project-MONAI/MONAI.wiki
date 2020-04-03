@@ -29,8 +29,8 @@ These are mainly provided in the form of example notebooks, that show MONAI usag
 The following topics are (or will be) deep dives into how to use various aspects of the MONAI feature set
 * [Preprocessors and transforms](MONAI_Developer_Guide_Preprocessors_and_Transforms)
 * (Coming Soon)[Datasets and DataLoaders](MONAI_Developer_Guide_Datasets_and_DataLoaders)
-* (Coming Soon)[Network layers](MONAI_Developer_Guide_Network_Layers)
 * (Coming Soon)[Networks](MONAI_Developer_Guides_Networks)
+* (Coming Soon)[Network layers](MONAI_Developer_Guide_Network_Layers)
 * (Coming Soon)[Loss functions](MONAI_Developer_Guides_Loss_Functions)
 * (Coming Soon)[Metrics](MONAI_Developer_Guides_Metrics)
 * (Coming Soon)[Engines and Loops](MONAI_Developer_Guides_Metrics_and_Loops)
@@ -44,14 +44,14 @@ MONAI is designed around the principle that the framework should be unopinionate
 ## Design guides by topic
 
 The following topics are (or will be) deep dives into the key design decisions for various aspects of MONAI:
-* [Preprocessors and transforms](MONAI_Design_Preprocessors_and_Transforms)
-* (Coming Soon)[Datasets and DataLoaders](MONAI_Design_Datasets_and_DataLoaders)
-* (Coming Soon)[Network layers](MONAI_Design_Network_Layers)
-* (Coming Soon)[Networks](MONAI_Design_Networks)
-* (Coming Soon)[Loss functions](MONAI_Design_Loss_Functions)
-* (Coming Soon)[Metrics](MONAI_Design_Metrics)
-* (Coming Soon)[Engines and Loops](MONAI_Design_Metrics_and_Loops)
-* (Coming Soon)[Persisting and Restoring](MONAI_Design_Persisting_and_Restoring)
+* [Preprocessors and transforms](MONAI_Preprocessors_and_Transforms_Design)
+* (Coming Soon)[Datasets and DataLoaders](MONAI_Datasets_and_DataLoaders_Design)
+* [Networks](MONAI_Network_Design)
+* [Network layers](MONAI_Layer_Design)
+* (Coming Soon)[Loss functions](MONAI_Loss_Functions_Design)
+* (Coming Soon)[Metrics](MONAI_Metrics_Design)
+* (Coming Soon)[Engines and Loops](MONAI_Metrics_and_Loops_Design)
+* (Coming Soon)[Persisting and Restoring](MONAI_Persisting_and_Restoring_Design)
 
 
 # Design discussions
@@ -61,11 +61,11 @@ MONAI is still under active development, and design decisions are still being ac
 ## Design discussions by topic
 
 The following design discussion topic have their own pages:
-* [Preprocessors and transforms](MONAI_Design_Discussion_Preprocessors_and_Transforms)
-* (Coming Soon)[Datasets and DataLoaders](MONAI_Design_Discussion_Datasets_and_DataLoaders)
-* (Coming Soon)[Network layers](MONAI_Design_Discussion_Network_Layers)
-* (Coming Soon)[Networks](MONAI_Design_Discussion_Networks)
-* (Coming Soon)[Loss functions](MONAI_Design_Discussion_Loss_Functions)
-* (Coming Soon)[Metrics](MONAI_Design_Discussion_Metrics)
-* (Coming Soon)[Engines and Loops](MONAI_Design_Discussion_Metrics_and_Loops)
-* (Coming Soon)[Persisting and Restoring](MONAI_Design_Discussion_Persisting_and_Restoring)
+* [Preprocessors and transforms](MONAI_Preprocessors_and_Transforms_Design_Discussion)
+* (Coming Soon)[Datasets and DataLoaders](MONAI_Datasets_and_DataLoaders_Design_Discussion)
+* [Networks](MONAI_Network_Design_Discussion)
+* [Network layers](MONAI_Layer_Design_Discussion)
+* (Coming Soon)[Loss functions](MONAI_Loss_Functions_Design_Discussion)
+* (Coming Soon)[Metrics](MONAI_Metrics_Design_Discussion)
+* (Coming Soon)[Engines and Loops](MONAI_Metrics_and_Loops_Design_Discussion)
+* (Coming Soon)[Persisting and Restoring](MONAI_Persisting_and_Restoring_Design_Discussion)

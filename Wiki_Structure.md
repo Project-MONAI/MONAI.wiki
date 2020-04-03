@@ -79,7 +79,7 @@ This page is a discussion of the concrete design decisions that have gone into M
 * Design philosophy comes out of here and into its own page
 * Link to MONAI_Tutorials.md
 * Links to various design specialisation pages
-  * Preprocessors and transforms - Link to MONAI_Preprocessor_Design.md
+  * Preprocessors and transforms - Link to MONAI_Preprocessors_and_Transforms_Design.md
   * Datasets and DataLoaders
   * Network layers - Link to MONAI_Layer_Design.md
   * Networks - Link to MONAI_Network_Design.md
@@ -88,7 +88,7 @@ This page is a discussion of the concrete design decisions that have gone into M
   * Engines and Loops - Link to MONAI_Metric_Design.md
   * Persistence and restoration
 * Links to live design discussion specialisation Pages
-  * Preprocessors and transforms - Link to MONAI_Preprocessor_Design_Discussion.md
+  * Preprocessors and transforms - Link to MONAI_Preprocessors_and_Transforms_Design_Discussion.md
   * Datasets and DataLoaders
   * Network layers - Link to MONAI_Layer_Design_Discussion.md (bring in layer factory also)
   * Networks - Link to MONAI_Network_Design_Discussion.md
