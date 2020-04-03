@@ -41,6 +41,8 @@ The following topics are (or will be) deep dives into how to use various aspects
 
 MONAI is designed around the principle that the framework should be unopinionated and intuitive to use for both new users and those who are already familiar with pytorch and its related modules. As MONAI is an open source project and we are keen to encourage collaboration. As such the wiki has comprehensive documentation on the important design aspects of MONAI to help you get up to speed with the codebase and write new functionality that fits within the design and architecture of MONAI.
 
+The main [MONAI design](MONAI_Design) page goes into more detail, but if you are interested in specific topics, the pages for those topics are listed below.
+
 ## Design guides by topic
 
 The following topics are (or will be) deep dives into the key design decisions for various aspects of MONAI:
