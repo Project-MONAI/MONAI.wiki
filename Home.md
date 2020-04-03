@@ -16,4 +16,4 @@ This wiki is intended to fulfill a number of purposes for both users and collabo
 * [Project tracker](https://github.com/Project-MONAI/MONAI/projects)
 * [Issue tracker](https://github.com/Project-MONAI/MONAI/issues)
 * [Wiki](https://github.com/Project-MONAI/MONAI/wiki)
-* [Test status](https://gitlab.com/project-monai/MONAI/pipelines)
+* [Test status](https://github.com/Project-MONAI/MONAI/actions)
