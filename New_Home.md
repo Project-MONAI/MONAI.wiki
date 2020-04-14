@@ -5,10 +5,10 @@ This wiki is intended to fulfill a number of purposes for both users of and coll
 
 The wiki is organised as follows:
 * [Developer guides](#developer_guides)
-* [Design philosophy](#design_philosophy)
 * [Design](#design)
+* [Design philosophy](#design_philosophy)
 * [Design discussions](#design_discussions)
-* [Contribution guide](#contribution_guide)
+* [Contribution guidelines](#contribution_guidelines)
   * [Wiki contribution guide](#wiki_contribution_guide)
 * [Continuous integration and delivery pipeline](#continuous_integration_and_delivery_pipeline)
 
@@ -55,6 +55,11 @@ The following topics are (or will be) deep dives into the key design decisions f
 * [Engines and Loops](MONAI_Metrics_and_Loops_Design) (Coming Soon)
 * [Persisting and Restoring](MONAI_Persisting_and_Restoring_Design) (Coming Soon)
 
+# Design philosophy
+
+We believe that MONAI's design philosophy represents the right way to build a library for medicine-related deep learning. If you are interested in contributing to MONAI, we ask that you familiarize yourself with the MONAI philosophy, so that your contribution has the best chance of helping make MONAI successful.
+
+The main [MONAI design philosophy](MONAI_Design_Philosophy) page covers this topic.
 
 # Design discussions
 
@@ -71,3 +76,7 @@ The following design discussion topic have their own pages:
 * [Metrics](MONAI_Metric_Design_Discussion)
 * [Engines and Loops](MONAI_Metrics_and_Loops_Design_Discussion) (Coming Soon)
 * [Persisting and Restoring](MONAI_Persisting_and_Restoring_Design_Discussion) (Coming Soon)
+
+# Contribution guidelines
+
+MONAI is an open source project and relies on contributions from our community to grow and thrive. The [Contribution guidelines](MONAI_Contribution_Guidelines) page covers everything that you need to know to contribute effectively to MONAI. We welcome contributions from the community; we only ask that you are familiar with the process.
