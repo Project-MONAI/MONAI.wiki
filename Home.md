@@ -9,11 +9,11 @@ This wiki is intended to fulfill a number of purposes for both users and collabo
 * [Developer guide - Transforms](https://github.com/Project-MONAI/MONAI/wiki/Developer-Guide-Transforms)  
 
 ## Related links
-* Website _(coming soon)_
+* [Website](https://monai.io/)
 * [Highlight features](https://monai.readthedocs.io/en/latest/highlights.html)
 * [API documentation](https://monai.readthedocs.io/en/latest/)
 * [Source code](https://github.com/Project-MONAI/MONAI)
 * [Project tracker](https://github.com/Project-MONAI/MONAI/projects)
 * [Issue tracker](https://github.com/Project-MONAI/MONAI/issues)
 * [Wiki](https://github.com/Project-MONAI/MONAI/wiki)
-* [Test status](https://gitlab.com/project-monai/MONAI/pipelines)
+* [Test status](https://github.com/Project-MONAI/MONAI/actions)
