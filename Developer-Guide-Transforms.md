@@ -112,7 +112,7 @@ The dictionary-based transforms are located in `monai/transforms/composables.py`
 These transforms take ``[TransformClassName]d`` as the class name, indicating that it is a dictionary-based adaptor for the vanilla transform ``monai.transforms.transforms.TransformClassName``.
 
 ## shape convention
-All transforms assume the input ndarrays has the shape: `[num_channels, spatial_dims]`, where 
+Most of the pre-processing transforms assume the input ND arrays has the shape: `[num_channels, spatial_dims]`, where 
 - `spatial_dims` may have 
     - 0 element (`[num_channels]`, e.g. classification labels), 
     - 1 element (`[num_channels, w]`, spatially 1D), 
@@ -121,8 +121,9 @@ All transforms assume the input ndarrays has the shape: `[num_channels, spatial_
     - N elements (`[num_channels, d, h, w, ...]`, spatially ND).
 - `num_channels` must be greater or equal than `1` (input data with shape `[spatial_dims]` has to be reshaped into `[1, spatial_dims]` beforehand).
 - each transform may or may not support all spatially ND inputs.
-- the returned ndarrays from a transform should take the same shape convention.
+- the returned ND arrays from a transform should take the same shape convention.
 
+Most of the post-processing transforms assume the input ND arrays has the shape: `[batch_size, num_channels, spatial_dims]`.
 
 ## randomized transforms
 MONAI provides a randomizable interface so that each transform can generate processed data subject to some random factors (often used in training data augmentation).
