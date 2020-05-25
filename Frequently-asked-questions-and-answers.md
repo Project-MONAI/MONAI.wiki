@@ -13,7 +13,10 @@ A possible solution is to set up random seeds in workers via the `worker_init_fn
 ```python
 def worker_init_fn(worker_id):
     worker_info = torch.utils.data.get_worker_info()
-    worker_info.dataset.transform.set_random_state(worker_info.seed % (2 ** 32))
+    try:
+        worker_info.dataset.transform.set_random_state(worker_info.seed % (2 ** 32))
+    except AttributeError:
+        pass
 
 dataloader = torch.utils.data.DataLoader(..., worker_init_fn=worker_init_fn)
 ```
