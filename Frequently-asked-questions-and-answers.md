@@ -5,7 +5,7 @@ _**A list of frequently asked questions and answers maintained by the core devel
 ***
 
 ## Q1. The randomised data transformations generate insufficiently shuffled outputs. How can I resolve this issue?
-This is likely because the random number generator in MONAI is duplicated when multiple workers are initialised by `torch.utils.data.Dataloader` (see also [Pytorch FAQ](https://pytorch.org/docs/stable/notes/faq.html#my-data-loader-workers-return-identical-random-numbers)).
+This is likely because the random number generator in MONAI is duplicated when multiple workers are initialised by `torch.utils.data.Dataloader` (see also [Pytorch FAQ](https://pytorch.org/docs/stable/notes/faq.html#my-data-loader-workers-return-identical-random-numbers), [#398](https://github.com/Project-MONAI/MONAI/issues/398)).
 
 A possible solution is to set up random seeds in workers via the `worker_init_fn` option:
 ```python
