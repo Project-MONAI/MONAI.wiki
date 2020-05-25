@@ -1,6 +1,6 @@
 _**A list of frequently asked questions and answers maintained by the core developer team, based on the users' feedback and discussions.**_
 
-[Q1. The randomised data transformations generate insufficiently shuffled outputs. How can I resolve this issue?](q1-the-randomised-data-transformations-generate-insufficiently-shuffled-outputs-how-can-i-resolve-this-issue)
+[Q1. The randomised data transformations generate insufficiently shuffled outputs. How can I resolve this issue?](#q1-the-randomised-data-transformations-generate-insufficiently-shuffled-outputs-how-can-i-resolve-this-issue)
 
 ***
 
