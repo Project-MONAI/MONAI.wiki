@@ -2,7 +2,7 @@ _**A list of frequently asked questions and answers maintained by the core devel
 
 [Q1. The randomised data transformations generate insufficiently shuffled outputs. How can I resolve this issue?](#q1-the-randomised-data-transformations-generate-insufficiently-shuffled-outputs-how-can-i-resolve-this-issue)
 
-[Q2. How do I sample 2D slices from 3D volumes?](#q2-how-to-sample-spatially-2d-slices-from-3d-volumes)
+[Q2. How do I sample 2D slices from 3D volumes?](#q2-how-to-sample-2d-slices-from-3d-volumes)
 
 ***
 
@@ -18,7 +18,7 @@ def worker_init_fn(worker_id):
 dataloader = torch.utils.data.DataLoader(..., worker_init_fn=worker_init_fn)
 ```
 
-## Q2. How to sample spatially 2D slices from 3D volumes?
+## Q2. How to sample 2D slices from 3D volumes?
 This could be achieved by setting a 3D window size, followed by "squeezing" the length one spatial dimension (see also: [#299](https://github.com/Project-MONAI/MONAI/issues/299)).
 For example,
 ```python
