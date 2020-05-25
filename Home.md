@@ -8,7 +8,7 @@ This wiki is intended to fulfill a number of purposes for both users and collabo
 * [Data shape assumption](MONAI-Data-Shape-Assumption)  
 * [Developer guide - Transforms](Developer-Guide-Transforms)
 * [Meeting Notes](Meeting-Notes)
-* [Frequently asked questions and answers](FAQ)
+* [Frequently asked questions and answers](Frequently-asked-questions-and-answers)
 
 ## Related links
 * [Website](https://monai.io/)
