@@ -4,6 +4,8 @@ _**A list of frequently asked questions and answers maintained by the core devel
 
 [Q2. How do I sample 2D slices from 3D volumes?](#q2-how-to-sample-2d-slices-from-3d-volumes)
 
+[Q3. After installing monai with pip, why does importing modules give an error "No module named ..."?](q3-after-installing-monai-with-pip-why-does-importing-modules-give-an-error-no-module-named-)
+
 ***
 
 ## Q1. The randomised data transformations generate insufficiently shuffled outputs. How can I resolve this issue?
@@ -31,4 +33,17 @@ train_transforms = Compose([
     SqueezeDimd(keys=['img', 'seg'], dim=-1),  # remove the last spatial dimension
     ...
 ])
+```
+
+## Q3. After installing monai with pip, why does importing modules give an error "No module named ..."?
+Probably the pip installed default version doesn't have that module. The PyPI release is behind the dev version. To have the latest dev version of monai:
+```bash
+pip uninstall monai
+pip install git+https://github.com/Project-MONAI/MONAI#egg=MONAI
+```
+To check the versioning info:
+```python
+import monai
+print(monai.__version__)
+print(monai.__file__)
 ```
