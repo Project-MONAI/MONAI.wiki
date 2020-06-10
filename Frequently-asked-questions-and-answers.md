@@ -4,7 +4,7 @@ _**A list of frequently asked questions and answers maintained by the core devel
 
 [Q2. How do I sample 2D slices from 3D volumes?](#q2-how-to-sample-2d-slices-from-3d-volumes)
 
-[Q3. After installing monai with pip, why does importing modules give an error "No module named ..."?](q3-after-installing-monai-with-pip-why-does-importing-modules-give-an-error-no-module-named-)
+[Q3. After installing monai with pip, why does importing modules give an error "No module named ..."?](#q3-after-installing-monai-with-pip-why-does-importing-modules-give-an-error-no-module-named-)
 
 ***
 
