@@ -44,6 +44,6 @@ pip install git+https://github.com/Project-MONAI/MONAI#egg=MONAI
 To check the versioning info:
 ```python
 import monai
-print(monai.__version__)
+monai.config.print_config()
 print(monai.__file__)
 ```
