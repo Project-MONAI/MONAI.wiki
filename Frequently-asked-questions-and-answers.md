@@ -6,6 +6,8 @@ _**A list of frequently asked questions and answers maintained by the core devel
 
 [Q3. After installing monai with pip, why does importing modules give an error "No module named ..."?](#q3-after-installing-monai-with-pip-why-does-importing-modules-give-an-error-no-module-named-)
 
+[Q4. When running a randomised transform chain, why does the transform raise an AttributeError: 'mtrand.RandomState' object has no attribute 'random'?](#q4-when-running-a-randomised-transform-chain-why-does-the-transform-raise-an-attributeerror-mtrandrandomstate-object-has-no-attribute-random)
+
 ***
 
 ## Q1. The randomised data transformations generate insufficiently shuffled outputs. How can I resolve this issue?
@@ -36,7 +38,7 @@ train_transforms = Compose([
 ```
 
 ## Q3. After installing monai with pip, why does importing modules give an error "No module named ..."?
-Probably the pip installed default version doesn't have that module. The PyPI release is behind the dev version. To have the latest dev version of monai:
+Probably the pip installed default version doesn't have that module. The PyPI release is behind the dev version. To have the latest dev version of MONAI:
 ```bash
 pip uninstall monai
 pip install git+https://github.com/Project-MONAI/MONAI#egg=MONAI
@@ -46,4 +48,11 @@ To check the versioning info:
 import monai
 monai.config.print_config()
 print(monai.__file__)
+```
+
+## Q4. When running a randomised transform chain, why does the transform raise an AttributeError: 'mtrand.RandomState' object has no attribute 'random'?
+A possible reason is that the Numpy package doesn't match the minimal requirement of MONAI.
+To have a proper version of Numpy, please run:
+```bash
+pip install -r https://raw.githubusercontent.com/Project-MONAI/MONAI/master/requirements.txt
 ```
