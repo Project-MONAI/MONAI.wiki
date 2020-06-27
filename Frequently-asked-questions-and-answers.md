@@ -44,10 +44,8 @@ pip uninstall monai
 pip install git+https://github.com/Project-MONAI/MONAI#egg=MONAI
 ```
 To check the versioning info:
-```python
-import monai
-monai.config.print_config()
-print(monai.__file__)
+```bash
+python -c 'import monai; monai.config.print_config()'
 ```
 
 ## Q4. When running a randomised transform chain, why does the transform raise an AttributeError: 'mtrand.RandomState' object has no attribute 'random'?
