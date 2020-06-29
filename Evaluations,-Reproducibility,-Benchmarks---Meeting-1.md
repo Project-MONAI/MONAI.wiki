@@ -1,18 +1,17 @@
-# Evaluations, Reproducibility, Benchmarks
-## Minutes of meeting 1
+# Minutes of meeting 1
 Date: 25th March 2020
 Membership: Kevin Zhou (Lead), Lena Maier-Hein (Lead), Nicola Rieke, Stephen Aylward, Jens Petersen, Paul Jäger, Annika Reinke, Carole Sudre, David Zimmerer, Dan Tudosiu 			
 
 ------------------------------------------------------------------------------------------
-### TOP 1: Introduction of attendees
+## TOP 1: Introduction of attendees
 Each member briefly introduced himself and described the personal interest in the benchmarking working group.
 
 ------------------------------------------------------------------------------------------
-### TOP 2: Introduction of MONAI
+## TOP 2: Introduction of MONAI
 Stephen, Lena and Kevin introduced the concept of MONAI.
 
 ------------------------------------------------------------------------------------------
-### TOP 3: Existing initiatives
+## TOP 3: Existing initiatives
 * [Biomedical Image Analysis ChallengeS (BIAS) Initiative](https://www.dkfz.de/en/cami/research/topics/biasInitiative.html?m=1581426918)
 * [Papers with code](https://paperswithcode.com/): [Example](https://paperswithcode.com/sota/semantic-segmentation-on-cityscapes)
 * [PyTorch Hub](https://pytorch.org/hub/)
@@ -20,12 +19,12 @@ Stephen, Lena and Kevin introduced the concept of MONAI.
 * [MLPerf 3D medical segmentation benchmark](mlperf.org)
 
 ------------------------------------------------------------------------------------------
-### TOP 4: What members would be willing to contribute
+## TOP 4: What members would be willing to contribute
 * Tool for visualization of benchmarking results (DKFZ-CAMI)
 * Implementation of metrics (image wide, component-wise, multi-label) - classification segmentation regression (Carole)
 
 ------------------------------------------------------------------------------------------
-### TOP 5: What do we need?
+## TOP 5: What do we need?
 * Metrics depending on tasks with implementation
 * Comparability/Reproducibility: 
    * Scripts for validating on a specific data sets
@@ -47,7 +46,7 @@ Stephen, Lena and Kevin introduced the concept of MONAI.
 * Identifying performance bottlenecks in pipelines
 
 ------------------------------------------------------------------------------------------
-### TOP 6: Group organization
+## TOP 6: Group organization
 * Slack channel (Paul, DKFZ): #project-monai-benchmark-wg
 * Github (Jens, DKFZ)
 * GoogleDrive: Use the one from MONAI (Lena)
