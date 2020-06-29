@@ -1,2 +1,2 @@
 ## 2020
-* [Meeting 1](https://github.com/Project-MONAI/MONAI/wiki/Evaluations,-Reproducibility,-Benchmarks-Meeting-1)
+* [Meeting 1](Evaluations,-Reproducibility,-Benchmarks-Meeting-1)
