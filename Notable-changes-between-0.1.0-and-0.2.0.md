@@ -10,6 +10,7 @@ This page briefly summaries the API changes between v0.1.0 and v0.2.0.
 * MONAI for PyTorch users tutorial
 * Support of spatial size fallback to default image size in the transforms, sliding window inferer
 * `monai.utils.enums`
+* `monai.utils.fall_back_tuple`
 * Label to contour transforms
 * Lambda transforms
 * spatial transform padding mode defaults to nearest or reflection
