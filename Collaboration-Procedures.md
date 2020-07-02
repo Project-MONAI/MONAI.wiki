@@ -1,1 +1,1 @@
-Please visit https://github.com/Project-MONAI/MONAI/blob/master/CONTRIBUTING.md
+This page is made available in the main repo, please visit https://github.com/Project-MONAI/MONAI/blob/master/CONTRIBUTING.md
