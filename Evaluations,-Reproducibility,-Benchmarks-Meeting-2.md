@@ -53,6 +53,6 @@ _[arXiv Paper](https://arxiv.org/abs/1811.08839)_
 
 ------------------------------------------------------------------------------------------
 ## MISC
-- Taskforces will report results in two weeks (15th July 2020)
+- Taskforces will report results in two weeks (22nd July 2020)
 - Goal: Proposal for MONAI leads by end of July
 - Move to MONAI slack workspace: Annika will send an email to everyone
