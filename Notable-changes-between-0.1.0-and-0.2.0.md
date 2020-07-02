@@ -1,7 +1,5 @@
 ## Summary
-As the codebase is under active development, [the current master branch](https://github.com/Project-MONAI/MONAI/tree/master) is well ahead of the milestone release on PyPI.
-
-This page briefly summaries the changes since v0.1.0.
+This page briefly summaries the API changes between v0.1.0 and v0.2.0.
 
 ## [0.2.0rc3+14.g640852a] - 2020-07-02
 [0.2.0rc3+14.g640852a]: https://github.com/Project-MONAI/MONAI/compare/379c959...640852a
