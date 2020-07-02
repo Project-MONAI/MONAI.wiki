@@ -5,7 +5,6 @@ This wiki is intended to fulfill a number of purposes for both users and collabo
 ## These pages are available now:
 * [Project overview](Overview)
 * [Meeting Notes](Meeting-Notes)
-
 * [Collaboration procedures](Collaboration-Procedures)  
 * [Data shape assumption](MONAI-Data-Shape-Assumption)  
 * [Developer guide - Transforms](Developer-Guide-Transforms)
