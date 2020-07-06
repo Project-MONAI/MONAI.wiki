@@ -24,8 +24,9 @@ Research I/O requirements are concerned with common image and data file formats 
 # Background
 The motivation for the following proposals is based on MONAI 0.2 release.  In this release, MONAI supports PNG and NIFTI, however, those readers have two major shortcomings.   One, the readers are file-format specific.   The file type being read must be known when the python script is being written.  So, if you want to read a PNG instead of a NIFTI, you must change the python code to use the PNG reader.  Two, a MONAI image read via PNG will have different meta data than a MONAI image read via NIFTI, e.g., NIFTI tags and PNG tags are different and no effort is made to enforce a standard dictionary when a file is read, so if you want to know, for example, the date an image was acquired, it is likely to require accessing one tag if the file was a NIFTI and a different tag if the file was PNG.   So, changing file format being read may require changes throughout a python script.
 
-# Proposals
-## Research I/O Requirements and Proposal
+# Tasks and Proposed Solutions
+
+## 1. Research I/O
 
 **Goal:** Support reading and writing common research image and data file formats: NRRD, Nifti, DICOM (objects), JPG, PNG, TIFF, MetaIO, ...
 
@@ -49,7 +50,7 @@ Future extensions to consider:
 * BIDS (brain imaging data structure)
 * NDWB (neurodata without boarders)
 
-## Reproducible I/O Requirements and Proposal
+## 2. Reproducible I/O
 
 Goal: Generate comprehensive descriptions of the training and testing data, parameters, and models used in an experiment
 So that the experiment can be repeated.
@@ -60,7 +61,7 @@ This proposal is a work-in-progress.  Tentatively MONAI's dataset design may add
 
 Tools / examples to consider include: HDF5 extensions, 
 
-## Clinical I/O Requirements and Proposal
+## 3. Clinical I/O
 
 Goal: Simplify interfacing MONAI with clinical systems such as PACS and health records systems: DICOM communications, HL7, ...
 
