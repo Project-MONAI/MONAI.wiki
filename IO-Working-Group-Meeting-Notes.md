@@ -1,3 +1,4 @@
+
 # Focus
 
 The goal of the I/O working group is to define how data is read into and written out from memory in MONAI.  Such input and output requires consideration of (a) the research and application workflows in which MONAI will operate, (b) the importance of effectively utilizing all available data for deep learning development and evaluation, and (c) the critical significance of understanding and preserving the physical space that is represented by a medical image so that its clinical validity is preserved.
@@ -65,7 +66,9 @@ Proposal: _Tentative: Provide examples of integrations by do not attempt to prov
 
 Consider, in particular, the FHIR (Fast Healthcare Interoperability Resources) standard as a driving example.
 
+# Meeting Notes
 
-
+* [2020.05.20](IO-Working-Group-Meeting-2020.05.20)
+* [2020.05.04](IO-Working-Group-Meeting-2020.05.04)
 
 
