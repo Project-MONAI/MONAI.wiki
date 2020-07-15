@@ -34,7 +34,8 @@ The motivation for the following proposals is based on MONAI 0.2 release.  In th
 
 There are three components to this proposal:
 
-1) The framework should have a default list of image readers and writers for files, based on the file extension; and an Experiement should be able to specify alternative image readers and writers to use, based on the field extension.  
+###  1) Framework 
+The framework should have a default list of image readers and writers for files, based on the file extension; and an Experiment should be able to specify alternative image readers and writers to use, based on the field extension.  
 
 This will allow researchers to define their own I/O methods to be used in their own experiments, while MONAI provides a default system that is highly capable of handling most I/O requirements.  The framework should make use of ITK for standard research image formats such as NIFTI, NRRD, GPL, JPG, TIFF, MetaIO, IPL, VTK, Simulate, SiemensVision, GIF, GE, and DICOM (via GDCM).
 
@@ -42,9 +43,11 @@ MONAI should optionally provide support for additional file formats via other to
 * BIDS (brain imaging data structure)
 * NDWB (neurodata without boarders)
 
-2) The framework should use the data dictionary terms commonly used by ITK (based on DICOM images read by GDCM)
+### 2) Meta-Data
+The framework should use meta-data dictionary terms commonly used by ITK (based on DICOM images read by GDCM)
 
-3) The framework should preserve an image’s clinical relevance by maintaining its real-world properties, e.g., orientation, spacing, and origin
+### 3) Clinical Relevance
+The framework should preserve an image’s clinical relevance by maintaining its real-world properties, e.g., orientation, spacing, and origin
 
 ### Implementation
 Have a global property file defined in MONAI that defines default handlers for files.  Each handler definition specifies the file suffix, dependencies, version of dependencies, and function to be called.
