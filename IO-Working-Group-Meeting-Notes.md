@@ -30,25 +30,42 @@ The motivation for the following proposals is based on MONAI 0.2 release.  In th
 
 **Goal:** Support reading and writing common research image and data file formats: NRRD, Nifti, DICOM (objects), JPG, PNG, TIFF, MetaIO, ...
 
-**Proposal:** _MONAI should offer an extensible framework for I/O, and the default reader within that framework should use ITK._
+**Proposal:** _MONAI should offer an extensible framework for research image I/O and rely on ITK for the default handling of the file formats that it supports._
 
-The framework should allow researchers to define their own I/O methods.  The framework should make use of ITK for standard research image formats such as NIFTI, NRRD, GPL, JPG, TIFF, MetaIO, IPL, VTK, Simulate, SiemensVision, GIF, GE, and DICOM (via GDCM).
+There are three components to this proposal:
 
-Extensions to the framework should (a) use the data dictionary terms commonly used by ITK (based on DICOM images read by GDCM), and (b) preserve an image’s clinical relevance (orientation, spacing, origin)
+1) The framework should have a default list of image readers and writers for files, based on the file extension; and an Experiement should be able to specify alternative image readers and writers to use, based on the field extension.  
 
-Implementation considerations:
-1. An object factory based on filename suffix will work for some formats, but not all.   Asking ITK if it can read the image and on failure trying other methods may be a viable approach.
-2. ITK provides functions for in-place conversion of ITK images to numpy arrays or PyTorch tensors.  See [this link.](https://itkpythonpackage.readthedocs.io/en/master/Quick_start_guide.html)
+This will allow researchers to define their own I/O methods to be used in their own experiments, while MONAI provides a default system that is highly capable of handling most I/O requirements.  The framework should make use of ITK for standard research image formats such as NIFTI, NRRD, GPL, JPG, TIFF, MetaIO, IPL, VTK, Simulate, SiemensVision, GIF, GE, and DICOM (via GDCM).
 
-> `image = itk.imread(filename)`
-
-> `# View only of itk.Image, data is not copied`
-
-> `np_view = itk.array_view_from_image(image)`
-
-Future extensions to consider:
+MONAI should optionally provide support for additional file formats via other toolkits such as the following:
 * BIDS (brain imaging data structure)
 * NDWB (neurodata without boarders)
+
+2) The framework should use the data dictionary terms commonly used by ITK (based on DICOM images read by GDCM)
+
+3) The framework should preserve an image’s clinical relevance by maintaining its real-world properties, e.g., orientation, spacing, and origin
+
+### Implementation
+Have a global property file defined in MONAI that defines default handlers for files.  Each handler definition specifies the file suffix, dependencies, version of dependencies, and function to be called.
+
+    MONAI.IO
+    {
+        FOO LoadFOO
+        PNG  ITK/5.1/LoadITK
+        TIFF,TIF  ITK/5.1/LoadITK
+        * ITK/5.1/LoadITK
+    }
+
+Experiment files can optionally include a property file that defines alternative handlers:
+
+    Experiment.IO
+    {
+        PNG  ITK/5.2/LoadITK
+        TIF  LoadTIF
+    }
+
+This mechanism could also be used to specify alternative implementations of other functions to be used by experiments, e.g., alternative transforms, etc.
 
 ## 2. Reproducible I/O
 
