@@ -58,4 +58,4 @@ pip install -r https://raw.githubusercontent.com/Project-MONAI/MONAI/master/requ
 ```
 
 ## Q5. When running the Jupyter notebook examples, why does it raise pickling errors such as "_pickle.PicklingError: Can't pickle <function CropForegroundd. at 0x000001E>"?
-This possibly related to an issue of multiprocessing on Windows. A simple workaround is to set `num_workers` to 0 in the code sections. Or creating new python script out of the examples, which imports parent code as a module, this relies on `if __name__ == '__main__':` blocks in the script preventing setup code being called in the child since `__name__` won't be `__main__` in that case.
+This is possibly related to an issue of multiprocessing on Windows. A simple workaround is to set `num_workers` to 0 in the code sections. Or creating new python script out of the examples, which imports parent code as a module, this relies on `if __name__ == '__main__':` blocks in the script preventing setup code being called in the child since `__name__` won't be `__main__` in that case.
