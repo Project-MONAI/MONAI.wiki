@@ -12,9 +12,10 @@ A key part of Project MONAI is the ingestion of data. This working group focuses
 * Jorge Cardoso (KCL) m.jorge.cardoso@kcl.ac.uk
 * Prerna Dogra (Nvidia) pdogra@nvidia.com
 
-# Tasks and Proposed Solutions
-## Scope Types of Data 
-(content to be added)
-
 # Meeting Notes
-(content to be added)
+[26-Apr-2020](https://github.com/Project-MONAI/MONAI/wiki/Minutes---Data-Working-Group---26-Apr-2020)
+[13-May-2020](https://github.com/Project-MONAI/MONAI/wiki/Minutes-Data-Working-Group-13-May-2020)
+[21-May-2020](https://github.com/Project-MONAI/MONAI/wiki/Minutes-Data-Working-Group-21-May-2020)
+[8-Jun-2020](https://github.com/Project-MONAI/MONAI/wiki/Minutes-Data-Working-Group-8-Jun-2020)
+[18-Jun-2020](https://github.com/Project-MONAI/MONAI/wiki/Minutes-Data-Working-Group-18-Jun-2020)
+[9-Jul-2020](https://github.com/Project-MONAI/MONAI/wiki/Minutes-Data-Working-Group-9-Jul-2020)
