@@ -7,9 +7,8 @@ Every year, hundreds of new algorithms are published in the field of biomedical 
 
 ------------------------------------------------------------------------------------------
 ## Group Lead
-Lena Maier-Hein
-
-Kevin Zhou
+- Lena Maier-Hein
+- Kevin Zhou
 ------------------------------------------------------------------------------------------
 ## Task forces
 ### Metrics task force
