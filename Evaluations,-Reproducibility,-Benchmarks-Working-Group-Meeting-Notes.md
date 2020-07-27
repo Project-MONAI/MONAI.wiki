@@ -4,3 +4,17 @@ Every year, hundreds of new algorithms are published in the field of biomedical 
 * [Meeting 1 - 05/25/2020](Evaluations,-Reproducibility,-Benchmarks-Meeting-1)
 * [Meeting 2 - 07/01/2020](Evaluations,-Reproducibility,-Benchmarks-Meeting-2)
 * [Meeting 3 - 07/22/2020](Evaluations,-Reproducibility,-Benchmarks-Meeting-3)
+
+------------------------------------------------------------------------------------------
+## Task forces
+### Metrics task force
+
+**Lead:** Carole Sudre
+
+### Quick data access task force
+
+**Lead:** Michela Antonelli
+
+### Benchmarking task force
+
+**Lead:** Annika Reinke
