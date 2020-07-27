@@ -1,5 +1,5 @@
 # Minutes of meeting 1
-Date: 25th March 2020
+Date: 25th May 2020
 
 Membership: Kevin Zhou (Lead), Lena Maier-Hein (Lead), Nicola Rieke, Stephen Aylward, Jens Petersen, Paul Jäger, Annika Reinke, Carole Sudre, David Zimmerer, Dan Tudosiu 			
 
