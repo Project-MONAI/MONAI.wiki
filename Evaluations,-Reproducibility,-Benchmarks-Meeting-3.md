@@ -1,4 +1,4 @@
-# Minutes of meeting 2
+# Minutes of meeting 3
 Date: 22nd July 2020
 
 Present: Lena Maier-Hein (Lead), David Zimmerer, Jens Petersen, Michela Antonelli, Nicola Rieke, Ada  		
