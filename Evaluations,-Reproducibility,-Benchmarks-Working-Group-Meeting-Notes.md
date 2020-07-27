@@ -6,6 +6,11 @@ Every year, hundreds of new algorithms are published in the field of biomedical 
 * [Meeting 3 - 07/22/2020](Evaluations,-Reproducibility,-Benchmarks-Meeting-3)
 
 ------------------------------------------------------------------------------------------
+## Group Lead
+Lena Maier-Hein
+
+Kevin Zhou
+------------------------------------------------------------------------------------------
 ## Task forces
 ### Metrics task force
 
