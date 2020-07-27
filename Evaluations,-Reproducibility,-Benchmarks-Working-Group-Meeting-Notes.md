@@ -2,4 +2,5 @@ Every year, hundreds of new algorithms are published in the field of biomedical 
 
 ## 2020
 * [Meeting 1](Evaluations,-Reproducibility,-Benchmarks-Meeting-1)
-* [Meeting 2](Evaluations,-Reproducibility,-Benchmarks-Meeting-2)
+* [Meeting 2 - 1st July](Evaluations,-Reproducibility,-Benchmarks-Meeting-2)
+* [Meeting 3 - 22nd July](Evaluations,-Reproducibility,-Benchmarks-Meeting-3)
