@@ -19,4 +19,4 @@ Establish MONAI as a Catalyst for Scientific Progress and Real Life Impact by me
 
 ## Meeting Notes:
 
-* [Summary Kick-off Meetings](Research-WG-Meeting-1)
+* [Summary Kick-off Meetings](Research-WG-Kick-off-Meetings-Summary)
