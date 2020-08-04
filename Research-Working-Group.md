@@ -11,6 +11,7 @@ Establish MONAI as a Catalyst for Scientific Progress and Real Life Impact by me
 * Dan Tudosiu (KCL) 
 * Dong Yang (Nvidia) 
 * Michael Baumgartner (DKFZ) 
+* Jorge Cardoso (KCL)
 * Holger Roth (Nvidia) 
 * Ziyue Xu (Nvidia) 
 * Wentao Zhu (Nvidia) 
