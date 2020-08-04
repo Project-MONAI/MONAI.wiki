@@ -1,1 +1,22 @@
-Members:
+## Agenda:
+
+Establish MONAI as a Catalyst for Scientific Progress and Real Life Impact by means of the following actions:
+* Identify Key Challenges currently hampering Scientific Progress and Real Life Impact.
+* Formalize abstract solutions and determine concepts for implementation in MONAI.
+* Communicate results in the form of recommendations, best practice guidelines or articles to the MONAI advisory board, fellow MONAI working groups, or the public
+
+## Group Members:
+
+* Paul Jaeger (DKFZ) [p.jaeger@dkfz.de](mailto:p.jaeger@dkfz.de)
+* Dan Tudosiu (KCL) 
+* Dong Yang (Nvidia) 
+* Michael Baumgartner (DKFZ) 
+* Holger Roth (Nvidia) 
+* Ziyue Xu (Nvidia) 
+* Wentao Zhu (Nvidia) 
+* Chayanin Tangwiriyasakul (KCL) 
+* Ben Murray (KCL)
+
+## Meeting Notes:
+
+* [Summary Kick-off Meetings](Research-WG-Meeting-1)
