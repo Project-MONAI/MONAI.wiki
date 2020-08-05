@@ -1,10 +1,10 @@
-The MONAI Working Groups on I/O, Data, and Transforms have devised a high-level approach to address the reproducibility and extensibility of MONAI.
+The MONAI Working Groups on I/O, Data, and Transforms have devised a high-level approach to address the customization, reproducibility, and extensibility of MONAI.
 
 **Background**
 
-This proposal expands the concept of an Experiment to enable the user-specification of alternative implementation of MONAI methods that should be used by for that specific experiment.   In particular, this experiment-by-experiment specification is meant to addresses the software aspect of reproducibility and extensibility.   Thus, for any experiment, a user should be able to specify the exact version of ITK to be used for I/O, the exact revision of MONAI that should be used, and/or alternative implementations of specific transforms that should be used.  Such detail specifications should not be required, but should be feasible.   Additionally, after an experiment has been run, it should be possible to generate a comprehensive specification of the software and versions used to run that experiment.
+This proposal expands the concept of an Experiment to enable the user-specification of alternative implementation of MONAI methods that should be used for that specific experiment.   In particular, this experiment-by-experiment specification is meant to addresses the software aspect of customization, reproducibility and extensibility.   Thus, for any experiment, a user should be able to specify the exact version of ITK to be used for I/O, the exact revision of MONAI that should be used, and/or alternative implementations of specific transforms that should be used.  Such detail specifications should not be required, but should be feasible.   Additionally, after an experiment has been run, it should be possible to generate a comprehensive specification of the software and versions used to run that experiment.
 
-This proposal somewhat parallels and greatly extends the draft I/O proposal: https://github.com/Project-MONAI/MONAI/issues/856.  Perhaps the same object factory mechanism used to extend the image I/O capabilities of MONAI on an experiment-by-experiment basis can be used to extend other aspects of MONAI (e.g., its transforms and dataset loaders).
+This proposal somewhat parallels and greatly extends the draft I/O proposal, [#856](https://github.com/Project-MONAI/MONAI/issues/856).  Perhaps the same object factory mechanism used to extend the image I/O capabilities of MONAI on an experiment-by-experiment basis can be used to extend other aspects of MONAI (e.g., its transforms and dataset loaders).
 
 **Proposal Goals and Anticipated Benefits**
 
@@ -18,6 +18,10 @@ Allowing an unmodified MONAI checkout to be maintained, while still allowing exp
 * It should be possible to share an experiment with others in a manner that lets them replicate that experiment more consistently
 * It should be possible to more accurately document an experiment for publications, FDA applications, and teaching
 * It should be possible to systematically explore experiment alternatives
+
+**Feedback from the Community**
+
+Please give us your feedback on this proposal via the MONAI issue tracker: [#857](https://github.com/Project-MONAI/MONAI/issues/857)
 
 **Proposal Overview**
 
