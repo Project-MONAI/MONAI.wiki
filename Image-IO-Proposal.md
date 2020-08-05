@@ -69,6 +69,12 @@ Other libraries that an experiment may want to include for doing file I/O includ
 * BIDS (brain imaging data structure)
 * NDWB (neurodata without boarders)
 
-##### 7) Extras Benefits
+##### 7) Other examples to learn from
+
+When designing / implementing a solution to this proposal, we should carefully consider the work done in 
+* [MedIO](https://github.com/RSIP-Vision/medio)
+   * See discussion on issue [#827](https://github.com/Project-MONAI/MONAI/issues/827)
+
+##### 8) Extras Benefits
 
 Note that this object factory mechanism could also be used to specify alternative implementations of other aspects of an experiments, e.g., alternative transforms, etc.
