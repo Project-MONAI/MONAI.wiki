@@ -1,10 +1,10 @@
 The I/O Working group and developers are interested in having MONAI support a wide range of image file formats.  We considered only supporting one file format (e.g., NIFTI), but we determine that such a constraint would be a barrier to adoption for some groups.   However, we do not want MONAI to invest significant time in developing and/or supporting file I/O.  Therefore, we developed the following proposal to take advantage of ITK for MONAI I/O needs.
 
-We welcome feedback on this proposal from other developers and the entire MONAI community via the MONAI issue tracker:
+We welcome feedback on this proposal from other developers and the entire MONAI community via the MONAI issue tracker: [#856](https://github.com/Project-MONAI/MONAI/issues/856)
 
 **Proposal Goal** 
 
-Support reading and writing common research image and data file formats: NRRD, Nifti, DICOM (objects), JPG, PNG, TIFF, MetaIO, ... without re-implementation or significant support burden.  Additionally, enable a user to override default I/O methods on an experiment-by-experiment basis (e.g., to ensure a specific version of a specific reader is used so the desired, reproducible behavior is achieved).
+Support reading and writing common research image and data file formats: NRRD, Nifti, DICOM (objects), JPG, PNG, TIFF, MetaIO, ... without re-implementation or significant support burden.  Additionally, enable a user to override default I/O methods on an experiment-by-experiment basis, e.g., to ensure a specific version of a specific reader is used so the desired, reproducible behavior is achieved for that experiment.
 
 **Proposal Summary** 
 
