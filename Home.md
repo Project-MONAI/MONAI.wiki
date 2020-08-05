@@ -4,7 +4,7 @@ This wiki is intended to fulfill a number of purposes for both users and collabo
 [README](https://github.com/Project-MONAI/MONAI/blob/master/README.md) is a start point for users to check MONAI project, and wiki pages are more technical details or discussions.  
 ## These pages are available now:
 * [Project overview](Overview)
-* [Meeting Notes](Meeting-Notes)
+* [Working Groups: Proposals and Meeting Notes](Meeting-Notes)
 * [Collaboration procedures](Collaboration-Procedures)  
 * [Data shape assumption](MONAI-Data-Shape-Assumption)  
 * [Developer guide - Transforms](Developer-Guide-Transforms)
