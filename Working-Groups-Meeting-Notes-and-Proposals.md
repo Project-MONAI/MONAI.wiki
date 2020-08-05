@@ -1,7 +1,7 @@
 ## Working Group Proposals
 
 * [Image I/O Proposal](Image-IO-Proposal)
-* [Extensible and Reproducible Experiments Proposal](Experiments-Proposal)
+* [Customizable, Extensible, and Reproducible Experiments Proposal](Experiments-Proposal)
 
 ## Working Group Meeting Notes
 
