@@ -1,6 +1,9 @@
-## Advisory Group
+## Working Group Proposals
 
-## Working Groups
+* [Image I/O Proposal](ImageIO-Proposal)
+* [Extensible and Reproducible Experiments Proposal](Experiments-Proposal)
+
+## Working Group Meeting Notes
 
 * [Transformations](Transformation-Working-Group-Meeting-Notes)
 * [Evaluations, Reproducibility, Benchmarks](Evaluations,-Reproducibility,-Benchmarks-Working-Group-Meeting-Notes)
