@@ -69,8 +69,8 @@ Metrics for assessment of distribution / evaluation of uncertainty
 ## Transformation of described requirements in issues
 
 ### Generic
-* - Allow the evaluation suite to take in single pair of ref/seg images or folder of matching pairs (by subject name) - Using np array in memory for the different images - (i.e. not forcing everything to be in folders) - Develop util functions to allow folder / file loading to memory - Computation should be on CPU - ensure torch tensors are converted back to numpy arrays.
-* - Link of classical metrics to their trainable counterpart (GPU based if possible with possible backpropagation.
+* Allow the evaluation suite to take in single pair of ref/seg images or folder of matching pairs (by subject name) - Using np array in memory for the different images - (i.e. not forcing everything to be in folders) - Develop util functions to allow folder / file loading to memory - Computation should be on CPU - ensure torch tensors are converted back to numpy arrays.
+* Link of classical metrics to their trainable counterpart (GPU based if possible with possible backpropagation.
 * Allow for binary or probabilistic input
 * For segmentation - provide results at different thresholds (potentially predefined by user)
 * Allow for multi label input
