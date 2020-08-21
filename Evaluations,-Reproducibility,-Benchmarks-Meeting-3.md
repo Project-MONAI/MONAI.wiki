@@ -29,7 +29,7 @@ Present: Lena Maier-Hein (Lead), David Zimmerer, Jens Petersen, Michela Antonell
   - Decision to have one MIC (MSD) and one CAI (ROBUST-MIS) example
 
 ------------------------------------------------------------------------------------------
-## TOP 3: Strcuture of working group
+## TOP 3: Structure of working group
 - Current task forces are fine:
   - Quick data access (lead: Michela) --> Nicola will join
   - Metrics (lead: Carole)
