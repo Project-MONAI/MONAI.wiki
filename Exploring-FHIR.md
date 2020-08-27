@@ -373,4 +373,5 @@ It combines the observations made across four devices; the endoscope, the thermo
 * [DotNet FHIR Client](https://github.com/FirelyTeam/fhir-net-api): Reference client with branches supporting each version of FHIR
 
 ## Sources:
-* https://wiki.hl7.org/Open_Source_FHIR_implementations
+* [Open Source FHIR implementations](https://wiki.hl7.org/Open_Source_FHIR_implementations)
+* [LET’S BUILD python library for FHIR](https://www.devdays.com/wp-content/uploads/2019/12/Ilya-Beda-Python-FHIR-Library-_-DevDays-2019-Amsterdam.pdf)
