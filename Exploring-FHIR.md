@@ -363,3 +363,14 @@ It combines the observations made across four devices; the endoscope, the thermo
 
         ]
     }
+
+# FHIR Libraries
+
+* [SMART on FHIR Python client](https://github.com/smart-on-fhir/client-py), [SMART FHIR Parser in Python](https://github.com/smart-on-fhir/fhir-parser): Flexible Python client for FHIR servers supporting the SMART on FHIR protocol
+* [Python FHIR library](https://pypi.org/project/fhir/): HL7 FHIR Reference in Python
+* [fhir-py](https://github.com/beda-software/fhir-py): This package provides an API for CRUD operations over FHIR resources
+* [HAPI](https://github.com/jamesagnew/hapi-fhir): HAPI Java FHIR library
+* [DotNet FHIR Client](https://github.com/FirelyTeam/fhir-net-api): Reference client with branches supporting each version of FHIR
+
+## Sources:
+* https://wiki.hl7.org/Open_Source_FHIR_implementations
