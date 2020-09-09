@@ -21,3 +21,4 @@ Establish MONAI as a Catalyst for Scientific Progress and Real Life Impact by me
 ## Meeting Notes:
 
 * [Summary Kick-off Meetings](Research-WG-Kick-off-Meetings-Summary)
+* [Proposed codebase re-structuring](https://github.com/Project-MONAI/MONAI/wiki/proposed-codebase-re-structuring)
