@@ -1,3 +1,5 @@
+**update:** proposal has been transformed into action items tracked via the following github issue: https://github.com/Project-MONAI/MONAI/issues/1015
+
 origin: https://docs.google.com/document/d/1GY4n5vkbegRdRHufyzfkLjd1CXUfPY8KIslFsaY0eis
 
 The Research Working group aims to guide the integration of new methodologies and tools into the MONAI framework by focusing on community-driven progress and good scientific practice. We are convinced that only by committing to these principles we can address the prevalent challenges in our field such as the lack of standardized evaluation and reproducibility, thus establishing MONAI as a role model in the community and creating long-term impact.
