@@ -13,6 +13,7 @@ A key part of Project MONAI is the ingestion of data. This working group focuses
 * Prerna Dogra (Nvidia) pdogra@nvidia.com
 
 # Meeting Notes
+* [10-Sep-2020](https://github.com/Project-MONAI/MONAI/wiki/Minutes-Data-Working-Group-10-Sep-2020)
 * [28-Aug-2020](https://github.com/Project-MONAI/MONAI/wiki/Minutes-Data-Working-Group-28-Aug-2020)
 * [30-Jul-2020](https://github.com/Project-MONAI/MONAI/wiki/Minutes-Data-Working-Group-30-Jul-2020)
 * [9-Jul-2020](https://github.com/Project-MONAI/MONAI/wiki/Minutes-Data-Working-Group-9-Jul-2020)
