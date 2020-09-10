@@ -2,6 +2,7 @@
 
 * [Image I/O Proposal](Image-IO-Proposal)
 * [Customizable, Extensible, and Reproducible Experiments Proposal](Experiments-Proposal)
+* [Code-Base Restructuring Proposal (by Research Working Group)](proposed-codebase-re-structuring)
 
 ## Working Group Meeting Notes
 
