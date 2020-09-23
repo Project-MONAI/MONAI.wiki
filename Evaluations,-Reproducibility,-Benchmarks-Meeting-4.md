@@ -1,4 +1,4 @@
-# Minutes of meeting 3
+# Minutes of meeting 4
 Date: 23rd September 2020
 
 Present: Lena Maier-Hein (Lead), Jens Petersen, Michela Antonelli, Nicola Rieke, Annika Reinke, Carole Sudre  		
