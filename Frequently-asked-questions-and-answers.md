@@ -40,15 +40,8 @@ train_transforms = Compose([
 ```
 
 ## Q3. After installing monai with pip, why does importing modules give an error "No module named ..."?
-Probably the pip installed default version doesn't have that module. The PyPI release is behind the dev version. To have the latest dev version of MONAI:
-```bash
-pip uninstall monai
-pip install git+https://github.com/Project-MONAI/MONAI#egg=MONAI
-```
-To check the versioning info:
-```bash
-python -c 'import monai; monai.config.print_config()'
-```
+Probably the pip installed default version doesn't have that module. The PyPI release is behind the dev version. To have the latest dev version of MONAI, please follow the documentation: https://docs.monai.io/en/latest/installation.html.
+
 
 ## Q4. When running a randomised transform chain, why does the transform raise an AttributeError: 'mtrand.RandomState' object has no attribute 'random'?
 A possible reason is that the Numpy package doesn't match the minimal requirement of MONAI.
