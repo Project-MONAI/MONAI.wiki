@@ -11,6 +11,7 @@ A key part of Project MONAI is the ingestion of data. This working group focuses
 * Carole Sudre (KCL) carole.sudre@kcl.ac.uk
 * Jorge Cardoso (KCL) m.jorge.cardoso@kcl.ac.uk
 * Prerna Dogra (Nvidia) pdogra@nvidia.com
+* Raghav Mani (Nvidia) ramani@nvidia.com
 
 # Meeting Notes
 * [26-Oct-2020](https://github.com/Project-MONAI/MONAI/wiki/Minutes-Data-Working-Group-26-Oct-2020)
