@@ -2,16 +2,16 @@
 A key part of Project MONAI is the ingestion of data. This working group focuses on defining support for bioinformatics (e.g., images), biomarkers, and metadata (e.g., patient demographics, outcomes). Part of the focus explores the use of ontologies, various representations of the data, and what is in-scope for MONAI and what is left to other projects to define. Some of the image representations, for example, include data relating to dimensionality, spacing, components/channels, data orientation, and time (multiple studies/prior exams).
 
 # Members
-* Brad Genereaux (Nvidia) bgenereaux@nvidia.com
+* Brad Genereaux (NVIDIA) bgenereaux@nvidia.com
 * Stephen Aylward (Kitware) stephen.aylward@kitware.com
-* Mona Flores (Nvidia) mflores@nvidia.com
+* Mona Flores (NVIDIA) mflores@nvidia.com
 * Michael Götz (DKFZ) m.goetz@dkfz-heidelberg.de
-* Wenqi Li (Nvidia) wenqil@nvidia.com
-* Ben Murray (Nvidia) ben.murray@gmail.com
+* Wenqi Li (NVIDIA) wenqil@nvidia.com
+* Ben Murray (KCL) ben.murray@gmail.com
 * Carole Sudre (KCL) carole.sudre@kcl.ac.uk
 * Jorge Cardoso (KCL) m.jorge.cardoso@kcl.ac.uk
-* Prerna Dogra (Nvidia) pdogra@nvidia.com
-* Raghav Mani (Nvidia) ramani@nvidia.com
+* Prerna Dogra (NVIDIA) pdogra@nvidia.com
+* Raghav Mani (NVIDIA) ramani@nvidia.com
 
 # Meeting Notes
 * [26-Oct-2020](https://github.com/Project-MONAI/MONAI/wiki/Minutes-Data-Working-Group-26-Oct-2020)
