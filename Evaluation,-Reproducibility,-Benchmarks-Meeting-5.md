@@ -4,16 +4,16 @@ Date: 28th October 2020
 Present: Lena, Carole, Bennett, David, Annika, Jorge, Michela, Paul 	
 
 ------------------------------------------------------------------------------------------
-## TOP 0: New team member
+## TOP 1: New team member
 * Bennett Landman joined the working group (see TOP 5)
 ------------------------------------------------------------------------------------------
-## TOP 1: Feedback from MONAI Bootcamp
+## TOP 2: Feedback from MONAI Bootcamp
 * Only few participants => Post poll on twitter
 * Slides with Results: https://docs.google.com/presentation/d/1SrL7Rp7NbRcJwCgRLVCZ3gqNlb_Xh8d7oo7qVx8XAZU/edit?usp=sharing 
 * Consider different types of MONAI Bootcamps (e.g. for validation)
 
 ------------------------------------------------------------------------------------------
-## TOP 2: Task forces reports
+## TOP 3: Task forces reports
 ### Easy data access task force (Michela)
 * Survey is ready, email draft to organizers ready
 * Send email + survey from personal email address to organizers (Michela will prepare email and Lena will send the email to organizers)
@@ -28,7 +28,7 @@ Present: Lena, Carole, Bennett, David, Annika, Jorge, Michela, Paul
 * Goal: MONAI outputs the evaluation metrics in the toolkit’s csv input format
 
 ------------------------------------------------------------------------------------------
-## TOP 3: DELPHI workshop
+## TOP 4: DELPHI workshop
 * Milestone: BIAS guideline was integrated in the [equator network](https://www.equator-network.org/reporting-guidelines/bias-transparent-reporting-of-biomedical-image-analysis-challenges/ ) 
 * Goal: BP wrt to metrics in biomedical imaging
 * Decision on task categories:  Instance/semantic segmentation, classification, detection
@@ -65,7 +65,7 @@ Present: Lena, Carole, Bennett, David, Annika, Jorge, Michela, Paul
 * Comments (anything)
 
 ------------------------------------------------------------------------------------------
-## TOP 4: Bennett's initiative
+## TOP 5: Bennett's initiative
 * Model zoo with standard API
 * Inference only
 * Collaboration with MONAI
