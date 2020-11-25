@@ -22,4 +22,4 @@ Establish MONAI as a Catalyst for Scientific Progress and Real Life Impact by me
 
 * [Summary Kick-off Meetings](Research-WG-Kick-off-Meetings-Summary)
 * [Summary Code-Base Restructuring Discussions](https://github.com/Project-MONAI/MONAI/wiki/proposed-codebase-re-structuring)
-* [November 2020: Guidelines on Good Scientific Practice] (Research-WG-2020-11)
+* [November 2020: Guidelines on Good Scientific Practice] (https://github.com/Project-MONAI/MONAI/wiki/Research-WG-2020-11)
