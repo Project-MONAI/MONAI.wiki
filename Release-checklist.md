@@ -21,7 +21,8 @@ The new PyPI release candidate should be checked against all the relevant reposi
 - Create a pull request to highlight the features of the upcoming release, for example, in [`docs/source/highlights.md`](https://github.com/Project-MONAI/MONAI/blob/master/docs/source/highlights.md).
 - Create a pull request to update [the primary README.md](https://github.com/Project-MONAI/MONAI/blob/master/README.md).
 - Update the `monai.io` website (https://github.com/Project-MONAI/project-monai.github.io).
-- Check all the URLs in `https://monai.io` and `https://docs.monai.io`.
+- Check all the URLs in `https://monai.io` 
+- Check all the URLs in `https://docs.monai.io`.
 
 ## Release a milestone version
 - Tag and release PyPI version [X.Y.Z] following [the contributing guide](https://github.com/Project-MONAI/MONAI/blob/master/CONTRIBUTING.md#release-a-new-version).
