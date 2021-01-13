@@ -119,3 +119,6 @@ What do we need to create ourselves?
 Who would create it?
 Who are our users? 
 WIP after conversation with Anthony here: MONAI Deploy User Personas
+
+# Master document
+[MONAI Deploy WG - master doc](https://docs.google.com/document/d/1fzG3z7TxB9SzWdfqsApAMFrM91nHfYiISnSz4QHJHrM/edit?usp=sharing)
