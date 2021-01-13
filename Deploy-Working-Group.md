@@ -1,1 +1,76 @@
-WIP
+# Expanding MONAI to cover the "end-to-end AI lifecycle"
+
+Project MONAI was created with the goal of “accelerating the pace of research and development by providing a common software foundation and a vibrant community for medical imaging deep learning”. 
+
+There is a lot of research in the development and training of AI models by data science teams across the world, and the discipline is becoming mature thanks to initiatives like MONAI. 
+
+But in order to realize the value of all that effort and investments, the medical community has to naturally evolve to put all that new innovation seamlessly integrated within the different clinical workflows and systems, supporting and augmenting physicians, and freeing up their time to spend more time providing care to patients. That jump today is simply too high, almost a leap of blind faith. When we are talking about people’s lives, disease detection, diagnosis and treatment, not knowing how the results will affect care is simply unacceptable.
+
+Therefore, we see an opportunity to create a set of intermediate steps, where researchers and physicians can build confidence in the techniques and approaches used with AI, deploy and connect with their research medical devices and systems in a controlled environment (i.e. Research PACS), and consume the results they need at the speed they are ready to, iterating over time until the overall AI inference infrastructure is ready to move to clinical environments, with a high certainty the transition will go smoothly. 
+
+We would love project MONAI to be the community where this idea develops, expanding its scope from AI from model training to QA evaluation first, and then to clinical deployments.
+
+# Focus
+
+The focus areas defined by the Deploy Strategy and Governance working group for 2021 are: 
+1. Define the journey from development and research to clinical environments in hospitals. 
+2. Implementation mindset. Create tangible assets: code and demos/prototypes. Start by defining an open AI deployment API. 
+3. Imaging first, then other modalities.
+3. Interoperability with clinical systems. Starting with DICOM, then EHR.
+2. Central repository to facilitate collaboration among institutions.
+
+# Deliverables
+Assuming we have enough contributors to the Deploy Core working group, create:
+1. By March 1st, first draft deployment roadmap.
+2. By April 1st, final 2021 deployment roadmap.
+3. By June 1st, open AI deployment API definition and first demo/prototype.
+
+# Members
+**Group Lead**
+1.  David Bericat (NVIDIA) - <dbericat@nvidia.com>
+
+**Strategy and Governance Group members (~monthly 60 mins)**
+
+2. Ralf Floca (DKFZ) - <r.floca@Dkfz-Heidelberg.de>
+3. Klaus Maier-Hein (DKFZ) - <K.Maier-Hein@Dkfz-Heidelberg.de>
+4. Klaus Kades (DKFZ) - <k.kades@dkfz-heidelberg.de>
+5. Jonas Scherer (DKFZ) - <jonas.scherer@dkfz-heidelberg.de>
+6. Marco Nolden (DKFZ) - <m.nolden@dkfz-heidelberg.de>
+7. Daniel Rubin (Stanford) - <dlrubin@stanford.edu>
+8. Bennett Landman (Vanderbilt University/NSF) - <bennett.landman@vanderbilt.edu>
+9. Steve Langer (FlowSigma/NSF) - <steve.langer@flowsigma.com>
+10. Brad Ericksonn (Mayo/FlowSigma) - <bje@mayo.edu>
+11. Jayashree Kalpathy-Cramer (MGH) - <JKALPATHY-CRAMER@mgh.harvard.edu>
+12. Sharmila Majumdar (UCSF) - <Sharmila.Majumdar@ucsf.edu>
+13. Anthony Costa (Mt. Sinai) - <anthony.costa@mssm.edu>
+14. Haris Shuaib (Guy’s & St Thomas NHS Foundation Trust) - <haris.shuaib@kcl.ac.uk>
+15. Krishna Juluru (NIH/MSKCC) - <kjulurumd@gmail.com>
+16. Jorge Cardoso (KCL) - <m.jorge.cardoso@kcl.ac.uk>
+17. Sernul Erdal (Mayo Jacksonville) <erdal.barbaros@mayo.edu>
+18. Stephen Aylward (Kitware) <stephen.aylward@kitware.com>
+19. Mona Flores (NVIDIA) - <mflores@nvidia.com>
+20. Risto Haukioja (NVIDIA) <rhaukioja@nvidia.com>
+21. Rahul Choudhury (NVIDIA) <rahulc@nvidia.com>
+22. Dana Groff (NVIDIA) <dgroff@nvidia.com>
+23. Michael Zephyr (NVIDIA) <mzephyr@nvidia.com>
+24. Brad Genereaux (NVIDIA) <bgenereaux@nvidia.com>
+
+**Core WG members (~bi-weekly 90 mins)**
+
+25. Laurence Jackson (Guy’s & St Thomas NHS Foundation Trust) -<laurence.jackson@kcl.ac.uk> 
+
+    +Ralf Floca (DKFZ), Haris Shuaib (GSTT), David Bericat (NVIDIA)
+
+# Meeting Notes
+**Kick-off**
+* [2020.12.10 Kick-off](Deploy-Working-Group-KickOff-Meeting-2020.12.10)
+
+**Strategy and Governance** - 4th Thursday of each month - 8am PST, 11am PST, 5pm EU - 60 mins. 
+* [2021.1.28](Deploy-Working-Group-StratGov-Meeting-2021.1.28)
+
+**Core** - TBD 
+
+# Master document
+[MONAI Deploy WG - master doc](https://docs.google.com/document/d/1fzG3z7TxB9SzWdfqsApAMFrM91nHfYiISnSz4QHJHrM/edit?usp=sharing)
+
+
