@@ -19,6 +19,8 @@ The focus areas defined by the Deploy Strategy and Governance working group for 
 3. Interoperability with clinical systems. Starting with DICOM, then EHR.
 2. Central repository to facilitate collaboration among institutions.
 
+![MONAI Deploy WG scope](https://drive.google.com/file/d/1H18VuhgIBfgSisFFyWURbv7dzEXSxy1s/view?usp=sharing)
+
 # Deliverables
 Assuming we have enough contributors to the Deploy Core working group, create:
 1. By March 1st, first draft deployment roadmap.
