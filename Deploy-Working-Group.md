@@ -67,12 +67,12 @@ Assuming we have enough contributors to the Deploy Core working group, create:
 
 # Meeting Notes
 **Kick-off**
-* [2020.12.10 Kick-off](Deploy-Working-Group-KickOff-Meeting-2020.12.10)
+* [2020.12.10 Kick-off](https://github.com/Project-MONAI/MONAI/wiki/%5B2020.12.10%5D--Deploy-WG:-KickOff)
 
 **Strategy and Governance** - 4th Thursday of each month - 8am PST, 11am PST, 5pm EU - 60 mins. 
-* [2021.1.28]([2021.1.28] Deploy WG: Strategy & Governance monthly)
+* [2021.1.28](https://github.com/Project-MONAI/MONAI/wiki/%5B2021.1.28%5D-Deploy-WG:-Strategy-&-Governance-monthly)
 
-**Core** - TBD 
+**Core** - TBD - 90 mins bi-weekly 
 
 # Master document
 [MONAI Deploy WG - master doc](https://docs.google.com/document/d/1fzG3z7TxB9SzWdfqsApAMFrM91nHfYiISnSz4QHJHrM/edit?usp=sharing)
