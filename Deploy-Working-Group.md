@@ -70,7 +70,7 @@ Assuming we have enough contributors to the Deploy Core working group, create:
 * [2020.12.10 Kick-off](Deploy-Working-Group-KickOff-Meeting-2020.12.10)
 
 **Strategy and Governance** - 4th Thursday of each month - 8am PST, 11am PST, 5pm EU - 60 mins. 
-* [2021.1.28](Deploy-Working-Group-StratGov-Meeting-2021.1.28)
+* [2021.1.28]([2021.1.28] Deploy WG: Strategy & Governance monthly)
 
 **Core** - TBD 
 
