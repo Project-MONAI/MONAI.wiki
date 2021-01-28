@@ -10,6 +10,8 @@ Therefore, we see an opportunity to create a set of intermediate steps, where re
 
 We would love project MONAI to be the community where this idea develops, expanding its scope from AI from model training to QA evaluation first, and then to clinical deployments.
 
+[MONAI Deploy WG - scope diagram](https://drive.google.com/file/d/1H18VuhgIBfgSisFFyWURbv7dzEXSxy1s/view?usp=sharing)
+
 # Focus
 
 The focus areas defined by the Deploy Strategy and Governance working group for 2021 are: 
@@ -18,8 +20,6 @@ The focus areas defined by the Deploy Strategy and Governance working group for 
 3. Imaging first, then other modalities.
 3. Interoperability with clinical systems. Starting with DICOM, then EHR.
 2. Central repository to facilitate collaboration among institutions.
-
-[MONAI Deploy WG - scope diagram](https://drive.google.com/file/d/1H18VuhgIBfgSisFFyWURbv7dzEXSxy1s/view?usp=sharing)
 
 # Deliverables
 Assuming we have enough contributors to the Deploy Core working group, create:
