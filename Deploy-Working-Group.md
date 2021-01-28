@@ -58,8 +58,12 @@ Assuming we have enough contributors to the Deploy Core working group, create:
 **Core WG members (~bi-weekly 90 mins)**
 
 25. Laurence Jackson (Guy’s & St Thomas NHS Foundation Trust) -<laurence.jackson@kcl.ac.uk> 
+26. Pouria Rouzrokh <rouzrokh.pouria@mayo.edu>
+27. Karthik Ramadass (Vanderbilt) <karthik.ramadass@vanderbilt.edu>
+28. Yankai Huo (Vanderbilt) <yuankai.huo@vanderbilt.edu>
+29. Kilian Hett (Vanderbilt) <kilian.hett@vanderbilt.edu>
 
-    +Ralf Floca (DKFZ), Haris Shuaib (GSTT), David Bericat (NVIDIA)
+    +Ralf Floca (DKFZ), Haris Shuaib (GSTT), Steve Langer (FlowSigma/NSF), Bennett Landman (Vanderbilt University/NSF), David Bericat (NVIDIA)
 
 # Meeting Notes
 **Kick-off**
