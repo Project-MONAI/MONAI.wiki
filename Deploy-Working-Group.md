@@ -48,7 +48,7 @@ Assuming we have enough contributors to the Deploy Core working group, create:
 14. Haris Shuaib (Guy’s & St Thomas NHS Foundation Trust) - <haris.shuaib@kcl.ac.uk>
 15. Krishna Juluru (NIH/MSKCC) - <kjulurumd@gmail.com>
 16. Jorge Cardoso (KCL) - <m.jorge.cardoso@kcl.ac.uk>
-17. Sernul Erdal (Mayo Jacksonville) <erdal.barbaros@mayo.edu>
+17. Selnur Erdal (Mayo Jacksonville) <erdal.barbaros@mayo.edu>
 18. Stephen Aylward (Kitware) <stephen.aylward@kitware.com>
 19. Mona Flores (NVIDIA) - <mflores@nvidia.com>
 20. Risto Haukioja (NVIDIA) <rhaukioja@nvidia.com>
