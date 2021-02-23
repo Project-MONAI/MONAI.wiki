@@ -76,7 +76,7 @@ Assuming we have enough contributors to the Deploy Core working group, create:
 
 **Core** - Weekly - 8am PST, 11am PST, 5pm EU - 90 mins (when not conflicting with Strategy and Governance - bi-weekly in the future)
 
-[2021.2.11](https://github.com/Project-MONAI/MONAI/wiki/%5B2021.2.11%5D-Deploy-WG:-Core-bi-weekly) 
+* [2021.2.11](https://github.com/Project-MONAI/MONAI/wiki/%5B2021.2.11%5D-Deploy-WG:-Core-bi-weekly) 
 
 # Master document
 [MONAI Deploy WG - master doc](https://docs.google.com/document/d/1fzG3z7TxB9SzWdfqsApAMFrM91nHfYiISnSz4QHJHrM/edit?usp=sharing)
