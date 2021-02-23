@@ -22,10 +22,10 @@ The focus areas defined by the Deploy Strategy and Governance working group for 
 2. Central repository to facilitate collaboration among institutions.
 
 # Deliverables
-Assuming we have enough contributors to the Deploy Core working group, create:
-1. By March 1st, first draft deployment roadmap.
-2. By April 1st, final 2021 deployment roadmap.
-3. By June 1st, open AI deployment API definition and first demo/prototype.
+1. By April 1st, use cases reviewed and high level systems architecture.
+2. By May 1st, pick a use case to map out end-to-end and draft 2021 deployment roadmap.
+3. By June 1st, open AI deployment API definition 
+4. By Sept 1st, first demo/prototype.
 
 # Members
 **Group Lead**
