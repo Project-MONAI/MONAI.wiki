@@ -76,7 +76,7 @@ The focus areas defined by the Deploy Strategy and Governance working group for 
 
 **Core** - Weekly - 8am PST, 11am PST, 5pm EU - 90 mins (when not conflicting with Strategy and Governance - bi-weekly in the future)
 
-* [2021.2.11](https://github.com/Project-MONAI/MONAI/wiki/%5B2021.2.11%5D-Deploy-WG:-Core-bi-weekly) 
+* [2021.2.11](https://github.com/Project-MONAI/MONAI/wiki/%5B2021.2.11%5D-Deploy-WG:-Core-weekly) 
 * [2021.2.18](https://github.com/Project-MONAI/MONAI/wiki/%5B2021.2.18%5D-Deploy-WG:-Core-weekly)
 
 # Master document
