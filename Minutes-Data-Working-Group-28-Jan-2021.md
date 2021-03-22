@@ -10,4 +10,6 @@
   * Post-challenges, making MONAI-compatible modules may be relevant
 * Wenqi was unavailable for the call today, need to follow up on any data issues
   * Should comb issues backlog for Data related issues. No easy way to find these now?
-* https://github.com/Project-MONAI/MONAI/discussions/1820
+
+# Followups
+* Added [this page](https://github.com/Project-MONAI/MONAI/discussions/1820) to ask community for datasets with mixed content
