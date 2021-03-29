@@ -9,7 +9,6 @@ This wiki is intended to fulfill a number of purposes for both users and collabo
 * [Data shape assumption](MONAI-Data-Shape-Assumption)  
 * [Developer guide - Transforms](Developer-Guide-Transforms)
 * [Frequently asked questions and answers](Frequently-asked-questions-and-answers)
-* [Notable changes between 0.1.0 and 0.2.0](Notable-changes-between-0.1.0-and-0.2.0)
 * [Milestone release checklist](https://github.com/Project-MONAI/MONAI/wiki/Release-checklist)
 
 ## Related links
