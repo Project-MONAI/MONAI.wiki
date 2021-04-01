@@ -82,4 +82,7 @@ The focus areas defined by the Deploy Strategy and Governance working group for 
 # Master document
 [MONAI Deploy WG - master doc](https://docs.google.com/document/d/1fzG3z7TxB9SzWdfqsApAMFrM91nHfYiISnSz4QHJHrM/edit?usp=sharing)
 
+# Proposals
+Medical Application Package (MAP) working doc
+
 
