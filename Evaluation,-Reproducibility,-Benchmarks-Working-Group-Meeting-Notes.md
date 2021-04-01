@@ -11,6 +11,7 @@ Every year, hundreds of new algorithms are published in the field of biomedical 
 ## 2021
 * [Meeting 7 - 2021/01/27](Evaluation,-Reproducibility,-Benchmarks-Meeting-7)
 * [Meeting 8 - 2021/02/24](Evaluation,-Reproducibility,-Benchmarks-Meeting-8)
+* [Meeting 9 - 2021/03/24](Evaluation,-Reproducibility,-Benchmarks-Meeting-9)
 ------------------------------------------------------------------------------------------
 ## Group Lead
 - Lena Maier-Hein
