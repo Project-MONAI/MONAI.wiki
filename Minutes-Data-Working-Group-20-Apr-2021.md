@@ -6,7 +6,23 @@
 1. (All) Review if there are any Github issues/discussions tagged with #DataWorkingGroup or that should be flagged for this group to discuss
 1. (Wenqi) Updates from MONAI development
 
-## Sample FHIR Representation
+# Notes
+* Attendees: Brad, Raghav, Mona, Stephen
+* There should be a library function to extract relevant meta tags from objects 
+    * E.g., DICOM tags; while there is a wealth of data in DICOM tags, depending on the use case, more may be needed
+* Discussion of different representations of data
+    * Re-iterated discussion that FHIR is likely not the right representation right now for training AI models, but may be appropriate for inference
+    * There needs to be a mapping of different object types into a simplified format for consumption by MONAI, including FHIR -> simplified format
+    * CSV (or TSV) is too simplified with a lossy destruction of data context (column meaning is human / arbitrarily decided)
+    * It may make sense to have some form of converter of a format like FHIR or DICOM (or BIDS or etc) into a simplified format
+    * It's a joint effort between Data and I/O to discuss further
+    * Parked discussion until Thursday (joint meeting with Data, I/O and other WGs)
+* Github Issues and Discussion topics now have the ability to be tagged to a particular WG
+
+# Action Items
+* All should review issues and discussions and consider tagging them to Data WG where appropriate
+
+## Sample FHIR Representation (not discussed during meeting)
 
 * Based on https://www.kaggle.com/hgunraj/covidxct?select=metadata.csv
 * Example is not currently correct (it is a batch of batches; but the child batch elements do not match the correct objects)
@@ -100,6 +116,3 @@ Sample FHIR Object:
     		]
     	}]
     }
-# Notes
-
-# Action Items
