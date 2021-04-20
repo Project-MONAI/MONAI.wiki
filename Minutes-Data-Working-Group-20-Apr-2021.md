@@ -7,8 +7,11 @@
 1. (Wenqi) Updates from MONAI development
 
 ## Sample FHIR Representation
+
 * Based on https://www.kaggle.com/hgunraj/covidxct?select=metadata.csv
 * Example is not currently correct (it is a batch of batches; but the child batch elements do not match the correct objects)
+
+Sample FHIR Object:
 
     {
     	"resourceType": "Bundle",
