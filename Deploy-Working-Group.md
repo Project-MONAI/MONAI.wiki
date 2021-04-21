@@ -28,42 +28,43 @@ The focus areas defined by the Deploy Strategy and Governance working group for 
 4. By Sept 1st, first demo/prototype.
 
 # Members
-**Group Lead**
-1.  David Bericat (NVIDIA) - <dbericat@nvidia.com>
+**Group Leads**
+1. David Bericat (NVIDIA) - <dbericat@nvidia.com>
+2. Haris Shuaib (Guy’s & St Thomas NHS Foundation Trust) - <haris.shuaib@kcl.ac.uk>
 
 **Strategy and Governance Group members (~monthly 60 mins)**
 
-2. Ralf Floca (DKFZ) - <r.floca@Dkfz-Heidelberg.de>
-3. Klaus Maier-Hein (DKFZ) - <K.Maier-Hein@Dkfz-Heidelberg.de>
-4. Klaus Kades (DKFZ) - <k.kades@dkfz-heidelberg.de>
-5. Jonas Scherer (DKFZ) - <jonas.scherer@dkfz-heidelberg.de>
-6. Marco Nolden (DKFZ) - <m.nolden@dkfz-heidelberg.de>
-7. Daniel Rubin (Stanford) - <dlrubin@stanford.edu>
-8. Bennett Landman (Vanderbilt University/NSF) - <bennett.landman@vanderbilt.edu>
-9. Steve Langer (FlowSigma/NSF) - <steve.langer@flowsigma.com>
-10. Brad Ericksonn (Mayo/FlowSigma) - <bje@mayo.edu>
-11. Jayashree Kalpathy-Cramer (MGH) - <JKALPATHY-CRAMER@mgh.harvard.edu>
-12. Sharmila Majumdar (UCSF) - <Sharmila.Majumdar@ucsf.edu>
-13. Anthony Costa (Mt. Sinai) - <anthony.costa@mssm.edu>
-14. Haris Shuaib (Guy’s & St Thomas NHS Foundation Trust) - <haris.shuaib@kcl.ac.uk>
-15. Krishna Juluru (NIH/MSKCC) - <kjulurumd@gmail.com>
-16. Jorge Cardoso (KCL) - <m.jorge.cardoso@kcl.ac.uk>
-17. Selnur Erdal (Mayo Jacksonville) <erdal.barbaros@mayo.edu>
-18. Stephen Aylward (Kitware) <stephen.aylward@kitware.com>
-19. Mona Flores (NVIDIA) - <mflores@nvidia.com>
-20. Risto Haukioja (NVIDIA) <rhaukioja@nvidia.com>
-21. Rahul Choudhury (NVIDIA) <rahulc@nvidia.com>
-22. Dana Groff (NVIDIA) <dgroff@nvidia.com>
-23. Michael Zephyr (NVIDIA) <mzephyr@nvidia.com>
-24. Brad Genereaux (NVIDIA) <bgenereaux@nvidia.com>
+3. Ralf Floca (DKFZ) - <r.floca@Dkfz-Heidelberg.de>
+4. Klaus Maier-Hein (DKFZ) - <K.Maier-Hein@Dkfz-Heidelberg.de>
+7. Klaus Kades (DKFZ) - <k.kades@dkfz-heidelberg.de>
+8. Jonas Scherer (DKFZ) - <jonas.scherer@dkfz-heidelberg.de>
+9. Marco Nolden (DKFZ) - <m.nolden@dkfz-heidelberg.de>
+10. Daniel Rubin (Stanford) - <dlrubin@stanford.edu>
+11. Bennett Landman (Vanderbilt University/NSF) - <bennett.landman@vanderbilt.edu>
+12. Steve Langer (FlowSigma/NSF) - <steve.langer@flowsigma.com>
+13. Brad Ericksonn (Mayo/FlowSigma) - <bje@mayo.edu>
+14. Jayashree Kalpathy-Cramer (MGH) - <JKALPATHY-CRAMER@mgh.harvard.edu>
+15. Sharmila Majumdar (UCSF) - <Sharmila.Majumdar@ucsf.edu>
+16. Anthony Costa (Mt. Sinai) - <anthony.costa@mssm.edu>
+17. Haris Shuaib (Guy’s & St Thomas NHS Foundation Trust) - <haris.shuaib@kcl.ac.uk>
+18. Krishna Juluru (NIH/MSKCC) - <kjulurumd@gmail.com>
+19. Jorge Cardoso (KCL) - <m.jorge.cardoso@kcl.ac.uk>
+20. Selnur Erdal (Mayo Jacksonville) <erdal.barbaros@mayo.edu>
+21. Stephen Aylward (Kitware) <stephen.aylward@kitware.com>
+22. Mona Flores (NVIDIA) - <mflores@nvidia.com>
+23. Risto Haukioja (NVIDIA) <rhaukioja@nvidia.com>
+24. Rahul Choudhury (NVIDIA) <rahulc@nvidia.com>
+25. Dana Groff (NVIDIA) <dgroff@nvidia.com>
+26. Michael Zephyr (NVIDIA) <mzephyr@nvidia.com>
+27. Brad Genereaux (NVIDIA) <bgenereaux@nvidia.com>
 
 **Core WG members (~bi-weekly 90 mins)**
 
-25. Laurence Jackson (Guy’s & St Thomas NHS Foundation Trust) -<laurence.jackson@kcl.ac.uk> 
-26. Pouria Rouzrokh (Mayo) <rouzrokh.pouria@mayo.edu>
-27. Karthik Ramadass (Vanderbilt) <karthik.ramadass@vanderbilt.edu>
-28. Yankai Huo (Vanderbilt) <yuankai.huo@vanderbilt.edu>
-29. Kilian Hett (Vanderbilt) <kilian.hett@vanderbilt.edu>
+28. Laurence Jackson (Guy’s & St Thomas NHS Foundation Trust) -<laurence.jackson@kcl.ac.uk> 
+29. Pouria Rouzrokh (Mayo) <rouzrokh.pouria@mayo.edu>
+30. Karthik Ramadass (Vanderbilt) <karthik.ramadass@vanderbilt.edu>
+31. Yankai Huo (Vanderbilt) <yuankai.huo@vanderbilt.edu>
+32. Kilian Hett (Vanderbilt) <kilian.hett@vanderbilt.edu>
 
     +Ralf Floca (DKFZ), Haris Shuaib (GSTT), Steve Langer (FlowSigma/NSF), Bennett Landman (Vanderbilt University/NSF), David Bericat (NVIDIA)
 
