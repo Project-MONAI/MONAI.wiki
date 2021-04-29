@@ -27,6 +27,7 @@ The new PyPI release candidate should be checked against all the relevant reposi
 ## Release a milestone version
 - Tag and release PyPI version [X.Y.Z] following [the contributing guide](https://github.com/Project-MONAI/MONAI/blob/master/CONTRIBUTING.md#release-a-new-version).
 - Check the dockerhub auto-build by running `docker pull projectmonai/monai:X.Y.Z` and `docker run ...`
+- Check readme frontpage on dockerhub, pypi
 - Publish the release note [on GitHub](https://github.com/Project-MONAI/MONAI/releases).
 - Update the weekly-preview tagging https://github.com/Project-MONAI/MONAI/blob/master/.github/workflows/weekly-preview.yml#L32
 
