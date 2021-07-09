@@ -123,7 +123,7 @@ Most of the pre-processing transforms assume the input ND arrays has the shape: 
 - each transform may or may not support all spatially ND inputs.
 - the returned ND arrays from a transform should take the same shape convention.
 
-Most of the post-processing transforms assume the input ND arrays has the shape: `[batch_size, num_channels, spatial_dims]`.
+Most of the post-processing transforms assume the input ND arrays has the shape: ~`[batch_size, num_channels, spatial_dims]`~ `[num_channels, spatial_dims]` (updated since v0.6).
 
 ## randomized transforms
 MONAI provides a randomizable interface so that each transform can generate processed data subject to some random factors (often used in training data augmentation).
