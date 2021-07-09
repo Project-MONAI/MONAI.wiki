@@ -136,9 +136,3 @@ The interface has:
 The interface is located at `monai/transforms/compose.py` in the codebase.
 
 These transforms take `Rand[TransformClassName][d]` as the class name, indicating that it is a randomized transform for `monai.transforms.transforms.TransformClassName[d]`.
-
-## universal adaptors
-(WIP) generic adaptors that harmonize various interfaces across:
-- vanilla transform
-- dictionary-based transform
-- data transform in other packages (such as torchvision)
