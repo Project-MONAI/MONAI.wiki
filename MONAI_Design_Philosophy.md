@@ -1,7 +1,7 @@
 # MONAI Design Pages
  * Design philosophy - this page
  * [Design](MONAI_Design)
- * [Design discussions](MONAI_Design_Discussions)
+ * [Design discussions](https://github.com/Project-MONAI/MONAI/discussions/categories/ideas)
  
 # Introduction
 
