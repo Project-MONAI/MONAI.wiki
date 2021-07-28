@@ -40,7 +40,7 @@ Present: Carole, Annika, Lena, Nicola
 ------------------------------------------------------------------------------------------
 ## TOP 3: Delphi process - metrics matter
 * Annika won the best short oral presentation audience award at MIDL 2021
-* Several companies approached Nicola and told that they really like the dynamic arXiv paper
+* Several companies approached Nicola and told that they really like the dynamic arXiv paper https://arxiv.org/abs/2104.05642
 * Intermediate questionnaires for expert groups
    * Goals: 
      * Finalize the list of task-specific pitfalls: Based on the “problem characteristics” compiled  by the consortium, generate a comprehensive list of potential pitfalls, including illustrations and references (extension of our ArXiv paper https://arxiv.org/abs/2104.05642)
