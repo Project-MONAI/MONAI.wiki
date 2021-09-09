@@ -34,5 +34,5 @@ The new PyPI release candidate should be checked against all the relevant reposi
 ## Revisit the GitHub project tab
 - Update https://github.com/Project-MONAI/MONAI/projects.
 
-## Review the deprecation
+## Review the deprecated APIs
 - remove any promised deprecated functionality
