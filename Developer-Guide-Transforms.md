@@ -136,3 +136,5 @@ The interface has:
 The interface is located at `monai/transforms/compose.py` in the codebase.
 
 These transforms take `Rand[TransformClassName][d]` as the class name, indicating that it is a randomized transform for `monai.transforms.transforms.TransformClassName[d]`.
+
+For the randomized dictionary-based transforms, when `len(keys)` is greater than 1, we expect values of the corresponding keys would be updated simultaneously (most of the transforms of this kind follow this pattern).
