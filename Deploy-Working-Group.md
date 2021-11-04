@@ -69,18 +69,6 @@ The focus areas defined by the Deploy Strategy and Governance working group for 
     +Ralf Floca (DKFZ), Haris Shuaib (GSTT), Steve Langer (FlowSigma/NSF), Bennett Landman (Vanderbilt University/NSF), David Bericat (NVIDIA)
 
 # Meeting Notes
-**Kick-off**
-* [2020.12.10 Kick-off](https://github.com/Project-MONAI/MONAI/wiki/%5B2020.12.10%5D--Deploy-WG:-KickOff)
-
-**Strategy and Governance** - 4th Thursday of each month - 8am PST, 11am PST, 5pm EU - 60 mins. 
-* [2021.1.28](https://github.com/Project-MONAI/MONAI/wiki/%5B2021.1.28%5D-Deploy-WG:-Strategy-&-Governance-monthly)
-
-**Core** - Weekly - 8am PST, 11am PST, 5pm EU - 90 mins (when not conflicting with Strategy and Governance - bi-weekly in the future)
-
-* [2021.2.11](https://github.com/Project-MONAI/MONAI/wiki/%5B2021.2.11%5D-Deploy-WG:-Core-weekly) 
-* [2021.2.18](https://github.com/Project-MONAI/MONAI/wiki/%5B2021.2.18%5D-Deploy-WG:-Core-weekly)
-
-# Master document
 [MONAI Deploy WG - master doc](https://docs.google.com/document/d/1fzG3z7TxB9SzWdfqsApAMFrM91nHfYiISnSz4QHJHrM/edit?usp=sharing)
 
 # Proposals
