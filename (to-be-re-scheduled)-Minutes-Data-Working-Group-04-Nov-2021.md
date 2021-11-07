@@ -7,3 +7,4 @@
 1. Discovery conversation around OMOP  
 1. Exploration of data-related issues arising from MONAI Label and Deploy  
     1. E.g., one question that has come up : annotation representation of videos 
+1. Access and storage of data (from Evaluation and Benchmarking workgroup)
