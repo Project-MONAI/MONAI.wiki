@@ -31,6 +31,7 @@ The new PyPI release candidate should be checked against all the relevant reposi
 - Update https://github.com/Project-MONAI/MONAI/blob/dev/CITATION.cff
 - Publish the release note [on GitHub](https://github.com/Project-MONAI/MONAI/releases).
 - Update the weekly-preview tagging https://github.com/Project-MONAI/MONAI/blob/master/.github/workflows/weekly-preview.yml#L32
+- Release the corresponding conda-forge version https://github.com/conda-forge/monai-feedstock
 
 ## Revisit the GitHub project tab
 - Update https://github.com/Project-MONAI/MONAI/projects.
