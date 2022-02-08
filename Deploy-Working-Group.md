@@ -1,3 +1,7 @@
+# MONAI Deploy Working Group
+
+MONAI Deploy aims to become the de-facto standard for developing, packaging, testing, deploying and running medical AI applications in clinical production.
+
 # Expanding MONAI to cover the "end-to-end AI lifecycle"
 
 Project MONAI was created with the goal of “accelerating the pace of research and development by providing a common software foundation and a vibrant community for medical imaging deep learning”. 
@@ -14,18 +18,36 @@ We would love project MONAI to be the community where this idea develops, expand
 
 # Focus
 
-The focus areas defined by the Deploy Strategy and Governance working group for 2021 are: 
-1. Define the journey from development and research to clinical environments in hospitals. 
-2. Implementation mindset. Create tangible assets: code and demos/prototypes. Start by defining an open AI deployment API. 
-3. Imaging first, then other modalities.
-3. Interoperability with clinical systems. Starting with DICOM, then EHR.
-2. Central repository to facilitate collaboration among institutions.
+MONAI Deploy builds on the foundation set by [MONAI](https://github.com/Project-MONAI/MONAI/).  
 
-# Deliverables
-1. By April 1st, use cases reviewed and high level systems architecture.
-2. By May 1st, pick a use case to map out end-to-end and draft 2021 deployment roadmap.
-3. By June 1st, open AI deployment API definition 
-4. By Sept 1st, first demo/prototype.
+Where **MONAI** is focused on training and creating models, **MONAI Deploy** is focused on defining the journey from research innovation to clinical production environments in hospitals. Our guiding principles are:
+- Implementation mindset. Create tangible assets: tools, applications and demos/prototypes.
+- Radiology first, then other modalities like Pathology.
+- Interoperability with clinical systems. Starting with DICOM, then FHIR.
+- Central repository to facilitate collaboration among institutions.
+
+## Status
+
+MONAI Deploy was released at **MICCAI 2021** and was part of the [**MONAI 2021 Bootcamp**](https://www.gpuhackathons.org/event/monai-miccai-bootcamp-2021). Since then we have released several versions of some of the sub-systems, while others are being actively developed. Please check out the next section.
+
+## Sub-systems
+First versions include:
+- [**MONAI Application Package (MAP)**](https://github.com/Project-MONAI/monai-deploy/blob/main/guidelines/monai-application-package.md) - defines how applications can be packaged.
+    and distributed amongst MONAI Working Group member organizations.
+- [**MONAI Deploy App SDK**](https://github.com/Project-MONAI/monai-deploy-app-sdk) - set of development tools to create MAPs out of MONAI / Pytorch models.
+
+Future versions will include:
+- [**MONAI Deploy Informatics Gateway**](https://github.com/Project-MONAI/monai-deploy-informatics-gateway) - I/0 for DICOM and FHIR.
+- [**MONAI Deploy Workflow Manager**](https://github.com/Project-MONAI/monai-deploy-workload-manager) - Orchestrates what has to be executed based on the [**clinical workflow specification**](https://github.com/Project-MONAI/monai-deploy-workflow-manager/blob/main/guidelines/mwm-workflow-spec.md) and incoming requests.
+- [**MONAI Deploy App Server**](https://github.com/Project-MONAI/monai-deploy-app-server) - Server environment which can run MONAI Applications (MAPs).
+
+## Community
+
+To participate, please join the MONAI Deploy WG weekly meetings on the [calendar](https://calendar.google.com/calendar/u/0/embed?src=c_954820qfk2pdbge9ofnj5pnt0g@group.calendar.google.com&ctz=America/New_York). All the recordings and meeting notes since day zero can be found at [MONAI Deploy WG master doc](https://docs.google.com/document/d/1fzG3z7TxB9SzWdfqsApAMFrM91nHfYiISnSz4QHJHrM/)
+
+Join our [Slack channel](https://forms.gle/QTxJq3hFictp31UM9) or join the conversation on Twitter [@ProjectMONAI](https://twitter.com/ProjectMONAI).
+
+Ask and answer questions over on [MONAI Deploy's GitHub Discussions tab](https://github.com/Project-MONAI/monai-deploy/discussions) or [MONAI's GitHub Discussions tab](https://github.com/Project-MONAI/MONAI/discussions).
 
 # Members
 **Group Leads**
