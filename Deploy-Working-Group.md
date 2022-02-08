@@ -55,6 +55,7 @@ Ask and answer questions over on [MONAI Deploy's GitHub Discussions tab](https:/
 2. David Bericat (NVIDIA)
 
 **Working Group institutions**
+
 KCL, GSTT, AI Centre, Answer Digital, Mayo Jacksonville, Vanderbilt, MGB, UCSF, UCSD, DKFZ, Stanford, NIH, Kitware, IBM, Quantiphi, VA, Philips, Nuance, IHU, MeThinks, NVIDIA
 
 # Meeting Notes
