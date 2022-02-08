@@ -51,49 +51,14 @@ Ask and answer questions over on [MONAI Deploy's GitHub Discussions tab](https:/
 
 # Members
 **Group Leads**
-1. David Bericat (NVIDIA) - <dbericat@nvidia.com>
-2. Haris Shuaib (Guy’s & St Thomas NHS Foundation Trust) - <haris.shuaib@kcl.ac.uk>
+1. Haris Shuaib (Guy’s & St Thomas NHS Foundation Trust)
+2. David Bericat (NVIDIA)
 
-**Strategy and Governance Group members (~monthly 60 mins)**
-
-3. Ralf Floca (DKFZ) - <r.floca@Dkfz-Heidelberg.de>
-4. Klaus Maier-Hein (DKFZ) - <K.Maier-Hein@Dkfz-Heidelberg.de>
-7. Klaus Kades (DKFZ) - <k.kades@dkfz-heidelberg.de>
-8. Jonas Scherer (DKFZ) - <jonas.scherer@dkfz-heidelberg.de>
-9. Marco Nolden (DKFZ) - <m.nolden@dkfz-heidelberg.de>
-10. Daniel Rubin (Stanford) - <dlrubin@stanford.edu>
-11. Bennett Landman (Vanderbilt University/NSF) - <bennett.landman@vanderbilt.edu>
-12. Steve Langer (FlowSigma/NSF) - <steve.langer@flowsigma.com>
-13. Brad Ericksonn (Mayo/FlowSigma) - <bje@mayo.edu>
-14. Jayashree Kalpathy-Cramer (MGH) - <JKALPATHY-CRAMER@mgh.harvard.edu>
-15. Sharmila Majumdar (UCSF) - <Sharmila.Majumdar@ucsf.edu>
-16. Anthony Costa (Mt. Sinai) - <anthony.costa@mssm.edu>
-17. Haris Shuaib (Guy’s & St Thomas NHS Foundation Trust) - <haris.shuaib@kcl.ac.uk>
-18. Krishna Juluru (NIH/MSKCC) - <kjulurumd@gmail.com>
-19. Jorge Cardoso (KCL) - <m.jorge.cardoso@kcl.ac.uk>
-20. Selnur Erdal (Mayo Jacksonville) <erdal.barbaros@mayo.edu>
-21. Stephen Aylward (Kitware) <stephen.aylward@kitware.com>
-22. Mona Flores (NVIDIA) - <mflores@nvidia.com>
-23. Risto Haukioja (NVIDIA) <rhaukioja@nvidia.com>
-24. Rahul Choudhury (NVIDIA) <rahulc@nvidia.com>
-25. Dana Groff (NVIDIA) <dgroff@nvidia.com>
-26. Michael Zephyr (NVIDIA) <mzephyr@nvidia.com>
-27. Brad Genereaux (NVIDIA) <bgenereaux@nvidia.com>
-
-**Core WG members (~bi-weekly 90 mins)**
-
-28. Laurence Jackson (Guy’s & St Thomas NHS Foundation Trust) -<laurence.jackson@kcl.ac.uk> 
-29. Pouria Rouzrokh (Mayo) <rouzrokh.pouria@mayo.edu>
-30. Karthik Ramadass (Vanderbilt) <karthik.ramadass@vanderbilt.edu>
-31. Yankai Huo (Vanderbilt) <yuankai.huo@vanderbilt.edu>
-32. Kilian Hett (Vanderbilt) <kilian.hett@vanderbilt.edu>
-
-    +Ralf Floca (DKFZ), Haris Shuaib (GSTT), Steve Langer (FlowSigma/NSF), Bennett Landman (Vanderbilt University/NSF), David Bericat (NVIDIA)
+**Working Group institutions**
+KCL, GSTT, AI Centre, Answer Digital, Mayo Jacksonville, Vanderbilt, MGB, UCSF, UCSD, DKFZ, Stanford, NIH, Kitware, IBM, Quantiphi, VA, Philips, Nuance, IHU, MeThinks, NVIDIA
 
 # Meeting Notes
 [MONAI Deploy WG - master doc](https://docs.google.com/document/d/1fzG3z7TxB9SzWdfqsApAMFrM91nHfYiISnSz4QHJHrM/edit?usp=sharing)
 
-# Proposals
-Medical Application Package (MAP) working doc
 
 
