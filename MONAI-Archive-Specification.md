@@ -4,7 +4,7 @@ This is the specification for the MONAI Archive (MAR) format of portable describ
 
 This specification defines the directory structure a MAR must have and the necessary files it must contain. Additional files may be included and the directory packaged into a zip file or included as extra files directly in a Torchscript file. 
 
-### Directory Structure
+## Directory Structure
 
 A MAR package is defined primarily as a directory with a set of specifically named subdirectories containing the model and metadata files. The root directory should be named for the model, given as "ModelName", and should contain the following structure: 
 
@@ -28,37 +28,37 @@ These files mostly are required to be present with the given names for the direc
 * __README.md__: plain-language information on the model, how to use it, author information, etc. in Markdown format.
 * __license.txt__: software license attached to the model, can be left blank if no license needed.
 
-### metadata.json File
+## metadata.json File
 
 This file contains the metadata information relating to the model, including what the shape and format of inputs and outputs are, what the meaning of the outputs are, what type of model is present, and other information. The JSON structure is a dictionary containing a defined set of keys with additional user-specified keys. The mandatory keys are as follows:
 
-* version: version of the stored model.
-* monai_version: version of MONAI the MAR was generated on, later versions expected to work.
-* pytorch_version: version of Pytorch the MAR was generated on, later versions expected to work.
-* numpy_version: version of Numpy the MAR was generated on, later versions expected to work.
-* optional_packages_version: dictionary relating optional package names to their versions, these packages are not needed but are recommended to be isntalled with this stated minimum version.
-* task: plain-language description of what the model is meant to do.
-* description: longer form plain-language description of what the model is, what it does, etc.
-* authorship: state author(s) of the model.
-* copyright: state model copyright. 
-* network_data_format: defines the format, shape, and meaning of inputs and outputs to the model, contains keys "inputs" and "outputs" relating named inputs/outputs to their format specifiers (defined below).
+* __version__: version of the stored model.
+* __monai_version__: version of MONAI the MAR was generated on, later versions expected to work.
+* __pytorch_version__: version of Pytorch the MAR was generated on, later versions expected to work.
+* __numpy_version__: version of Numpy the MAR was generated on, later versions expected to work.
+* __optional_packages_version__: dictionary relating optional package names to their versions, these packages are not needed but are recommended to be isntalled with this stated minimum version.
+* __task__: plain-language description of what the model is meant to do.
+* __description__: longer form plain-language description of what the model is, what it does, etc.
+* __authorship__: state author(s) of the model.
+* __copyright__: state model copyright. 
+* __network_data_format__: defines the format, shape, and meaning of inputs and outputs to the model, contains keys "inputs" and "outputs" relating named inputs/outputs to their format specifiers (defined below).
 
 Tensor format specifiers are used to define input and output tensors and their meanings, and must be a dictionary containing at least these keys:
-* type: what sort of data the tensor represents: "image", "label", etc.
-* format: what format of information is stored: "magnitude", "hounsfield", "kspace", "segmentation", "multiclass", etc.
-* num_channels: number of channels the tensor has, assumed channel dimension first.
-* spatial_shape: shape of the spatial dimensions of the form "[H]", "[H, W]", or "[H, W, D]"
-* dtype: data type of tensor, eg. "float32", "int32"
-* value_range: minimum and maximum values the input data is expected to have of the form "[MIN, MAX]" or "[]" if not known.
-* is_patch_data: "true" if the data is a patch of an input/output tensor or the entirely of the tensor, "false" otherwise.
-* channel_def: dictionary relating channel indices to plain-language description of what the channel contains.
+* __type__: what sort of data the tensor represents: "image", "label", etc.
+* __format__: what format of information is stored: "magnitude", "hounsfield", "kspace", "segmentation", "multiclass", etc.
+* __num_channels__: number of channels the tensor has, assumed channel dimension first.
+* __spatial_shape__: shape of the spatial dimensions of the form "[H]", "[H, W]", or "[H, W, D]"
+* __dtype__: data type of tensor, eg. "float32", "int32"
+* __value_range__: minimum and maximum values the input data is expected to have of the form "[MIN, MAX]" or "[]" if not known.
+* __is_patch_data__: "true" if the data is a patch of an input/output tensor or the entirely of the tensor, "false" otherwise.
+* __channel_def__: dictionary relating channel indices to plain-language description of what the channel contains.
 
 Optional keys:
-* changelog: dictionary relating previous version names to strings describing the version.
-* intended_use: what the model is to be used for, ie. what task it accomplishes.
-* data_source: description of where training/validation can be sourced.
-* data_type: type of source data used for training/validation.
-* references: list of published referenced relating to the model.
+* __changelog__: dictionary relating previous version names to strings describing the version.
+* __intended_use__: what the model is to be used for, ie. what task it accomplishes.
+* __data_source__: description of where training/validation can be sourced.
+* __data_type__: type of source data used for training/validation.
+* __references__: list of published referenced relating to the model.
 
 An example JSON metadata file:
 ```json
