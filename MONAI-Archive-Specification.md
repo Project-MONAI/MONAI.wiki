@@ -51,10 +51,14 @@ Tensor format specifiers are used to define input and output tensors and their m
 * dtype: data type of tensor, eg. "float32", "int32"
 * value_range: minimum and maximum values the input data is expected to have of the form "[MIN, MAX]" or "[]" if not known.
 * is_patch_data: "true" if the data is a patch of an input/output tensor or the entirely of the tensor, "false" otherwise.
-
+* channel_def: dictionary relating channel indices to plain-language description of what the channel contains.
 
 Optional keys:
 * changelog: dictionary relating previous version names to strings describing the version.
+* intended_use: what the model is to be used for, ie. what task it accomplishes.
+* data_source: description of where training/validation can be sourced.
+* data_type: type of source data used for training/validation.
+* references: list of published referenced relating to the model.
 
 An example JSON metadata file:
 ```json
@@ -94,15 +98,9 @@ An example JSON metadata file:
                 "num_channels": 1,
                 "spatial_shape": [160, 160, 160],
                 "dtype": "float32",
-                "value_range": [0, 1]
-            },
-            "label": {
-                "type": "label",
-                "format": "segmentation",
-                "num_channels": 1,
-                "spatial_shape": [160, 160, 160],
-                "dtype": "float32",
-                "value_range": [0, 1]
+                "value_range": [0, 1],
+                "is_patch_data": false,
+                "channel_def": {0: "image"}
             }
         },
         "outputs":{
@@ -112,10 +110,11 @@ An example JSON metadata file:
                 "num_channels": 2,
                 "spatial_shape": [160, 160, 160],
                 "dtype": "float32",
-                "value_range": [0, 1]
+                "value_range": [0, 1],
+                "is_patch_data": false,
+                "channel_def": {0: "background", 1: "spleen"}
             }
-        },
-        "patch_inference": false
+        }
     }
 }
 ```
