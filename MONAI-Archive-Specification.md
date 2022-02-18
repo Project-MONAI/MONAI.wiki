@@ -66,6 +66,8 @@ Optional keys:
 * __data_type__: type of source data used for training/validation.
 * __references__: list of published referenced relating to the model.
 
+A JSON schema for this file can be found at https://github.com/Project-MONAI/MONAI/blob/3049e280f2424962bb2a69261389fcc0b98e0036/monai/apps/mmars/schema/metadata.json
+
 An example JSON metadata file:
 ```json
 {
