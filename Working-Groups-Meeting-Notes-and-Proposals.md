@@ -12,5 +12,6 @@
 * [Data](Data-Working-Group)
 * [Research](Research-Working-Group)
 * [Deploy](Deploy-Working-Group)
+* [Pathology Developer](Pathology-Developer-Working-Group)
 
 * [External Advisory Board](External-Advisory-Board)
