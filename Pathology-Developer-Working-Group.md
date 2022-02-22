@@ -1,0 +1,42 @@
+# Focus
+
+MONAI was initially built around the needs of the radiology community, but always with a view to extending out into other domains. To that end, the Pathology _Developer_ Working Group was set up to support the strategy set by the main Pathology Working Group. In this bi-weekly forum, the goal is to agree development priorities and formulate the technical direction. The objective is not to form a separate Digital Pathology initiative, but rather to guide the broader MONAI strategy such that Pathology is an integral part of the core MONAI releases.
+To meet these objectives, the group will identify the opportunities to create features, functions and working examples that will serve the community of ML researchers working with Whole Slide Image data. Using their networks, this collate requirements and, from these formulate a development roadmap that is prioritised to ensure that the broader community can focus on the innovative and interesting rather than the time-consuming, repetitive or difficult tasks that are somewhat inherent to digital pathology.
+
+
+***
+
+
+# Members
+* Behrooz Hashemian (NVIDIA) bhashemian@nvidia.com
+* Jonny Hancox (NVIDIA) jhancox@nvidia.com
+* Wenqi Li (NVIDIA) wenqil@nvidia.com
+* Sachidinand Alle (NVIDIA) salle@nvidia.com
+* Prerna Dogra (NVIDIA) pdogra@nvidia.com
+* Lee Cooper (North Western) lee.cooper@northwestern.edu
+* Shan Raza (Warwick) shan.raza@warwick.ac.uk
+* Nasir Rajpoot
+* Stephen Aylward
+* Faisal Mahmood
+* Andrew Janowczyk
+* Francesco Ciompi
+* John Pocock
+* Javier Alvarez-Valle
+* Ziyue Xu
+* Gigon Bae
+* Valentina Salvatelli
+* Anton Schwaighofer
+* Daniel Coelho de Castro
+
+
+***
+
+
+# Shortcuts
+* Issues/Discussions tagged with Pathology WG Label
+    * [Issue #3410 - OPOD](https://github.com/Project-MONAI/monai/discussions/3410)
+    * [Issue #3608 - WSI Dataset](https://github.com/Project-MONAI/MONAI/discussions/3608)
+* [Meeting Notes](https://docs.google.com/document/d/1ZIEX77UwEIKgFiMbTfyuBlN0h4S3HYYjSPPN7X8NfTs/edit#)
+* [Priorities Document](https://docs.google.com/spreadsheets/d/1eNFg9olTNI0uiY5jhfhC2oeHtFaB_TzELt2PYAmyrAc/edit#gid=1515113058)
+
+***
