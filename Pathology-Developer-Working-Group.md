@@ -27,6 +27,7 @@ To meet these objectives, the group will identify the opportunities to create fe
 * Valentina Salvatelli
 * Anton Schwaighofer
 * Daniel Coelho de Castro
+* Andres Diaz-Pinto
 
 
 ***
