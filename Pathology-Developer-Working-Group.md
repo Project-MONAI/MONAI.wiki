@@ -27,7 +27,9 @@ To meet these objectives, the group will identify the opportunities to create fe
 * Valentina Salvatelli
 * Anton Schwaighofer
 * Daniel Coelho de Castro
+* Fernando Pérez-García (Microsoft Research) fperezgarcia@microsoft.com
 * Andres Diaz-Pinto
+
 
 
 ***
