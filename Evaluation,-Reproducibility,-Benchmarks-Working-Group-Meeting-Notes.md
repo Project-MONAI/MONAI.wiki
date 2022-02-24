@@ -1,25 +1,27 @@
 Every year, hundreds of new algorithms are published in the field of biomedical image analysis. While validation of new methods has long been based on private data, publically available data sets and international competitions ('challenges') meanwhile allow for benchmarking algorithms in a transparent and comparative manner. [Recent research](https://www.nature.com/articles/s41467-018-07619-7), however, has revealed several flaws related to common practice in validation. A core goal of the program is, therefore, to provide the infrastructure and tools for quality-controlled validation and benchmarking of medical image analysis methods. In collaboration with the international biomedical image analysis challenges (BIAS) initiative, open technical challenges and research questions related to a variety of topics will be addressed, ranging from best practices (e.g. How to make a trained model public? How to enable reproducibility of a training process? Which metric to use for which application?) and political aspects (e.g. How to create incentives for sharing code and data?) to performance aspects (e.g. How to report memory/compute requirements? How to support identification of performance bottlenecks in pipelines?) and implementation efficiency (e.g. How to provide baseline methods for comparative assessment?).
 
-## 2020
-* [Meeting 1 - 2020/05/25](Evaluation,-Reproducibility,-Benchmarks-Meeting-1)
-* [Meeting 2 - 2020/07/01](Evaluation,-Reproducibility,-Benchmarks-Meeting-2)
-* [Meeting 3 - 2020/07/22](Evaluation,-Reproducibility,-Benchmarks-Meeting-3)
-* [Meeting 4 - 2020/09/23](Evaluation,-Reproducibility,-Benchmarks-Meeting-4)
-* [Meeting 5 - 2020/10/28](Evaluation,-Reproducibility,-Benchmarks-Meeting-5)
-* [Meeting 6 - 2020/11/25](Evaluation,-Reproducibility,-Benchmarks-Meeting-6)
-
-## 2021
-* [Meeting 7 - 2021/01/27](Evaluation,-Reproducibility,-Benchmarks-Meeting-7)
-* [Meeting 8 - 2021/02/24](Evaluation,-Reproducibility,-Benchmarks-Meeting-8)
-* [Meeting 9 - 2021/03/24](Evaluation,-Reproducibility,-Benchmarks-Meeting-9)
-* [Meeting 10 - 2021/04/28](Evaluation,-Reproducibility,-Benchmarks-Meeting-10)
-* [Meeting 11 - 2021/05/26](Evaluation,-Reproducibility,-Benchmarks-Meeting-11)
-* [Meeting 12 - 2021/06/23](Evaluation,-Reproducibility,-Benchmarks-Meeting-12)
-* [Meeting 13 - 2021/07/28](Evaluation,-Reproducibility,-Benchmarks-Meeting-13)
-* [Meeting 14 - 2021/11/24](Evaluation,-Reproducibility,-Benchmarks-Meeting-14)
-
 ## 2022
 * [Meeting 15 - 2022/02/23](Evaluation,-Reproducibility,-Benchmarks-Meeting-15)
+
+
+## 2021
+* [Meeting 14 - 2021/11/24](Evaluation,-Reproducibility,-Benchmarks-Meeting-14)
+* [Meeting 13 - 2021/07/28](Evaluation,-Reproducibility,-Benchmarks-Meeting-13)
+* [Meeting 12 - 2021/06/23](Evaluation,-Reproducibility,-Benchmarks-Meeting-12)
+* [Meeting 11 - 2021/05/26](Evaluation,-Reproducibility,-Benchmarks-Meeting-11)
+* [Meeting 10 - 2021/04/28](Evaluation,-Reproducibility,-Benchmarks-Meeting-10)
+* [Meeting 9 - 2021/03/24](Evaluation,-Reproducibility,-Benchmarks-Meeting-9)
+* [Meeting 8 - 2021/02/24](Evaluation,-Reproducibility,-Benchmarks-Meeting-8)
+* [Meeting 7 - 2021/01/27](Evaluation,-Reproducibility,-Benchmarks-Meeting-7)
+
+## 2020
+* [Meeting 6 - 2020/11/25](Evaluation,-Reproducibility,-Benchmarks-Meeting-6)
+* [Meeting 5 - 2020/10/28](Evaluation,-Reproducibility,-Benchmarks-Meeting-5)
+* [Meeting 4 - 2020/09/23](Evaluation,-Reproducibility,-Benchmarks-Meeting-4)
+* [Meeting 3 - 2020/07/22](Evaluation,-Reproducibility,-Benchmarks-Meeting-3)
+* [Meeting 2 - 2020/07/01](Evaluation,-Reproducibility,-Benchmarks-Meeting-2)
+* [Meeting 1 - 2020/05/25](Evaluation,-Reproducibility,-Benchmarks-Meeting-1)
+
 ------------------------------------------------------------------------------------------
 ## Group Lead
 - Lena Maier-Hein
