@@ -37,7 +37,7 @@ To meet these objectives, the group will identify the opportunities to create fe
 
 # Shortcuts
 * Issues/Discussions tagged with Pathology WG Label
-    * [Issue #3410 - OPOD](https://github.com/Project-MONAI/monai/discussions/3410)
+    * [Issue #3410 - OPaD](https://github.com/Project-MONAI/monai/discussions/3410)
     * [Issue #3608 - WSI Dataset](https://github.com/Project-MONAI/MONAI/discussions/3608)
 * [Meeting Notes](https://docs.google.com/document/d/1ZIEX77UwEIKgFiMbTfyuBlN0h4S3HYYjSPPN7X8NfTs/edit#)
 * [Priorities Document](https://docs.google.com/spreadsheets/d/1eNFg9olTNI0uiY5jhfhC2oeHtFaB_TzELt2PYAmyrAc/edit#gid=1515113058)
