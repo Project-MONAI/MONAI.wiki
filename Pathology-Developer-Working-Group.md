@@ -8,13 +8,13 @@ To meet these objectives, the group will identify the opportunities to create fe
 
 
 # Members
-* Behrooz Hashemian (NVIDIA) bhashemian@nvidia.com
-* Jonny Hancox (NVIDIA) jhancox@nvidia.com
-* Wenqi Li (NVIDIA) wenqil@nvidia.com
-* Sachidinand Alle (NVIDIA) salle@nvidia.com
-* Prerna Dogra (NVIDIA) pdogra@nvidia.com
-* Lee Cooper (North Western) lee.cooper@northwestern.edu
-* Shan Raza (Warwick) shan.raza@warwick.ac.uk
+* Behrooz Hashemian (NVIDIA) [@drbeh](https://github.com/drbeh)
+* Jonny Hancox (NVIDIA) [@JHancox](https://github.com/JHancox)
+* Wenqi Li (NVIDIA) [@wyli](https://github.com/wyli)
+* Sachidinand Alle (NVIDIA) [@SachidanandAlle](https://github.com/SachidanandAlle)
+* Prerna Dogra (NVIDIA) [@pdogra89](https://github.com/pdogra89)
+* Lee Cooper (North Western) [@cooperlab](https://github.com/cooperlab)
+* Shan Raza (Warwick) [@shaneahmed](https://github.com/shaneahmed)
 * Nasir Rajpoot
 * Stephen Aylward
 * Faisal Mahmood
@@ -27,8 +27,8 @@ To meet these objectives, the group will identify the opportunities to create fe
 * Valentina Salvatelli
 * Anton Schwaighofer
 * Daniel Coelho de Castro
-* Fernando Pérez-García (Microsoft Research) fperezgarcia@microsoft.com
-* Andres Diaz-Pinto
+* Fernando Pérez-García (Microsoft Research) [@fepegar](https://github.com/fepegar)
+* Andres Diaz-Pinto (NVIDIA) [@diazandr3s](https://github.com/diazandr3s)
 
 
 
