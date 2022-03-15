@@ -1,6 +1,7 @@
 ## Agenda:
 
 - Pathology WG on GitHub (some housekeeping)
+- MONAI Label
 - MONAI requirements for cuCIM
 - MONAI Dataset 
   - The Cancer Imaging Archive (TCIA)
@@ -12,4 +13,4 @@
 - 
 
 ## Action items:
-- 
+- Everyone -> Please add your GitHub handle here: https://github.com/Project-MONAI/MONAI/wiki/Pathology-Developer-Working-Group
