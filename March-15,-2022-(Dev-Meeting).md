@@ -7,7 +7,7 @@
   - The Cancer Imaging Archive (TCIA)
   - PathDB
 - Feedback on https://github.com/Project-MONAI/MONAI/issues/3868
-
+- Time of the next meetings (considering the daylight saving time changes)
 
 ## Notes
 - 
