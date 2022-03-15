@@ -17,6 +17,8 @@ To meet these objectives, the group will identify the opportunities to create fe
 * Shan Raza (Warwick) [@shaneahmed](https://github.com/shaneahmed)
 * Nasir Rajpoot
 * Stephen Aylward
+* Jeffrey Baumes (Kitware) [@jeffbaumes](https://github.com/jeffbaumes)
+* David Manthey (Kitware) [@manthey](https://github.com/manthey)
 * Faisal Mahmood
 * Andrew Janowczyk
 * Francesco Ciompi
