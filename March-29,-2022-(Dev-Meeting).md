@@ -8,7 +8,9 @@
 | 4 | All | Feedback on [#3868](/Project-MONAI/MONAI/issues/3868) | 10 |
 
 ## Notes
-- 
 
 ## Action items:
-- 
+
+| PIC | Item |
+| --- | --- |
+| | 
