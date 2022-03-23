@@ -16,7 +16,8 @@ In addition to Pathology Working Group meetings, the _Developer_ meetings are se
   * [Issue #3410 - OPaD](https://github.com/Project-MONAI/monai/discussions/3410)
   * [Issue #3608 - WSI Dataset](https://github.com/Project-MONAI/MONAI/discussions/3608)
 
-# Other resources
+# Resources
+* [MONAI Pathology Project](https://github.com/orgs/Project-MONAI/projects/11)
 * [Priorities Document](https://docs.google.com/spreadsheets/d/1eNFg9olTNI0uiY5jhfhC2oeHtFaB_TzELt2PYAmyrAc/edit#gid=1515113058)
 * [Survey](https://docs.google.com/forms/d/18tvpp3yDXdeVXPThFr3oSjbZQbFsKZq5pk9dBTBCIjs/edit#responses)
 
