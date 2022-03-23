@@ -16,7 +16,7 @@
 - 
 
 ## Action items:
-- Everyone -> Please add your GitHub handle here: https://github.com/Project-MONAI/MONAI/wiki/Pathology-Developer-Working-Group
+- Everyone -> Please add your GitHub handle [here](/Project-MONAI/MONAI/wiki/Pathology-Working-Group).
 - Sachi sync with David on MONAI Label to improve the plugin
 - Gigon -> Add skimage resize to cucim.core.operations.expose.transform to be used in MONAI
 - Jonny -> Prepare the result of the survey for the next meeting
