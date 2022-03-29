@@ -13,7 +13,8 @@
 - HoverNet: implementation in MONAI
 - What are the criteria on the performance for sharing a pre-trained model
 - Most of the needs around whole slides, tiling and result visualization
-- Stain augmentation is interesting to have
+- Stain augmentation is an interesting component to have
+- Reza: the minimal sets of components can be `WSIReader` and `PatchWSIDataset`
 
 
 ## Action items:
