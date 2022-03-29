@@ -8,9 +8,18 @@
 | 4 | All | Discussion on specification and requirements of components in [#4005](/Project-MONAI/MONAI/issues/4005)  (e.g. [#3930](/Project-MONAI/MONAI/issues/3930), [#4006](/Project-MONAI/MONAI/issues/4006)) | 30 |
 
 ## Notes
+- Philips iSyntax, Shan mentioned that they have asked Philips to release their new SDK but it is not available yet.
+- CZI can be loaded via multiple layers but there is a need for a simple single layer data loader.
+- HoverNet: implementation in MONAI
+- What are the criteria on the performance for sharing a pre-trained model
+- Most of the needs around whole slides, tiling and result visualization
+- Stain augmentation is interesting to have
+
 
 ## Action items:
 
 | PIC | Item |
 | --- | --- |
-| | 
+| Behrooz, Shan | Sync on how to contribute a model to MONAI |
+| Behrooz, Shan | Sync on PatchWSIDataset |
+| Johnny | Share the survey results |
