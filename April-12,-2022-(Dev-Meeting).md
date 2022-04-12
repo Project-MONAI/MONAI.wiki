@@ -7,11 +7,19 @@
 | 3 | All | MONAI Patch Datasets, related topics [#4090](https://github.com/Project-MONAI/MONAI/issues/4090), [#3608](https://github.com/Project-MONAI/MONAI/discussions/3608), [#4099](https://github.com/Project-MONAI/MONAI/issues/4099) | 20 |
 | 4 | All | How to contribute | 20 |
 
+Attendees:
+  - MONAI Label Pathology: 
+  - CuCIM:
+  - MONAI Pathology: 
+
 ## Notes
 MONAI Label:
   - David, have all set up in local env and querying what training model is available to populate DSA
   - Sachi, improving performance in MONAI label
   - Sachi, working on quPath connectivity (should have it by next week)
+
+WSIReader:
+  - region vs patch?
 
 Types of input annotation data:
   - image paths, level, size
