@@ -13,6 +13,11 @@ Attendees:
   - CuCIM: Gigon, Michael
   - Other MONAI WGs: Stephen
 
+People who can review: 
+ - Lee
+ - Shan
+ - Stephen (not pathology) 
+
 ## Notes
 MONAI Label:
   - David, have all set up in local env and querying what training model is available to populate DSA
