@@ -32,4 +32,5 @@ Patch Dataset requirements:
 | PIC | Item |
 | --- | --- |
 | Sachi | finishing quPath integration
+| Sachi | implement nuClick in MONAI Label
 | 
