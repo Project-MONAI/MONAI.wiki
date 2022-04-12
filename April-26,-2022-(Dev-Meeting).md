@@ -8,7 +8,7 @@
  - MONAI Pathology:
  - MONAI Label Pathology:
  - CuCIM: 
- - Others: 
+ - NIH: Fred Prior, Kirk Smith, Joel SaltzErich Bremer, Tahsin Kurc, Ryan Birmingham, John Freymann
 
 ## Notes
  -
