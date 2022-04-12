@@ -8,6 +8,7 @@ This wiki is intended to fulfill a number of purposes for both users and collabo
 * [Collaboration procedures](Collaboration-Procedures)  
 * [Data shape assumption](MONAI-Data-Shape-Assumption)  
 * [Developer guide - Transforms](Developer-Guide-Transforms)
+* [Developer guide - Networks](Developer-Guide-Networks)
 * [Frequently asked questions and answers](Frequently-asked-questions-and-answers)
 * [Milestone release checklist](https://github.com/Project-MONAI/MONAI/wiki/Release-checklist)
 * [Migrate MONAI v0.5 code to v0.6](https://github.com/Project-MONAI/MONAI/wiki/v0.5-to-v0.6-migration-guide)
