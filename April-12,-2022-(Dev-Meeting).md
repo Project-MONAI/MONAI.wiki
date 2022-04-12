@@ -8,10 +8,10 @@
 | 4 | All | How to contribute | 20 |
 
 Attendees:
-  - MONAI Label Pathology: 
-  - MONAI Pathology:
-  - CuCIM:
-  - Other MONAI WGs:
+  - MONAI Label Pathology: Sachi, David, Andres
+  - MONAI Pathology: the rest
+  - CuCIM: Gigon, Michael
+  - Other MONAI WGs: Stephen
 
 ## Notes
 MONAI Label:
@@ -20,6 +20,8 @@ MONAI Label:
   - Sachi, working on quPath connectivity (should have it by next week)
 
 WSIReader:
+  - For microscopy we have 10s of channels or one channel
+  - 
   - region vs patch?
 
 Types of input annotation data:
@@ -35,3 +37,5 @@ Patch Dataset requirements:
 | Sachi | finishing quPath integration
 | Sachi | implement nuClick in MONAI Label
 | David | streamline the interface between DSA and MONAI Label
+| Gigon | adding single channel support in CuCIM
+
