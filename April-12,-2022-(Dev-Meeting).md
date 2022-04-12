@@ -8,6 +8,9 @@
 | 4 | All | How to contribute | 20 |
 
 ## Notes
+Types of input annotation data:
+  - image paths, level, size
+  - image paths, level, location, size
 
 ## Action items:
 
