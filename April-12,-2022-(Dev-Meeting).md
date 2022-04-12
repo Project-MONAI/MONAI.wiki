@@ -23,4 +23,5 @@ Patch Dataset requirements:
 
 | PIC | Item |
 | --- | --- |
-| | 
+| Sachi | finishing quPath integration
+| 
