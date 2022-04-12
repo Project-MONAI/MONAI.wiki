@@ -9,8 +9,9 @@
 
 Attendees:
   - MONAI Label Pathology: 
+  - MONAI Pathology:
   - CuCIM:
-  - MONAI Pathology: 
+  - Other MONAI WGs:
 
 ## Notes
 MONAI Label:
@@ -33,4 +34,4 @@ Patch Dataset requirements:
 | --- | --- |
 | Sachi | finishing quPath integration
 | Sachi | implement nuClick in MONAI Label
-| 
+| David | streamline the interface between DSA and MONAI Label
