@@ -8,6 +8,9 @@
 | 4 | All | How to contribute | 20 |
 
 ## Notes
+MONAI Label and DSA:
+  - query what training model is available to populate DSA
+  - 
 Types of input annotation data:
   - image paths, level, size
   - image paths, level, location, size
