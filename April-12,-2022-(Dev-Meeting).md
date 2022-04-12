@@ -9,9 +9,9 @@
 
 ## Notes
 MONAI Label:
-  - query what training model is available to populate DSA
-  - improving performance in MONAI label
-  - working on quPath connectivity
+  - David, have all set up in local env and querying what training model is available to populate DSA
+  - Sachi, improving performance in MONAI label
+  - Sachi, working on quPath connectivity (should have it by next week)
 
 Types of input annotation data:
   - image paths, level, size
