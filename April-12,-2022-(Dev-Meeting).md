@@ -8,13 +8,17 @@
 | 4 | All | How to contribute | 20 |
 
 ## Notes
-MONAI Label and DSA:
+MONAI Label:
   - query what training model is available to populate DSA
-  - 
+  - improving performance in MONAI label
+  - working on quPath connectivity
+
 Types of input annotation data:
   - image paths, level, size
   - image paths, level, location, size
 
+Patch Dataset requirements:
+  - 
 ## Action items:
 
 | PIC | Item |
