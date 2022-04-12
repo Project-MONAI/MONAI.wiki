@@ -46,4 +46,5 @@ Patch Dataset requirements:
 | Sachi | implement nuClick in MONAI Label
 | David | streamline the interface between DSA and MONAI Label
 | Gigon | adding single channel support in CuCIM
+| Behrooz | Finalize WSIReader
 
