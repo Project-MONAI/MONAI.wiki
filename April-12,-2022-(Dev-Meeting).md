@@ -16,7 +16,10 @@ Attendees:
 People who can review: 
  - Lee
  - Shan
- - Stephen (not pathology) 
+ - Stephen (not pathology)
+ - Jonny
+ - Ziyue
+ - Behrooz
 
 ## Notes
 MONAI Label:
