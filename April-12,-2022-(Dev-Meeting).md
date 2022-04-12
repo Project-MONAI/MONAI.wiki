@@ -9,7 +9,7 @@
 
 Attendees:
   - MONAI Label Pathology: Sachi, David, Andres
-  - MONAI Pathology: the rest
+  - MONAI Pathology: Lee, Shan, Jeff, Johnny, Ziyue, Fernando, Behrooz
   - CuCIM: Gigon, Michael
   - Other MONAI WGs: Stephen
 
