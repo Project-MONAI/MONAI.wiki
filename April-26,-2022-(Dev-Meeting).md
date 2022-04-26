@@ -7,9 +7,7 @@
 | 3 | Behrooz, Jonny |  WSI Datasets  | 20 |
 
 ## Attendees
- - MONAI Pathology:
- - MONAI Label Pathology:
- - CuCIM: 
+ - MONAI Pathology: Jonny, David, Shan, Lee, Fernando, Kenza, Behrooz
 
 ## Notes
  -
