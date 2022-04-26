@@ -2,13 +2,14 @@
 
 | # | Owner | Title | Time (min) |
 | --- | --- | --- | --- |
-| 1 | Justin |  TCIA pathology tool  | 20 |
+| 1 | Sachi, David |  MONAI Label update  | 20 |
+| 2 | All | Pathology Annotations and Inference Outputs  | 20 |
+| 3 | Behrooz, Jonny |  WSI Datasets  | 20 |
 
 ## Attendees
  - MONAI Pathology:
  - MONAI Label Pathology:
  - CuCIM: 
- - NIH National Cancer Institute: Fred Prior, Kirk Smith, Joel SaltzErich Bremer, Tahsin Kurc, Ryan Birmingham, John Freymann
 
 ## Notes
  -
