@@ -7,10 +7,10 @@
 | 3 | Behrooz, Jonny |  WSI Datasets  | 20 |
 
 ## Attendees
- - MONAI Pathology: Jonny, David, Shan, Lee, Fernando, Kenza, Behrooz, Andres, Gigon
+ - MONAI Pathology: Jonny, David, Shan, Lee, Fernando, Kenza, Behrooz, Andres, Gigon, Ziyue
 
 ## Notes
- -
+ - 
 
 ## Action items:
 | PIC | Item |
