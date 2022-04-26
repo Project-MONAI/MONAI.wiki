@@ -12,9 +12,10 @@
 ## Notes
  - David has proposed some changes in MONAI Label to Sachi
  - The current implementation support training and annotation
- - 
+ - No need to standardize the annotation since it is fairly easy to convert between existing ones.
  - Usually the available tool define what research use. Supporting GeoJson would be a good idea.
  - We can use post-transforms to generate heatmaps in MONAI label, tools needed to put together inference outputs.
+ - Augmentation using slide specific information (random, derived, or fixed)
 
 
 
