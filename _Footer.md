@@ -1,1 +1,1 @@
-Copyright 2020 MONAI Consortium
+Copyright (c) MONAI Consortium
