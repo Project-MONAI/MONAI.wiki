@@ -25,3 +25,6 @@
 | Sachi | Give a demo in the next meeting |
 | David | Share the tools to create a single tiff file from numpy arrays of patches |
 | All | Add feedbacks and feature request to https://github.com/Project-MONAI/MONAI/discussions/3608 |
+
+## Follow up:
+There is some documentation on using the `large-image-source-vips` package to create a single tiff from numpy arrays: https://girder.github.io/large_image/example_usage.html#writing-an-image .  This is used, for example, here: https://github.com/DigitalSlideArchive/HistomicsTK/blob/master/histomicstk/cli/PositivePixelCount/PositivePixelCount.py
