@@ -5,7 +5,6 @@
 | 1 | All | Update feature requests in <https://github.com/Project-MONAI/MONAI/discussions/3608> | 20
 | 2 | Sachi | A demo of MONAI Label for Pathology | 20 |
 | 3 | David | Share the tools to create a single tiff file from numpy arrays of patches | 10
-| 4 | All | Discussion on what to build upon MONAI | 10
 
 ## Attendees
 
