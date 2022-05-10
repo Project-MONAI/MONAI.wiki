@@ -51,12 +51,11 @@ Users can submit a PR that includes a bundle except all large files (a file larg
 
 ![image](https://user-images.githubusercontent.com/68361391/167116561-67f0ef5d-6594-402f-b8b6-42458e77bfb1.png).
 
-#### Review Process (Draft)
+#### Review Process
 
-The following flow chart shows the whole review process, where the last two steps should be automatically executed.
+The following flow chart shows the whole review process:
 
-![Screen Shot 2022-05-06 at 8 02 38 PM](https://user-images.githubusercontent.com/68361391/167127780-6fd79cf1-3bdd-4297-bef2-5aff526e2fd9.png)
-
+![Screen Shot 2022-05-10 at 1 59 29 PM](https://user-images.githubusercontent.com/68361391/167558527-fba1d0b9-483c-4d2b-9455-c25aa87a405d.png)
 
 #### Next Step
 
