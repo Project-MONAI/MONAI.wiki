@@ -12,9 +12,12 @@
 ## Attendees
 
 ## Notes
+- David has timed inference of MONAI Label on the whole slide images up to size of 126kx200k (16 GB GPU Mem, 64 CPU MEM), processing on the foreground, and has initial timing but will have the improved ones soon.
+- MONAI Label uses openslide but Sachi will switch to WSIReader from MONAI
+- 
 
 ## Action items:
 
 | PIC | Item |
 | --- | --- |
-| | 
+| David | share the inference time results |
