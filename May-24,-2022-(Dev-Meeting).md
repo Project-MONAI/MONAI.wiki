@@ -18,6 +18,7 @@
   - Image reading: [LargeImage](https://github.com/girder/large_image) supports many formats in microscopy, cucim does not have immediate feature to support them, Gigon suggests [AICSImageIO](https://allencellmodeling.github.io/aicsimageio/)
   - Image dimensions: 3D images, time dimension, more channels (hyper spectral), stage position, etc. In microscopy image dimension can be generalized as STCZYX [sites, time, channel(or wavelength), z, y, x]. S - Sites or multiposition locations.
   - More viz opportunities
+- WSIReader should be modified to not use cucim cache during training and use it only for inference.
 
 ## Action items:
 
