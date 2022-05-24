@@ -20,4 +20,5 @@
 
 | PIC | Item |
 | --- | --- |
-| David | share the inference time results |
+| David | share the inference time results with the WG |
+
