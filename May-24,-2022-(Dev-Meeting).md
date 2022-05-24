@@ -14,7 +14,10 @@
 ## Notes
 - David has timed inference of MONAI Label on the whole slide images up to size of 126kx200k (16 GB GPU Mem, 64 CPU MEM), processing on the foreground, and has initial timing but will have the improved ones soon.
 - MONAI Label uses openslide but Sachi will switch to WSIReader from MONAI
-- 
+- Challenges for Microscopy: 
+  - Image reading: LargeImage support for many formats in microscopy, cucim does not have immediate feature to support them, Gigon suggests [AICSImageIO](https://allencellmodeling.github.io/aicsimageio/)
+  - Image dimensions: 3D images, time dimension, more channels (hyper spectral), stage position, ...
+
 
 ## Action items:
 
