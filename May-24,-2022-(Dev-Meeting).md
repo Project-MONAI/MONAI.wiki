@@ -17,7 +17,7 @@
 - Challenges for Microscopy: 
   - Image reading: LargeImage support for many formats in microscopy, cucim does not have immediate feature to support them, Gigon suggests [AICSImageIO](https://allencellmodeling.github.io/aicsimageio/)
   - Image dimensions: 3D images, time dimension, more channels (hyper spectral), stage position, ...
-
+  - More viz opportunities
 
 ## Action items:
 
