@@ -23,4 +23,8 @@ Present: Carole, Michela, Jorge, Keyvan, Lena, Annika
   * The main work should be done by MONAI’s data working group
   * Once they converged to a solution, we will make the connection to challenge organizers
 
+------------------------------------------------------------------------------------------
+## TOP 2:  Members of WG
+* Dan and Jens will leave the WG
+
 
