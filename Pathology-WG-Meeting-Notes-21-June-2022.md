@@ -18,4 +18,4 @@
 
 | PIC | Item |
 | --- | --- |
-| David M & Sachi to sync on the best way forward for NuClick integration into DSA| 
+| Sachi  | David M & Sachi to sync on the best way forward for NuClick integration into DSA| 
