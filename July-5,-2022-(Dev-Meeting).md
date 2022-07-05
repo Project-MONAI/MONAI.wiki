@@ -3,9 +3,8 @@
 | # | Owner | Title | Time (min) |
 | --- | --- | --- | --- |
 | 1 | All | Introducing new members  | 0 |
-| 2 | Markus/Andriy | Demoing Highdicom and Slim | 0 |
-| 3 | Andres | Demoing MOANI Label  | 0 |
-| 4 | James | SlideFlow  | 0 |
+| 2 | Markus/Andriy | Demoing Highdicom and Slim | 30 |
+| 3 | James | SlideFlow  | 30 |
 
 ## Attendees
 Shan, David, Jeff, Andres, Michael, Gigon, Greg, Markus, Andriy F., Nic, Behrooz
@@ -15,6 +14,8 @@ Shan, David, Jeff, Andres, Michael, Gigon, Greg, Markus, Andriy F., Nic, Behrooz
 - 
 
 ## Action items:
+- Sachi/Markus/Andriy/Andres/Behrooz | Explore integration of MONAI Label with Slim
+- 
 
 | PIC | Item |
 | --- | --- |
