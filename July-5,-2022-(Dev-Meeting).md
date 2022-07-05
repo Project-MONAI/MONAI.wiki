@@ -2,7 +2,8 @@
 
 | # | Owner | Title | Time (min) |
 | --- | --- | --- | --- |
-| 1 | All | introducing new members  | 0 |
+| 1 | All | Introducing new members  | 0 |
+| 2 | Andres | Demoing MOANI Label  | 0 |
 
 ## Attendees
 
