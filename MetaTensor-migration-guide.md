@@ -84,7 +84,7 @@ Output will be returned as `torch.Tensor` instead of `MetaTensor`. This won't ne
 
 
 
-## Use cases
+## Use cases for the migration
 
 ### LoadImage
 
