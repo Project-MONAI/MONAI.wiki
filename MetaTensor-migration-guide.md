@@ -89,14 +89,14 @@ Output will be returned as `torch.Tensor` instead of `MetaTensor`. This won't ne
 ### LoadImage
 
 ```py
-loader = LoadImage(dtype=np.float32)
+loader = LoadImage(dtype=np.float32, image_only=True)
 image, metadata = loader(train_data_dicts[0]["image"])
 print(f"image shape: {image.shape}")
 print(f"image affine:\n{metadata['affine']}")
 print(f"image pixdim:\n{metadata['pixdim']}")
 ```
 
-`LoadImage` transform's `image_only` parameter now defaults to `False`. The above example will give:
+`LoadImage` transform's `image_only` parameter should be `True`, because `image` has a meta dictionary. The above example will give:
 ```
 ---------------------------------------------------------------------------
 ValueError                                Traceback (most recent call last)
