@@ -1,0 +1,19 @@
+## Agenda:
+
+| # | Owner | Title | Time (min) |
+| --- | --- | --- | --- |
+| 1 | All | What is SoTA for AI in digital pathology? | 0 |
+
+## Attendees
+
+## Notes
+- SoTA for digital pathology
+  - Models
+  - Tools
+- 
+
+## Action items:
+
+| PIC | Item |
+| --- | --- |
+| | 
