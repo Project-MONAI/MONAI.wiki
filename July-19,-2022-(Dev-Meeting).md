@@ -10,6 +10,7 @@
 - SoTA for digital pathology
   - Models
   - Tools
+  - Challenges
 - 
 
 ## Action items:
