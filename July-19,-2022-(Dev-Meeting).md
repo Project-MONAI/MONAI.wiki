@@ -7,9 +7,10 @@
 ## Attendees
 
 ## Notes
-- SoTA for digital pathology
+- SoTA for AI in digital pathology/microscopy
   - Models
   - Tools
+  - Applications
   - Challenges
 - 
 
