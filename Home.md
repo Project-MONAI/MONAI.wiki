@@ -13,7 +13,7 @@ This wiki is intended to fulfill a number of purposes for both users and collabo
 * [Frequently asked questions and answers](Frequently-asked-questions-and-answers)
 * [Milestone release checklist](https://github.com/Project-MONAI/MONAI/wiki/Release-checklist)
 * [Migrate MONAI v0.5 code to v0.6](https://github.com/Project-MONAI/MONAI/wiki/v0.5-to-v0.6-migration-guide)
-* [Migrate to use MetaTensor in MONAI v0.9.1](https://github.com/Project-MONAI/MONAI/wiki/MetaTensor-migration-guide)
+* [Migrate to use MetaTensor in MONAI v0.9.1](https://github.com/Project-MONAI/MONAI/wiki/MetaTensor-guide)
 
 ## Related links
 * [Website](https://monai.io/)
