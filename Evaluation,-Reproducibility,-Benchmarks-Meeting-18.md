@@ -1,5 +1,5 @@
-# Minutes of meeting 17
-Date: 22nd June 2022
+# Minutes of meeting 18
+Date: 27th July 2022
 
 Present: Carole, Annika
 
