@@ -11,6 +11,10 @@
 ## Attendees
 
 ## Notes
+- AI in Pathology:
+  - [Kaggle] Mayo Clinic STRIP AI
+- Once the challenge finished, take the best solutions and contribute to MONAI. https://neurips22-cellseg.grand-challenge.org
+ 
 
 ## Action items:
 
