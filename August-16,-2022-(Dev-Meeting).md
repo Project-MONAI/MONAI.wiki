@@ -26,5 +26,5 @@
 | PIC | Item |
 | --- | --- |
 | Behrooz/Shan | Sync with Simon on HoVerNet |
-| Behrooz |  | 
+| Behrooz | Update the MetaTensor proposal and request for comments | 
 | Lee | Submit an issue on cucim repo for loading region at a specific mpp | 
