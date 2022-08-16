@@ -20,6 +20,7 @@ Prerna Dogra, Ziyue Xu, Gigon Bae, Lee Cooper, Michael Boone, Behrooz Hashemian,
   - Affine is not being use in digital pathology community, so better to avoid having this a primary propterties.
   - use x and y resolution
   - having slide meta data matching OpenSlide
+- Loading images at specific micron per pixel (mpp) rather than at specific level would be useful. Currently, cucim does not support that.
  
 
 ## Action items:
