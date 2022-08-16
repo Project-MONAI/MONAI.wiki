@@ -14,10 +14,11 @@
 - AI in Pathology:
   - [Kaggle] Mayo Clinic STRIP AI
 - Once the challenge finished, take the best solutions and contribute to MONAI. https://neurips22-cellseg.grand-challenge.org
+- CoNIC dataset for HoVerNet.
  
 
 ## Action items:
 
 | PIC | Item |
 | --- | --- |
-| | 
+| Behrooz | Sync with Simon on HoVerNet | 
