@@ -9,6 +9,7 @@
 
 
 ## Attendees
+Prerna Dogra, Ziyue Xu, Gigon Bae, Lee Cooper, Michael Boone, Behrooz Hashemian, Jeff Baumes, David Manthey, Shan Raza, Gregory Lee
 
 ## Notes
 - AI in Pathology Challenges:
