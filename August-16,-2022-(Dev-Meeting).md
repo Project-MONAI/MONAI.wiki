@@ -13,7 +13,7 @@ Prerna Dogra, Ziyue Xu, Gigon Bae, Lee Cooper, Michael Boone, Behrooz Hashemian,
 
 ## Notes
 - AI in Pathology Challenges:
-  - [Kaggle] Mayo Clinic STRIP AI: providing a MONAI baseline: https://www.kaggle.com/competitions/mayo-clinic-strip-ai
+  - [Mayo Clinic STRIP AI Kaggle Challenge](https://www.kaggle.com/competitions/mayo-clinic-strip-ai): providing a MONAI baseline
   - Once a challenge is finished, we should get in contact with the best solutions and help to contribute to MONAI. This is what we already want to do with https://neurips22-cellseg.grand-challenge.org.
 - CoNIC dataset for HoVerNet but need to be double checked if it is the same as Lizard dataset.
 - MetaTensor:
