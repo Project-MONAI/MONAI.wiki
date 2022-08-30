@@ -2,7 +2,7 @@
 
 | # | Owner | Title | Time (min) |
 | --- | --- | --- | --- |
-| 1 | Behrooz, Lee | Pathology Patch MetaTensor | 0 |
+| 1 | Behrooz, Lee | Pathology Patch MetaTensor | 20 |
 
 ## Attendees
 
