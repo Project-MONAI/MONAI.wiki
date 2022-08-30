@@ -2,8 +2,8 @@
 
 | # | Owner | Title | Time (min) |
 | --- | --- | --- | --- |
-| 1 | Behrooz, Lee | Pathology Patch MetaTensor | 20 |
-| 2 | Lee | Read at magnification | 10 |
+| 1 | Behrooz | Pathology Patch MetaTensor | 30 |
+| 2 | Lee | Read WSI at magnification/mpp instead of level | 30 |
 
 ## Attendees
 
@@ -13,5 +13,5 @@
 
 | PIC | Item |
 | --- | --- |
-| Behrooz | Check on license of CoNIC
+| Behrooz | Check on license of CoNIC with Daguang
 | 
