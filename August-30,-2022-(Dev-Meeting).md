@@ -13,4 +13,5 @@
 
 | PIC | Item |
 | --- | --- |
-| | 
+| Behrooz | Check on license of CoNIC
+| 
