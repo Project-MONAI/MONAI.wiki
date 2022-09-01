@@ -49,7 +49,6 @@ In addition to Pathology Working Group meetings, the _Developer_ meetings are se
 * Valentina Salvatelli (Microsoft Research)
 * Anton Schwaighofer (Microsoft Research)
 * Daniel Coelho de Castro (Microsoft Research)
-* Fernando Pérez-García (Microsoft Research) [@fepegar](https://github.com/fepegar)
 * Andres Diaz-Pinto (NVIDIA) [@diazandr3s](https://github.com/diazandr3s)
 
 ## Institutes
