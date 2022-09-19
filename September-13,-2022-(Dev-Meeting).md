@@ -21,4 +21,5 @@ David Manthey, Behrooz Hashemian, Shan Reza, Jonny Hancox, Lee Cooper
 | PIC | Item |
 | --- | --- |
 | Behrooz | finalize the pathology features for v1.0 release
+| Behrooz | close the related issues with `location` order
 | Jonny | Discuss about the missing pieces of MONAI Label integration with the stakeholders
