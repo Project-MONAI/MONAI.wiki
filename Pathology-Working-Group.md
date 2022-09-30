@@ -34,8 +34,8 @@ In addition to Pathology Working Group meetings, the _Developer_ meetings are se
 * [Survey](https://docs.google.com/forms/d/18tvpp3yDXdeVXPThFr3oSjbZQbFsKZq5pk9dBTBCIjs/edit#responses)
 
 # Members
-* Nasir Rajpoot (University of Warwick) [Group Lead]
-* Behrooz Hashemian (NVIDIA) [@drbeh](https://github.com/drbeh) [Development Lead]
+* Nasir Rajpoot (University of Warwick)
+* Behrooz Hashemian (NVIDIA) [@drbeh](https://github.com/drbeh)
 * Jonny Hancox (NVIDIA) [@JHancox](https://github.com/JHancox)
 * Prerna Dogra (NVIDIA) [@pdogra89](https://github.com/pdogra89)
 * Sachidinand Alle (NVIDIA) [@SachidanandAlle](https://github.com/SachidanandAlle)
