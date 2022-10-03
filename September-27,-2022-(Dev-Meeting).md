@@ -2,7 +2,7 @@
 
 | # | Owner | Title | Time (min) |
 | --- | --- | --- | --- |
-| 1 | Jonny | MONAI Label workflow for pathologist and data scientists | 0 |
+| 1 | Jonny | MONAI Label workflow for pathology | 0 |
 | 2 | Sachi | DSA interactivity and ROI selection | 0 |
 | 3 | Behrooz | Active learning for pathology| 0 |
 
