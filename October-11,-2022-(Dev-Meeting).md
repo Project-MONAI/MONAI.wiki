@@ -6,7 +6,7 @@
 | 2 | Jonny, Behrooz | NuCLS dataset annotation quality  |  |
 | 3 | Behrooz | HoVerNet classification accuracy |  |
 | 4 | David | Update on interactive labeling for MONAI Label + DSA  |  |
-| 5 | All | Discusion on active learning for histopathology patches  |  |
+| 5 | All | Discussion on active learning for histopathology patches  |  |
 
 
 
