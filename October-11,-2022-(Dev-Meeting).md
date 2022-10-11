@@ -8,6 +8,7 @@
 | 4 | Behrooz | HoVerNet classification accuracy |  |
 | 5 | David | Update on interactive labeling for MONAI Label + DSA  |  |
 | 6 | All | Discussion on active learning for histopathology patches  |  |
+| 7 | Markus | Presentation on DicomSlide  |  |
 
 ## Attendees
 
