@@ -15,6 +15,7 @@ Behrooz Hashemian, Erich R. Bremer, Ziyue Xu, Jonny Hancox, Lee Alex Donald Coop
 
 ## Notes
 - Please join Project MONAI slack and `pathology-microscopy` channel: https://docs.google.com/forms/d/e/1FAIpQLScOhMoUk6qbsBcbuBIlZJRoqP6idi5cSMOpw4Loo9qTsHxZcg/viewform
+- CoNIC dataset license: Shan mentioned that they don't have a plan to release it on a more permissive license but it should be discussed with Nasir.
 - NuCLS dataset annotation quality : Jonny explained the quality concerns about NuCLS. Lee mentioned that this dataset would be nice to be used with NuClick. Behrooz explained why using NuCLS might be a risky choice for the next release due to the time limitation and lack of point of reference for model performance on this dataset.
 - HoVerNet classification accuracy: discussed the claim about low accuracy of HoVerNet classification but without knowing the training and testing datasets, it is not possible to evaluate it.
 - Update on interactive labeling for MONAI Label + DSA: David has started a local branch, and experienced the time DSA took for container and communicate cost about a second. He is also working to improve this and looking into efficiency of json emitting and ingestion.
