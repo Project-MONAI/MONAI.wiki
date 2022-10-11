@@ -11,11 +11,17 @@
 | 7 | Markus | Presentation on DicomSlide  |  |
 
 ## Attendees
+Behrooz Hashemian, Erich R. Bremer, Ziyue Xu, Jonny Hancox, Lee Alex Donald Cooper, David Manthey, Tahsin Kurc, Gregory Lee, Shan Raza, Michael Boone, Andres Diaz-Pinto, Gigon Bae, Markus D. Herrmann
 
 ## Notes
+- Please join Project MONAI slack and `pathology-microscopy` channel: https://docs.google.com/forms/d/e/1FAIpQLScOhMoUk6qbsBcbuBIlZJRoqP6idi5cSMOpw4Loo9qTsHxZcg/viewform
+- 
+
 
 ## Action items:
 
 | PIC | Item |
 | --- | --- |
-| | 
+| Behrooz | Follow up with Nasir on the CoNIC dataset license
+| Shan | Check with Simon about HoVerNet classification accuracy
+| Lee | Talk to MSKCC people at PathVisions about their claim on HoVerNet accuracy
