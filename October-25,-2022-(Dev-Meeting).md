@@ -2,7 +2,8 @@
 
 | # | Owner | Title | Time (min) |
 | --- | --- | --- | --- |
-| 1 | James Dolezal | Presentation on SlideFlow  |  |
+| 1 | Lee Cooper | PathVisions2022 news and updates  |  |
+| 2 | James Dolezal | Presentation on SlideFlow  |  |
 
 ## Attendees
 
