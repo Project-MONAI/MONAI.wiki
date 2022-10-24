@@ -5,6 +5,8 @@ To meet these objectives, the group will identify the opportunities to create fe
 
 In addition to Pathology Working Group meetings, the _Developer_ meetings are set up to support the strategy set by the main Pathology WG, with a bi-weekly cadence. The goal is to agree development priorities, formulate the technical direction.
 
+[MONAI Pathology Core Components](MONAI-Pathology-Components)
+
 # Meeting notes
   - [October 25, 2022 (Dev Meeting) -> future meeting](October-25,-2022-(Dev-Meeting))
   - [October 11, 2022 (Dev Meeting)](October-11,-2022-(Dev-Meeting))
