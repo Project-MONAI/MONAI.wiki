@@ -13,6 +13,8 @@ Behrooz Hashemian, Erich R. Bremer, Mohamed Amgad, James Dolezal, Raza, Shan, Le
 - SlideFlow
   - Website: https://slideflow.dev
   - GitHub Repo: https://github.com/jamesdolezal/slideflow
+- Active Learning Strategies
+  - See an example here: https://github.com/DigitalSlideArchive/ALBench/blob/main/al_bench/strategy.py
 
 ## Action items:
 
