@@ -7,4 +7,4 @@
 1. (All) Review [document](https://docs.google.com/document/d/1Bko6e3AowfepJqi1vp5aQh1StU5Ii9pYJqdFfA4BRoE/edit?usp=sharing) to gather formats, modalities, use cases
 
 # Minutes
-To be added.
+None.
