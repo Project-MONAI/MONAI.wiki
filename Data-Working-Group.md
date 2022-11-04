@@ -18,7 +18,8 @@ A key part of Project MONAI is the ingestion of data. This working group focuses
 * Raghav Mani (NVIDIA) ramani@nvidia.com
 
 # Meeting Notes
-* [2022-09-20](https://github.com/Project-MONAI/MONAI/wiki/Minutes-Data-Working-Group-2022-09-20) - upcoming meeting
+* [2022-11-09](https://github.com/Project-MONAI/MONAI/wiki/Minutes-Data-Working-Group-2022-11-09) - upcoming meeting
+* [2022-09-20](https://github.com/Project-MONAI/MONAI/wiki/Minutes-Data-Working-Group-2022-09-20)
 * [2022-08-16](https://github.com/Project-MONAI/MONAI/wiki/Minutes-Data-Working-Group-16-Aug-2022)
 * [2022-07-11](https://github.com/Project-MONAI/MONAI/wiki/Minutes-Data-Working-Group-11-Jul-2022)
 * [2021-06-17](https://github.com/Project-MONAI/MONAI/wiki/Minutes-Data-Working-Group-17-Jun-2021)
