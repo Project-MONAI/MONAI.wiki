@@ -8,6 +8,7 @@ In addition to Pathology Working Group meetings, the _Developer_ meetings are se
 [MONAI Pathology Core Components](MONAI-Pathology-Components)
 
 # Meeting notes
+  - [November 8, 2022 (Dev Meeting)](November-8,-2022-(Dev-Meeting))
   - [October 25, 2022 (Dev Meeting)](October-25,-2022-(Dev-Meeting))
   - [October 11, 2022 (Dev Meeting)](October-11,-2022-(Dev-Meeting))
   - [September 27, 2022 (Dev Meeting)](September-27,-2022-(Dev-Meeting))
