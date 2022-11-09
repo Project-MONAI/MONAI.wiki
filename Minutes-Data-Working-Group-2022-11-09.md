@@ -1,5 +1,5 @@
 # Agenda
-1. Review [minutes from last call](https://github.com/Project-MONAI/MONAI/wiki/Minutes-Data-Working-Group-16-Aug-2022)
+1. Review notes from last call
 1. (Brad) Review of Data WG tagged items in the MONAI forums 
     1. [Data WG Issues](https://github.com/Project-MONAI/MONAI/issues?q=is%3Aopen+is%3Aissue+label%3A%22WG%3A+Data%22)
     1. [Data WG Discussions](https://github.com/Project-MONAI/MONAI/discussions/categories/wg-data)
