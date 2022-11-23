@@ -158,7 +158,8 @@ class Rotate(InvertibleTransform, LazyTransform):
         shape_override_ = shape_override
         if (shape_override_ is None and isinstance(img, MetaTensor) and
             img.has_pending_transforms):
-            shape_override_ = img.peek_pending_transform().metadata.get("shape_override", None)
+            tx = img.peek_pending_transform()
+            shape_override_ = tx.metadata.get("shape_override", None)
 
         img_t, _ = rotate(img, ..., shape_override_)
 
