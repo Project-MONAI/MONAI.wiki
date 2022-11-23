@@ -56,7 +56,7 @@ def functional_operation(
 
 `lazily_apply_op` is defined as follows:
 
-```
+```python
 def lazily_apply_op(
         tensor, op, lazy_evaluation
 ) -> Union[MetaTensor, Tuple[torch.Tensor, Optional[MetaMatrix]]]:
@@ -89,7 +89,7 @@ transform, it is possible to make all of the functional transforms functors that
 can be called at the point that the transform is actually applied. A functor
 transform would have the following implementation:
 
-```
+```python
 def functional_operation_functor(
     img: torch.Tensor,
     ..., # operation specific parameters
@@ -129,7 +129,7 @@ def functional_operation_functor(
 
 ### Deterministic array transforms
 
-```
+```python
 class Rotate(InvertibleTransform, LazyTransform):
 
     backend = [TransformBackends.TORCH]
@@ -169,7 +169,7 @@ class Rotate(InvertibleTransform, LazyTransform):
 
 Random array transforms wrap the deterministic version of the transform:
 
-```
+```python
 class ARandomArrayTransform(RandomizableTransform, InvertibleTransform, LazyTrait):
     def __init__(
             self,
@@ -221,7 +221,7 @@ class ARandomArrayTransform(RandomizableTransform, InvertibleTransform, LazyTrai
 
 ### Alternative design using external randomizer
 
-```
+```python
 class ARandomArrayTransform(InvertibleTransform, LazyTrait, RandomizableTrait):
 
     def __init__(
@@ -274,7 +274,7 @@ class ARandomArrayTransform(InvertibleTransform, LazyTrait, RandomizableTrait):
 
 ### Random dictionary transforms
 
-```
+```python
 class ARandomDictionaryTransform(MapTransform, InvertibleTransform, LazyTrait, RandomizableTrait):
 
     def __init__(
