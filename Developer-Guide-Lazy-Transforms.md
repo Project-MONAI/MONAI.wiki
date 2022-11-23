@@ -44,11 +44,14 @@ def functional_operation(
     # resulting image
     im_extents = extents_from_shape(input_shape)
     im_extents = [transform @ e for e in im_extents]
-    shape_override_ = shape_from_extents(input_shape, im_extents)
+    output_shape = shape_from_extents(input_shape, im_extents)
 
     # everything required to specify the transform at the point that it is applied
+    # note that shape_override should always be set as this is how chains of lazy
+    # transforms pass the correct image shape on to the next transform
     metadata = {
-        ...
+        ...,
+        "shape_override": output_shape
     }
 
     # either apply the operation immediately or just append it to the pending list
@@ -83,7 +86,10 @@ As a rule, functional transform metadata should include:
  . shape_override, if the resulting shape differs from the shape passed in
 
 
-### Alternative design using functors to defer transform calculation
+#### Alternative design using functors to defer transform calculation
+
+Note: This section is a discussion of a design option. It is not currently the
+plan to implement this.
 
 Instead of passing the overridden shape from functional transform to functional
 transform, it is possible to make all of the functional transforms functors that
