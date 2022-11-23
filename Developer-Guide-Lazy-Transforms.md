@@ -40,7 +40,8 @@ def functional_operation(
 
     transform = get_a_specific_homogenous_matrix_or_grid_describing_the_operation(...)
 
-    # this might be needed if the transform is known to change the shape of the resulting image
+    # this might be needed if the transform is known to change the shape of the
+    # resulting image
     im_extents = extents_from_shape(input_shape)
     im_extents = [transform @ e for e in im_extents]
     shape_override_ = shape_from_extents(input_shape, im_extents)
@@ -110,7 +111,8 @@ def functional_operation_functor(
 
         transform = get_a_specific_homogenous_matrix_or_grid_describing_the_operation(...)
 
-        # this might be needed if the transform is known to change the shape of the resulting image
+        # this might be needed if the transform is known to change the shape of the
+        # resulting image
         im_extents = extents_from_shape(input_shape)
         im_extents = [transform @ e for e in im_extents]
         shape_override_ = shape_from_extents(input_shape, im_extents)
@@ -154,7 +156,8 @@ class Rotate(InvertibleTransform, LazyTransform):
         ...
 
         shape_override_ = shape_override
-        if shape_override_ is None and isinstance(img, MetaTensor) and img.has_pending_transforms:
+        if (shape_override_ is None and isinstance(img, MetaTensor) and
+            img.has_pending_transforms):
             shape_override_ = img.peek_pending_transform().metadata.get("shape_override", None)
 
         img_t, _ = rotate(img, ..., shape_override_)
@@ -241,9 +244,10 @@ class ARandomArrayTransform(InvertibleTransform, LazyTrait, RandomizableTrait):
     ) -> NdarrayOrTensor:
         angles = self.randomizer.sample(img)
 
-        # TODO: the random transforms have been implemented to make use of Array ops, which
-        # creates a problem if the operation name for "RandRotate" needs to be "RandRotate"
-        # instead of "Rotate". This can be done via several approaches:
+        # TODO: the random transforms have been implemented to make use of Array ops,
+        # which creates a problem if the operation name for "RandRotate" needs
+        # to be "RandRotate" instead of "Rotate". This can be done via several
+        # approaches:
         # 1. Use the functional op directly
         # 2. Pass an override to the array op for the name
         return self.op(img, angles, mode, padding_mode, align_corners, shape_override)
@@ -275,7 +279,8 @@ class ARandomArrayTransform(InvertibleTransform, LazyTrait, RandomizableTrait):
 ### Random dictionary transforms
 
 ```python
-class ARandomDictionaryTransform(MapTransform, InvertibleTransform, LazyTrait, RandomizableTrait):
+class ARandomDictionaryTransform(MapTransform, InvertibleTransform,
+                                 LazyTrait, RandomizableTrait):
 
     def __init__(
             self,
@@ -302,8 +307,8 @@ class ARandomDictionaryTransform(MapTransform, InvertibleTransform, LazyTrait, R
 
         it = self.key_iterator(rd, self.mode, self.padding_mode, self.align_corners)
         for key, mode, padding_mode, align_corners in it:
-            rd[key] = self.op(
-                rd[key], mode=mode, padding_mode=padding_mode, align_corners=align_corners, randomize=False)
+            rd[key] = self.op(rd[key], mode=mode, padding_mode=padding_mode,
+                              align_corners=align_corners, randomize=False)
 
         return rd
 
