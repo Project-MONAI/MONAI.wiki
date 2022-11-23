@@ -138,7 +138,7 @@ def functional_operation_functor(
 ### Deterministic array transforms
 
 ```python
-class Rotate(InvertibleTransform, LazyTransform):
+class ADeterministicArrayTransform(InvertibleTransform, LazyTransform):
 
     backend = [TransformBackends.TORCH]
 
