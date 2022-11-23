@@ -279,7 +279,38 @@ class ARandomArrayTransform(InvertibleTransform, LazyTrait, RandomizableTrait):
 
 ### Deterministic dictionary transforms
 
-```
+```python
+class ADeterministicDictionaryTransform(MapTransform, InvertibleTransform, LazyTrait):
+
+    backend = ADeterministicDictionaryTransform.backend
+
+    def __init__(
+        self,
+        keys: KeysCollection,
+        lazy_evaluation: Optional[bool] = True
+        ...,
+        allow_missing_keys: bool = False,
+    ) -> None:
+        super().__init__(keys, allow_missing_keys)
+
+        # operation-specific member variables
+        ...
+
+        self.op = ADeterministicArrayTransform(..., lazy_evaluation=lazy_evaluation)
+
+    def __call__(self, data: Mapping[Hashable, torch.Tensor]) -> Dict[Hashable, torch.Tensor]:
+        rd = dict(data)
+        for key, mode, padding_mode, align_corners, dtype in self.key_iterator(
+            rd, self.mode, self.padding_mode, self.align_corners, self.dtype
+        ):
+            rd[key] = self.op(rd[key], ...)
+        return rd
+
+    def inverse(self, data: Mapping[Hashable, torch.Tensor]) -> Dict[Hashable, torch.Tensor]:
+        d = dict(data)
+        for key in self.key_iterator(d):
+            d[key] = self.op.inverse(d[key])
+        return d
 
 ```
 
