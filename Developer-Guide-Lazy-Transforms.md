@@ -19,7 +19,7 @@ the metatensor pending list).
 
 Functional transforms have the following pattern:
 
-```
+```python
 def functional_operation(
     img: torch.Tensor,
     ..., # operation specific parameters
