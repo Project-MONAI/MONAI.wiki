@@ -1,5 +1,7 @@
 # Transforms
 
+Note: transform design is changing due to work for lazy resampling (#4855). This documentation will be updated in due course, but for now, the proposed design changes can be found [here](Developer Guide Lazy Transforms).
+
 ## scope
 Transforms (or preprocessors) are callables that convert input data into a form that is ready to be consumed by deep learning models. In general, a transform can also have internal states, so that calling it with different data inputs will give consistently processed outputs.
 
