@@ -1,5 +1,5 @@
-# Minutes of meeting 19
-Date: 28th September 2022
+# Minutes of meeting 20
+Date: 25th January 2023
 
 Present: Carole, Annika, Lena, Michela
 
