@@ -31,21 +31,16 @@ Every year, hundreds of new algorithms are published in the field of biomedical 
 
 ------------------------------------------------------------------------------------------
 ## Group Lead
-Lena Maier-Hein
+* Lena Maier-Hein
 ------------------------------------------------------------------------------------------
 ## Task forces
 ### Metrics task force
 
 **Lead:** Carole Sudre
-
-**Members:** Annika Reinke, Jens Petersen, Dan Tudosiu
 ### Quick data access task force
 
 **Lead:** Michela Antonelli
 
-**Members:** Kevin Zhou, David Zimmerer, Nicola Rieke
 ### Benchmarking task force
 
 **Lead:** Annika Reinke
-
-**Members:** Carole Sudre, Lena Maier-Hein
