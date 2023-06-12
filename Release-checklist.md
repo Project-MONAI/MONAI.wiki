@@ -14,7 +14,7 @@ The new PyPI release candidate should be checked against all the relevant reposi
 - [ ] Run all Jupyter notebooks, replace `pip install monai` with `pip install monai==[X.Y.Z]rc[K]`.
 - [ ] File new tickets and create new pull requests to address any technical issues.
 - [ ] Release a new candidate after addressing all the issues.
-- [ ] testing related repositories
+- [ ] Testing related repositories
   - [ ] MONAI unit and integration tests
   - [ ] MONAI tutorial tests (per file checklist https://github.com/Project-MONAI/MONAI/discussions/6603)
   - [ ] MONAILabel unit and integration tests
