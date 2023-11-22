@@ -3,13 +3,8 @@ Date: 27th September 2023
 
 Present: Michela, Lena, Nicola, Jorge, Annika, Eva
 ------------------------------------------------------------------------------------------
-## TOP 1: Potential new members
-* Nick Heller
-* Olivier
-* Mauricio
-* Somebody from grand-challenges
 
-## TOP 2: Benchmarking variability
+## TOP 1: Benchmarking variability
 * What happens after selecting metrics
 * 3 step approach:
   * 1. Work on experimental evidence
