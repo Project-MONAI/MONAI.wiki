@@ -36,6 +36,14 @@ Every year, hundreds of new algorithms are published in the field of biomedical 
 ------------------------------------------------------------------------------------------
 ## Group Lead
 * Lena Maier-Hein
+
+## Group members
+* Annika Reinke
+* Carole Sudre
+* Nicola Rieke
+* Michela Antonelli
+* M. Jorge Cardoso
+* Keyvan Farahani
 ------------------------------------------------------------------------------------------
 ## Task forces
 ### Metrics task force
