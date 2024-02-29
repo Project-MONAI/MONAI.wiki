@@ -48,6 +48,9 @@ Every year, hundreds of new algorithms are published in the field of biomedical 
 * Michela Antonelli
 * M. Jorge Cardoso
 * Keyvan Farahani
+* Nicholas Heller
+* Olivier Colliot
+* Anne Mickan
 ------------------------------------------------------------------------------------------
 ## Task forces
 ### Metrics task force
