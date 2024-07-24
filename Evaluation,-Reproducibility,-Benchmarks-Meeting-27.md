@@ -1,7 +1,7 @@
 # Minutes of meeting 27
 Date: 24th July 2024
 
-Present: Annika, Lena, Anne, Olivier, Nick, Nicola, Carole, Michela, Keyvan
+Present: Anne, Annika, Carole, Keyvan, Lena, Michela, Nick, Nicola, Olivier
 ------------------------------------------------------------------------------------------
 
 ## TOP 1: Continuation of the WG
