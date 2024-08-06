@@ -46,9 +46,6 @@ Every year, hundreds of new algorithms are published in the field of biomedical 
 ## Secretary
 * Nicholas Heller
 
-## Previous Chair
-* Lena Maier-Hein
-
 ## Group members
 * Lena Maier-Hein
 * Nicola Rieke
@@ -57,6 +54,10 @@ Every year, hundreds of new algorithms are published in the field of biomedical 
 * Keyvan Farahani
 * Olivier Colliot
 * Anne Mickan
+
+## Previous Roles
+* Chair: Lena Maier-Hein 
+* Secretary: Annika Reinke
 ------------------------------------------------------------------------------------------
 ## Task forces
 ### Metrics task force
