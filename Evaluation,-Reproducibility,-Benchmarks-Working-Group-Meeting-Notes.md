@@ -39,12 +39,15 @@ Every year, hundreds of new algorithms are published in the field of biomedical 
 * [Meeting 1 - 2020/05/25](Evaluation,-Reproducibility,-Benchmarks-Meeting-1)
 
 ------------------------------------------------------------------------------------------
-## Group Lead
+## Chairs
+* Annika Reinke
+* Carole Sudre
+
+## Previous Chair
 * Lena Maier-Hein
 
 ## Group members
-* Annika Reinke
-* Carole Sudre
+* Lena Maier-Hein
 * Nicola Rieke
 * Michela Antonelli
 * M. Jorge Cardoso
@@ -55,12 +58,10 @@ Every year, hundreds of new algorithms are published in the field of biomedical 
 ------------------------------------------------------------------------------------------
 ## Task forces
 ### Metrics task force
-
 **Lead:** Carole Sudre
-### Quick data access task force
 
+### Quick data access task force
 **Lead:** Michela Antonelli
 
 ### Benchmarking task force
-
 **Lead:** Annika Reinke
