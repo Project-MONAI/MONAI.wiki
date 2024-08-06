@@ -43,6 +43,9 @@ Every year, hundreds of new algorithms are published in the field of biomedical 
 * Annika Reinke
 * Carole Sudre
 
+## Secretary
+* Nicholas Heller
+
 ## Previous Chair
 * Lena Maier-Hein
 
@@ -52,7 +55,6 @@ Every year, hundreds of new algorithms are published in the field of biomedical 
 * Michela Antonelli
 * M. Jorge Cardoso
 * Keyvan Farahani
-* Nicholas Heller
 * Olivier Colliot
 * Anne Mickan
 ------------------------------------------------------------------------------------------
