@@ -7,7 +7,7 @@
 ## Working Group Meeting Notes
 
 * [Transformations](Transformation-Working-Group-Meeting-Notes)
-* [Evaluations, Reproducibility, Benchmarks](Evaluation,-Reproducibility,-Benchmarks-Working-Group-Meeting-Notes)
+* [Evaluation and Benchmarks](Evaluation-and-Benchmarks-Working-Group-Meeting-Notes)
 * [I/O](IO-Working-Group-Meeting-Notes)
 * [Data](Data-Working-Group)
 * [Research](Research-Working-Group)
