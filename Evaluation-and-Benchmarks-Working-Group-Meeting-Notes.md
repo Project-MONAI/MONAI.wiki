@@ -2,7 +2,7 @@ The Evaluation and Benchmarking MONAI working group aims at providing guidelines
 
 ## 2025
 * [Meeting 39 - 2025/11/26](Evaluation,-Reproducibility,-Benchmarks-Meeting-39)
-* [Meeting 38 - 2025/07/16](Evaluation,-Reproducibility,-Benchmarks-Meeting-38)
+* [Meeting 38 - 2025/09/17](Evaluation,-Reproducibility,-Benchmarks-Meeting-38)
 * [Meeting 37 - 2025/07/16](Evaluation,-Reproducibility,-Benchmarks-Meeting-37)
 * [Meeting 36 - 2025/06/25](Evaluation,-Reproducibility,-Benchmarks-Meeting-36)
 * [Meeting 35 - 2025/05/28](Evaluation,-Reproducibility,-Benchmarks-Meeting-35)
