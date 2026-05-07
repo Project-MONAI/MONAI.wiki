@@ -29,9 +29,12 @@ Date: 6th May, 2026
 - Next steps:
 
  	- Develop a tool to automatically generate the "identity card"  for benchmark datasets (Michela)
-	Tool would extract metadata and quality-relevant parameters from publicly available datasets to populate the identity card automatically
+	The tool would extract metadata and quality-relevant parameters from publicly available datasets to populate the identity card automatically
 	Particularly tractable for datasets distributed as DICOM (rich metadata); more limited for NIfTI/JPEG-converted datasets 
 	Proposed approach: start with a proof-of-principle on a few key fields, then extend coverage in line with the BIAS-based guidelines
 
 	- Will discuss at the MONAI meeting the possibility/interest of integrating MICCAI datasets into MONAI (Carole/Annika) 
-	- Michela to share the list of reviewed papers in the GDrive and the chat, and the field list proposed in the slides for offline comments
+	- Michela to share the list of reviewed papers in the GDrive
+
+## Administrative Item
+- Anne is stepping down from the working group; today was her last meeting. Alessa Hering proposed as Anne’s replacement; she is interested and will contact Annika directly to formalise
