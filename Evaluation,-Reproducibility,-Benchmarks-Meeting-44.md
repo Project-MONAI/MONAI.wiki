@@ -35,7 +35,7 @@ Date: 27th May, 2026
 	- Reviewers request practical recommendations/best practices rather than results only.
 	- Group discussion: avoid “formal guidelines” framing; propose best practices / practical guidance with careful caveats: Not consensus-derived by a large consortium, can be presented as evidence-driven guidance + future work toward broader consensus.
 	
-      **Systematic review initiative (brain imaging benchmarks/challenges, past decade):**
+	**Systematic review initiative (brain imaging benchmarks/challenges, past decade):**
 	- Olivier highlighted Michela's spider plot/benchmark ID card idea from the previous meeting as potentially very useful for objectively characterising benchmark quality across multiple dimensions.
 
 	**Next step**
