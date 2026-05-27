@@ -12,22 +12,20 @@ Date: 27th May, 2026
 ## Updates
 - From Michela
 	- No major progress since last meeting on the planned task to automatically extract basic information from DICOM headers (time constraints). 
-
-	* Next Step:*
 	- Aim to prepare something by the next meeting.
 
 - From Rusha
 	- Attended the first meeting of the deploy working group and gave an overview of potential collaboration between the evaluation and deploy teams.
-	- Developed a tool originally built for synthetic data evaluation that generalizes to other types of probles (e.g., segmentation). Not yet tested beyond the current modality/application; expected to work where shapes are characteristic and segmentation is robust.
+	- Developed a tool originally built for synthetic data evaluation that generalises to other types of problems (e.g., segmentation). Not yet tested beyond the current modality/application; expected to work where shapes are characteristic, and segmentation is robust.
 	- Possible extension to other modalities: The method is theoretically generalizable to any domain with characteristic shapes (organs on CT, cell shapes in histopathology, etc.) as long as a robust segmentation mask is available.
 	- Discussed potential starting datasets: Medical Segmentation Decathlon (many organs, masks available) and Unicorn challenge data.
 
-	* Next Step:*
+	**Next Step:**
 	- Try the tool on different datatset
 	- Follow-up meeting with the deploy working group next week to define more concrete plans.
 
 - From Oliver 
-	*- Medical Image Analysis Reviews*
+	- Medical Image Analysis Reviews*
 		- Paper reviews received from Medical Image Analysis for the CIA paper.
 		- Overall: feasible revision, but substantial experimentation required.
 		- Main requested addition: sensitivity analysis for kernel density estimation choices: try different kernels and bandwidths.
