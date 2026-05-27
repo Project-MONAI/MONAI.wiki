@@ -28,8 +28,7 @@ Date: 27th May, 2026
 
 - From Oliver 
 
-	**Medical Image Analysis Reviews**
-
+	**Medical Image Analysis Reviews:**
         - Paper reviews received from Medical Image Analysis for the CIA paper.
 	- Overall: feasible revision, but substantial experimentation required.
 	- Main requested addition: sensitivity analysis for kernel density estimation choices: try different kernels and bandwidths.
