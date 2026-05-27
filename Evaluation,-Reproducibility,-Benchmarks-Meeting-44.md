@@ -27,6 +27,7 @@ Date: 27th May, 2026
 	- Follow-up meeting with the deploy working group next week to define more concrete plans.
 
 - From Oliver:
+
 	**Medical Image Analysis Reviews:**
 		- Paper reviews received from Medical Image Analysis for the CIA paper.
 		- Overall feasible revision, but substantial experimentation required.
