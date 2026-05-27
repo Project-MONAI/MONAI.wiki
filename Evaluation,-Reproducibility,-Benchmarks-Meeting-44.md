@@ -29,18 +29,19 @@ Date: 27th May, 2026
 - From Oliver:
 
 	**Medical Image Analysis Reviews:**
-		- Paper reviews received from Medical Image Analysis for the CIA paper.
-		- Overall feasible revision, but substantial experimentation required.
-		-  Main requested addition: sensitivity analysis for kernel density estimation choices: try different kernels and bandwidths.
-		- Reviewers request practical recommendations/best practices rather than results only.
-		- Group discussion: avoid “formal guidelines” framing; propose best practices / practical guidance with careful caveats: Not consensus-derived by a large consortium, can be presented as evidence-driven guidance + future work toward broader consensus.
-	**Systematic review initiative (brain imaging benchmarks/challenges, past decade):**
-		- Olivier highlighted Michela's spider plot/benchmark ID card idea from the previous meeting as potentially very useful for objectively characterising benchmark quality across multiple dimensions.
+	- Paper reviews received from Medical Image Analysis for the CIA paper.
+	- Overall feasible revision, but substantial experimentation required.
+	-  Main requested addition: sensitivity analysis for kernel density estimation choices: try different kernels and bandwidths.
+	- Reviewers request practical recommendations/best practices rather than results only.
+	- Group discussion: avoid “formal guidelines” framing; propose best practices / practical guidance with careful caveats: Not consensus-derived by a large consortium, can be presented as evidence-driven guidance + future work toward broader consensus.
+	
+        **Systematic review initiative (brain imaging benchmarks/challenges, past decade):**
+	- Olivier highlighted Michela's spider plot/benchmark ID card idea from the previous meeting as potentially very useful for objectively characterising benchmark quality across multiple dimensions.
 
 	**Next step**
-		- Work on the MEDIA revision
-		- Share the spider plot with the students for context.
-		- Invite Michela and Rusha for screening papers (Carole and Annika have already agreed)
+	- Work on the MEDIA revision
+	- Share the spider plot with the students for context.
+	- Invite Michela and Rusha for screening papers (Carole and Annika have already agreed)
 
 
 - From Annika:
