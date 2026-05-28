@@ -68,18 +68,18 @@ The Evaluation and Benchmarking MONAI working group aims at providing guidelines
 * Michela Antonelli
 
 ## Group members
-* Lena Maier-Hein
-* Nicola Rieke
+* M. Jorge Cardoso
 * Olivier Colliot
 * Rucha Deshpande
 * Alessa Hering
-* M. Jorge Cardoso
+* Lena Maier-Hein
+* Nicola Rieke
 
 ## Previous Roles
 * Chair: Lena Maier-Hein 
 * Secretary: Annika Reinke
 
 ## Previous Members
+* Keyvan Farahani
 * Nicholas Heller
 * Anne Mickan
-* Keyvan Farahani
