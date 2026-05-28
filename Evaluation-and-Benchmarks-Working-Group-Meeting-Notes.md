@@ -65,27 +65,21 @@ The Evaluation and Benchmarking MONAI working group aims at providing guidelines
 * Carole Sudre
 
 ## Secretary
-* Nicholas Heller
+* Michela Antonelli
 
 ## Group members
 * Lena Maier-Hein
 * Nicola Rieke
-* Michela Antonelli
-* M. Jorge Cardoso
-* Keyvan Farahani
 * Olivier Colliot
-* Anne Mickan
+* Rucha Deshpande
+* Alessa Hering
+* M. Jorge Cardoso
 
 ## Previous Roles
 * Chair: Lena Maier-Hein 
 * Secretary: Annika Reinke
-------------------------------------------------------------------------------------------
-## Task forces
-### Metrics task force
-**Lead:** Carole Sudre
 
-### Quick data access task force
-**Lead:** Michela Antonelli
-
-### Benchmarking task force
-**Lead:** Annika Reinke
+## Previous Members
+* Nicholas Heller
+* Anne Mickan
+* Keyvan Farahani
