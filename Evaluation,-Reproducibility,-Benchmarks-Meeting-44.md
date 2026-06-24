@@ -53,9 +53,9 @@ Date: 27th May, 2026
 	- Will keep the group posted.
 
 	**Foundation Model Pre-training & Duplicate Datasets**
-	- Approached by Ralph Luca (Monai Human-AI Interaction Working Group) about the problem of duplicate datasets in foundation model pre-training (models trained on unknown or overlapping data sources).
+	- Approached by Ralph Floca(Monai Human-AI Interaction Working Group) about the problem of duplicate datasets in foundation model pre-training (models trained on unknown or overlapping data sources).
 	- Potential connection to Michela's benchmark work (e.g., as a dimension in the spider plot).
-	- Details still to be confirmed — Anikai will report back at the next meeting.
+	- Details still to be confirmed — Annika will report back at the next meeting.
 
 
 - From Carole
