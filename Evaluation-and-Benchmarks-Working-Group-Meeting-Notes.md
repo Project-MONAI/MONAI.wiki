@@ -1,6 +1,7 @@
 The Evaluation and Benchmarking MONAI working group aims at providing guidelines, infrastructure, and practical tools for evaluation and benchmarking of medical image analysis methods. It focuses on leading the community towards the identification and adoption of best practices for evaluation and benchmarking and on identifying practical solutions to improve reproducibility. 
 
 ## 2026
+* [Meeting 49 - 2026/11/24](Evaluation,-Reproducibility,-Benchmarks-Meeting-49)
 * [Meeting 48 - 2026/10/13](Evaluation,-Reproducibility,-Benchmarks-Meeting-48)
 * [Meeting 47 - 2026/09/23](Evaluation,-Reproducibility,-Benchmarks-Meeting-47)
 * [Meeting 46 - 2026/08/26](Evaluation,-Reproducibility,-Benchmarks-Meeting-46)
